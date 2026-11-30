@@ -1,10 +1,16 @@
 {
-  "generatedAt": "2026-11-30T10:01:48.690Z",
+  "generatedAt": "2026-11-30T23:10:18.548Z",
   "outlets": [
     {
       "name": "InSight Crime",
       "color": "grey",
       "items": [
+        {
+          "title": "¿Por qué el acercamiento de Bolivia a Estados Unidos no basta para frenar el tráfico de drogas?",
+          "link": "https://insightcrime.org/es/noticias/por-que-acercamiento-bolivia-estados-unidos-basta-frenar-trafico-drogas/",
+          "pubDate": "2026-11-30T16:14:22.000Z",
+          "snippet": "¿Por qué el acercamiento de Bolivia a Estados Unidos no basta para frenar el tráfico de drogas? Bolivia retomó la cooperación con la DEA y capturó a Sebastián Marset, pero los niveles récord de cultivo de coca y la presencia de grupos criminales brasileños limitan el alcance de l…"
+        },
         {
           "title": "La captura de Chapo Isidro sacude la guerra interna del Cartel de Sinaloa",
           "link": "https://insightcrime.org/es/noticias/captura-chapo-isidro-sacude-guerra-interna-cartel-de-sinaloa/",
@@ -82,7 +88,44 @@
     {
       "name": "World Economic Forum",
       "color": "yellow",
-      "items": []
+      "items": [
+        {
+          "title": "Por qué la economía global necesita una transición hacia nuevos materiales ahora | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWC1qYmhnRkl6Z09PTUhyZzNINktDd251LXB1cTVDVS1KZmVmVEIxaFR1TDlIc1lKcDFwaVVEZE5lRktOQ0ZsV1d0OTJsLXlTX3ZjcHZKVGlqZ0RmSjFWOW1XMHNlQXpUMi1xZXh2THFrMTd4NkFOR1k0eUhHWWlTTE9uQjdieDFvTF9lRkk1SWdkaEZP?oc=5",
+          "pubDate": "2026-11-30T11:29:18.000Z",
+          "snippet": null
+        },
+        {
+          "title": "Cómo lograr el éxito del gobierno digital | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd2lBY0FRWkoteEFHaFJEbXJrckhMVUMtaUJwaW9oREhMeXJzd1NwR2dkWkpCQXc4OEdtUFJ4MlJnYUEtR0hocmdTOWNnU3JxSmQzd2NIX1piVUEzQlhha3NReTNLQmRiWklCMnl4SWRaaFNSbDJEejhSbExFRUxZTTczMkNHa1ViRUNQVDNUT2VjN2xuRFJfbUVBdjZYMDdl?oc=5",
+          "pubDate": "2026-11-30T11:21:27.000Z",
+          "snippet": null
+        },
+        {
+          "title": "World Models AI: Can AI Learn How the World Works? | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdUNGQzRWMFJTQVoyMFBuQXE5OFNQNWJGT2lBcmozY3RuZkJGUkktaDUtdjdObFBzYW03NkV5WHlNTDBjVGJNdWtaX1lJYUhHeG9SSC1rRS1xYzQyODQyZmY3b0pCS3hwYUtpTlFKaGtVZGVoVkJWZDhoZDdhN0libWN4WUY4VE5ZVmtWR195OGtGUTFxNTY2Sm5FWW1SaENxLXhDaWdpSC1BRE85ZFE?oc=5",
+          "pubDate": "2026-11-30T11:21:26.000Z",
+          "snippet": null
+        },
+        {
+          "title": "Making the Green Transition Work for Local Economies | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQURrbklWSncyYTh5R1V0UlAzYmNCVFowUi1WMmF4U0ZqbHVBTHRzOU9HSHdZUlRTUXNzNGtFZ01XUEhzb2RiNTZEelFYaTg1b296YVFSX2lIRUd0cVVxcHVLQkY0dlFybkJkTXpTS2tFb0hjRmlxY191TC03S0ZhY3ViVFp4dGExaDBtc1NZbGFaQQ?oc=5",
+          "pubDate": "2026-11-30T11:21:11.000Z",
+          "snippet": null
+        },
+        {
+          "title": "Global Water Industry Transformation: Readiness to Response | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZUFDaGI3TDZ4ckRIdHVKcjUycDBiY0lXX1ZSTHV3MDM0Z2NfV2RaTFdFT0NlWUJNTXBjMGNnRm94dTk2Mm9reWdoUExqVTJiUF90V18tWlY0UnFWS1FGdnFsTUdKVjRYa0gwazY4THlRTWpxeWRXWDFpRlJvNDdHcnRYd3E3WW9PR0VBT19SUkhsTUg0MV95a1pFVTE0UFp2aTM1Vk5rNTZZbmxQNlZuSTUtaERLOGZ6cUxn?oc=5",
+          "pubDate": "2026-11-30T10:53:02.000Z",
+          "snippet": null
+        },
+        {
+          "title": "A Smart Mix for Forest Protection | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNDNKS0RnQlZPWVc0VWxVUnhPQU02aWlRZFdwTXNFb0NmZmtha09BZnM4cFZkSnE4Z2RZY0xOX24wTXRKRGRwQWdEUVNUbHRKdzJiUjI0WlNtZkNxLWg0Uzl5UGdXNzRzakxGbkIteHV0Y21TOW9yazh0UERVazh2MUlmdU5uQ0IzX0pSQnZsOWJ1Z0hMUmgxZkx1TGw3cnNDZTF0ZGpyS3Q1VWtJNHlhWTZ0VkhRN2FEMkNPTG5INFFCekV5RkNMNA?oc=5",
+          "pubDate": "2026-11-30T05:20:20.000Z",
+          "snippet": null
+        }
+      ]
     }
   ]
 }
