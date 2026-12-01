@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:10:18.548Z",
+  "generatedAt": "2026-12-01T10:01:48.634Z",
   "colombia": [
     {
       "title": "LA DOSIS DIARIA ROKA",
@@ -17,14 +17,14 @@
       "url": "https://podcasts.apple.com/co/podcast/365-con-dios/id1546917854"
     },
     {
-      "title": "Huevos Revueltos con Política",
-      "host": "La Silla Vacía",
-      "url": "https://podcasts.apple.com/co/podcast/huevos-revueltos-con-pol%C3%ADtica/id1607193381"
+      "title": "Durmiendo",
+      "host": "Dudas Media",
+      "url": "https://podcasts.apple.com/co/podcast/durmiendo/id1565189361"
     },
     {
-      "title": "Despertando",
-      "host": "Dudas Media",
-      "url": "https://podcasts.apple.com/co/podcast/despertando/id1504753252"
+      "title": "A Fondo Con María Jimena Duzán",
+      "host": "Mafialand",
+      "url": "https://podcasts.apple.com/co/podcast/a-fondo-con-mar%C3%ADa-jimena-duz%C3%A1n/id1714014267"
     }
   ],
   "mundo": [
@@ -39,11 +39,6 @@
       "url": "https://podcasts.apple.com/us/podcast/crime-junkie/id1322200189"
     },
     {
-      "title": "Up First from NPR",
-      "host": "NPR",
-      "url": "https://podcasts.apple.com/us/podcast/up-first-from-npr/id1222114325"
-    },
-    {
       "title": "The Joe Rogan Experience",
       "host": "Joe Rogan",
       "url": "https://podcasts.apple.com/us/podcast/the-joe-rogan-experience/id360084272"
@@ -52,6 +47,11 @@
       "title": "Pardon My Take",
       "host": "Barstool Sports",
       "url": "https://podcasts.apple.com/us/podcast/pardon-my-take/id1089022756"
+    },
+    {
+      "title": "Morbid",
+      "host": "Ash Kelley & Alaina Urquhart",
+      "url": "https://podcasts.apple.com/us/podcast/morbid/id1379959217"
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T23:10:22.754Z",
+  "generatedAt": "2026-12-01T10:05:41.092Z",
   "dia": {
-    "nombre": "Día de San Andrés Apóstol",
-    "descripcion": "Festividad cristiana que conmemora al apóstol Andrés, hermano de Pedro, importante en la tradición católica latinoamericana y celebrado en varios países."
+    "nombre": "Día Mundial de la Lucha contra el SIDA",
+    "descripcion": "Se conmemora la respuesta global a la pandemia del VIH/SIDA, promoviendo la prevención, el tratamiento y la eliminación del estigma hacia las personas afectadas."
   },
   "dia_en": {
-    "nombre": "Saint Andrew the Apostle Day",
-    "descripcion": "Christian festivity that commemorates the apostle Andrew, brother of Peter, important in Latin American Catholic tradition and celebrated in several countries."
+    "nombre": "World AIDS Day",
+    "descripcion": "It commemorates the global response to the HIV/AIDS pandemic, promoting prevention, treatment, and the elimination of stigma towards affected people."
   }
 }
