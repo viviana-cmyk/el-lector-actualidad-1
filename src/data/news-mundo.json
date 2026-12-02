@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-01T10:01:48.634Z",
+  "generatedAt": "2026-12-02T07:36:55.807Z",
   "outlets": [
     {
       "name": "CNN en Español",
       "color": "grey",
       "items": [
         {
-          "title": "Así se prepara el sur de California ante graves inundaciones",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTDQ3Mi0zT3ZVbDV5bmkxeHN0YzNRbVFyY3Fublc3RUhNRmI3TVhJVnNfRnFUSjA3YnI1a0JKR25VZ0ZlN1VSQURVakdXQTVGY2R3WXRCaWlSOTU3bDE2cTBSU0RNekxoVjhMZG1COVU1VWd5V2pNZlplWWtrb2JRX3Bwbk9McWpyRHZtdGhZc3lacGZZVDVsTW5WMDBNU1k3RUE?oc=5",
-          "pubDate": "2026-12-01T08:17:25.000Z",
+          "title": "Legisladores critican a Jensen Huang por sus respuestas sobre el escándalo de Nvidia y el contrabando de chips",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX1U1UDBPTDctS21wcWkydE96cGo3NkhMM0x6XzVNT3k1NnBrRVNtM25yT0l4dFB2UEVOUW1nMmh3S2JFRG5aU19CZzNaSFBxLVF5dGlQVDVteGVIRVpjemtTc3BYRDBJckdZcmZxNHZiSDViQW55LVR3cEpoVU9MRlF6Tk1XcDJTQ3BhbEdyUUd0ckpwRWc?oc=5",
+          "pubDate": "2026-12-02T03:44:00.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Una tormenta inusualmente intensa, potenciada por El Niño, amenaza con inundar el sur de California",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbUtmOUVTTktNMkladXg5S2dzMVdERmxndjBJcU50c3hUYXJQam9Kc0VkTXBhUnh2cGdCU0MtaTJzWjlvYW9kTEdOc0JfdGdoa0QtbXhwODRWZDJBMElHUkRCb3lBZ0t5Zy1Ea2tkc2JzbXE5QW1HVl9fcTVXU2NVLUt1MXNQaTR5QnlCS3U1ZkpnTnNJcDB6TXpYQXYzdk0?oc=5",
-          "pubDate": "2026-12-01T03:45:00.000Z",
+          "title": "Exclusivo CNN: Gobierno de Trump aceleró la capacitación de agentes de ICE y silenció las críticas internas, dice exdirector",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMTMwLUNFMFFRQ0RJUk85bU1OaEJNOHZjTnJSR1JiNVNEVWJtYlNCSGRBSWFCZWlPZ2RXU3dIZDJ5enBBakkyaERtMG1YRG1SVkdDNjR6UV9YbU9jLUFRdXFpak9PVVVyR2ZYRlM5eVh2Q1JzUWoyNEFUY1FmLThtMGJjZ1NoUVpqbC00T3NlWEk?oc=5",
+          "pubDate": "2026-12-02T02:40:00.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Trump propone al ex representante republicano Louie Gohmert para el cargo de fiscal federal principal en el este de Texas",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbWVYQ1ozSXZoNmlzdkpNb1NqUHdZVmk5bjRkNEVEUkRDVW0wQ0hIdjhiTTJrUmhpSXE0cEpLVDhDWWRIXzRSNGNmYU5IRU5sUS1fT2duQ0NGSWVaWUZ0REpIWUhqWHFrR2Z2SE1Va1drcXFJVktYcnFlUE5JdzZfZU44b25lSlk?oc=5",
-          "pubDate": "2026-12-01T06:02:00.000Z",
+          "title": "CNN informa desde el punto crítico del conflicto entre EE.UU. e Irán por el estrecho de Ormuz",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYjg3d096M2Q2S200SmtsS0l0c1BTclNUR0dkUmVRZG01ejEwVjh6VzNkd3ZSTk5qUVlKNnRHRnRvUG80bGhPdTZhdzY5MUV6TkpDdHpPamFjakphRjhMMzhSX0hvX2ZuYWUtWENKcmVqS2VrZlFELUZDZ1ZYQlcxOVJ4MF8zU0RyRl85MGxRT1I3OW81LTVKQ2pndlNCVXZlUUt0OEtvbTZiRUs2VUtUVzlsVXplaFU?oc=5",
+          "pubDate": "2026-12-02T04:02:22.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "La IA de Anthropic encuentra formas teóricas de atacar el cifrado que protege los datos",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWTYzWEtINU03YzU2aDJWakhvSkVFczFicVNDZGJfRjJVdnd1SEJELUlyb3MtWEd2ektUV29VUldjR3ZvbndxQl9RRUhXbDJRanc3NVYxdnFMeEFRR1J2Q3cxVzA0bXR5eWJlY01TZlU4TmtDTHVqcTA2dGxSbE5rOEVzMFFXWXBmejRLVE5La1k?oc=5",
-          "pubDate": "2026-12-01T05:07:00.000Z",
+          "title": "“Dos formas de ver este tema”: analista sobre el riesgo nacional de EE.UU. por la venta de chips a China",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZi1WMkE4eU1QRnpROExySEh2alFMblNnUUlsZWZxelFyOEJQZ1hnVHBPUVczQ0U1WHVwdjMtckt5VjZLVmpKQnI2a1MyT2I2Q0dyZUwyUXJUZVNPWkNsZlRhbWc1dm5EV0RYYllkSzBXN05vQ3Y3WDBDV2JmYTFmaFUwQWl3MDJjdTJDeVhtYkd6Sjh6b0E?oc=5",
+          "pubDate": "2026-12-02T02:11:03.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Identifican qué causó la falla en los sistemas de la FAA que suspendió los vuelos a nivel nacional, según el contratista",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbzNyZ3V6aEJ5bmlEMXp2NE1pX2xBWXJ5UnExNGgtYTgtTmdiZlVPNlhicEo3T2h3VGQ3QUJBbmktOFJneC1pczIwamZ3TlJybjIybFQ3TWxaSUJYYVp0QUVaZVFqS0FEUkEtU1F6eUtBaVFfLTJkbWc4Nm1YN2ZCSDh6T0xrNHFLak1iQlZpTTg4ZUk?oc=5",
-          "pubDate": "2026-12-01T02:45:00.000Z",
+          "title": "Elecciones en Ecuador: Ycaza anticipa que no reconocerá una eventual derrota en Guayaquil",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdEFVZU5SdmNDNXFNUUtHQW15MDRjb1N3WXRURUpCeWFZSm13dVB2dVdiT0pYdm1IZEJTdDdGVzhHT3dDSVBEdXNQX09NSGxxczBWSEVLMVZlTWxyU0pWMHFmT3FsWlEzaVBXWmN1VmZzdVBLNGwwNy02bkhHZWU3WXRiZ2s4N2JQMkhkcllxU0xkOUhuVGR3aFduajlmb180Vkt3a1A4UnhUR3BNRXdZbGdwTQ?oc=5",
+          "pubDate": "2026-12-02T03:02:37.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "La ejecución de Nidal Hasan, autor del tiroteo en Fort Hood, es suspendida por juez",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSTM4VWZ1UW1ETGxjSGFaUUVRcDdVS044RTRENENXWDNOOU9sbC1kaW9fYTRKcDU5VlUxTDIxRlVlcnhjeW0tQnYwUUlDMzJHdU95RGdCWmsyM0QxVUN1ZC04Q2NFUk5PWXRqRjRMM2ZpVzhVbWwybTR1akdkdnBOUnBFbXgxLXI4ajRqT0dBaGJQM2c?oc=5",
-          "pubDate": "2026-12-01T00:40:48.000Z",
+          "title": "Comienza juicio masivo contra pandilleros en El Salvador",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN29rYjFxWE9Ya1Z2LU1oY29SV3dPZXJ0ZlBUeGgway1sSmhiTVpUdWU0bzF6RE9BZWdGM09RZ3lfMmdwRVNwdjZqcy13V0ZwUGdvdVdPcDYzV3ViZXdsS25CSl9wREVQWXpiY0NjUkdKNHZSbGpXeE52eFdzUlRoVmJpcU53VHdVRVBXOGxxVzk1S1RSak53SjlsV3JhZVBQbWhsRWJmZ2k1N1E?oc=5",
+          "pubDate": "2026-12-02T00:07:01.000Z",
           "snippet": null,
           "_priority": "ALTA"
         }
@@ -54,38 +54,45 @@
       "color": "sky",
       "items": [
         {
-          "title": "Xi Jinping recibe a Kim Jong-un en Pekín, en la primera visita de Estado de un líder de Corea del Norte en 44 años",
-          "link": "https://elpais.com/internacional/2026-12-01/kim-jong-un-llega-a-china-en-la-primera-visita-de-estado-de-un-lider-norcoreano-en-44-anos.html",
-          "pubDate": "2026-12-01T09:31:00.000Z",
-          "snippet": "La visita oficial del mandatario norcoreano llega en pleno acercamiento entre Pekín y Pyongyang, tras varios años de estrecha sintonía con Moscú",
+          "title": "Europa aumenta las compras de gas licuado ruso al filo de la prohibición total",
+          "link": "https://elpais.com/internacional/2026-12-02/europa-aumenta-las-compras-de-gas-licuado-ruso-al-filo-de-la-prohibicion-total.html",
+          "pubDate": "2026-12-02T05:00:00.000Z",
+          "snippet": "Los Veintisiete transfieren más de 10.000 millones al consorcio gasista siberiano Yamal LNG en lo que va de año, un récord desde los días más crudos de la crisis energética",
           "_priority": "ALTA"
         },
         {
-          "title": "Las medidas económicas que proyectan PP y Vox: rebajas de impuestos, más poder a la empresa y prórroga a las nucleares",
-          "link": "https://elpais.com/economia/2026-12-01/las-medidas-economicas-que-proyectan-pp-y-vox-rebajas-de-impuestos-mas-poder-a-la-empresa-y-prorroga-a-las-nucleares.html",
-          "pubDate": "2026-12-01T09:42:20.000Z",
-          "snippet": "Los dos partidos de la derecha comparten la sintonía de desregular como principio y dejan en el aire cómo abordarán las pensiones",
+          "title": "“Remigración”, la idea del supremacismo blanco convertida en nueva exigencia de Vox al PP",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-02/deportaciones-masivas-o-remigracion-la-consigna-del-supremacismo-blanco-convertida-en-nueva-exigencia-de-vox-al-pp.html",
+          "pubDate": "2026-12-02T04:30:01.000Z",
+          "snippet": "Tras imponer la “prioridad nacional” en los pactos autonómicos, Abascal presiona ahora a Feijóo con una consigna que defienden en España Núcleo Nacional y en Europa líderes ultras que desbordan en radicalismo a Le Pen y Meloni",
           "_priority": "ALTA"
         },
         {
-          "title": "Un millar de policías actúa en un operativo contra el tráfico de cocaína con epicentro en Barcelona",
-          "link": "https://elpais.com/espana/catalunya/2026-12-01/un-millar-de-policias-actuan-en-operativo-contra-el-trafico-de-cocaina-con-epicentro-en-barcelona.html",
-          "pubDate": "2026-12-01T06:34:04.000Z",
-          "snippet": "La investigación policial tiene también ramificaciones en Madrid",
+          "title": "Barones del PP apuestan por que Feijóo integre a Vox en el Gobierno: “Debe hacer una coalición, lo importante es dar estabilidad”",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-02/barones-del-pp-apuestan-por-que-feijoo-integre-a-vox-en-el-gobierno-debe-hacer-una-coalicion-lo-importante-es-dar-estabilidad.html",
+          "pubDate": "2026-12-02T04:30:01.000Z",
+          "snippet": "El líder del PP pretende un acuerdo que al menos le garantice la aprobación de los Presupuestos cada año y pide consejo a Aznar y Rajoy sobre sus primeros pasos en La Moncloa",
           "_priority": "ALTA"
         },
         {
-          "title": "El desarrollo humano se estanca hasta  alcanzar su nivel más bajo de la historia, si se excluyen los años de la pandemia",
-          "link": "https://elpais.com/planeta-futuro/2026-12-01/el-desarrollo-humano-se-estanca-hasta-alcanzar-su-nivel-mas-bajo-de-la-historia-si-se-excluyen-los-anos-de-la-pandemia.html",
-          "pubDate": "2026-12-01T05:01:00.000Z",
-          "snippet": "El informe anual del Programa de las Naciones Unidas para el Desarrollo (PNUD) alerta de que el mundo avanza de forma cada vez más desigual y de que el progreso se ha detenido casi por completo, mientras los desafíos globales se aceleran",
+          "title": "El encargo de Sánchez a sus ministros: un traspaso “ejemplar” para marcar la diferencia con el PP",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-02/el-encargo-de-sanchez-a-sus-ministros-un-traspaso-ejemplar-para-marcar-la-diferencia-con-el-pp.html",
+          "pubDate": "2026-12-02T04:30:01.000Z",
+          "snippet": "El Gobierno en funciones asegura que ahora sí habrá una oposición leal y se acabará con los “insultos” que han dominado la línea de PP y Vox",
           "_priority": "ALTA"
         },
         {
-          "title": "Acabar con la privacidad para luchar contra la pedofilia: la controvertida propuesta de la UE vuelve a estar sobre la mesa",
-          "link": "https://elpais.com/tecnologia/2026-12-01/acabar-con-la-privacidad-para-luchar-contra-la-pedofilia-la-controvertida-propuesta-de-la-ue-vuelve-a-estar-sobre-la-mesa.html",
-          "pubDate": "2026-12-01T05:00:00.000Z",
-          "snippet": "La presidencia irlandesa del Consejo trata de recuperar el proyecto, que ya ha sido frenado en otras ocasiones y que España apoya, sin especificar si implicará escanear todas las comunicaciones de los ciudadanos",
+          "title": "El PSOE se divide sobre la fecha del congreso: dirigentes afines a Sánchez piden acelerarlo antes de las municipales y autonómicas",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-02/el-psoe-se-divide-sobre-la-fecha-del-congreso-dirigentes-afines-a-sanchez-piden-acelerarlo-antes-de-las-municipales-y-autonomicas.html",
+          "pubDate": "2026-12-02T04:30:01.000Z",
+          "snippet": "Alcaldes de grandes ciudades defienden que el proceso se posponga hasta después de sus comicios para salvar el mayor poder territorial. Ferraz ofrece a Armengol dirigir la gestora",
+          "_priority": "ALTA"
+        },
+        {
+          "title": "¿Será Otegi el nuevo líder de la izquierda?",
+          "link": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-02/sera-otegi-el-nuevo-lider-de-la-izquierda.html",
+          "pubDate": "2026-12-02T04:45:00.000Z",
+          "snippet": "El retroceso de Frente Amplio y el auge de las formaciones nacionalistas y regionalistas abren un debate sobre quién liderará ese espacio político",
           "_priority": "ALTA"
         }
       ]
@@ -95,45 +102,45 @@
       "color": "yellow",
       "items": [
         {
-          "title": "Estonia closes land border with Russia; explosions reported in Kyiv – Europe live",
-          "link": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-          "pubDate": "2026-12-01T09:52:08.000Z",
-          "snippet": "Kremlin promises ‘political and diplomatic measures’ against Estonia as border closes for six months The Reuters news agency has reported multiple explosions heard in the centre of Kyiv, with many residents taking shelter in the capital’s metro stations. At least nine people have…",
+          "title": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
+          "link": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+          "pubDate": "2026-12-02T04:13:24.000Z",
+          "snippet": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips A top Republican lawmaker accused Nvidia chief Jensen Huang of “wilful blindness” to national security concerns, after the CEO of Nvidia appeared before two congressional c…",
           "_priority": "ALTA"
         },
         {
-          "title": "Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group",
-          "link": "https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide",
-          "pubDate": "2026-12-01T09:00:18.000Z",
-          "snippet": "Education reduced to informal lessons in tents exposed to unexploded bombs, missiles, military attacks and disease, with 327 children killed during ‘ceasefire’, says B’Tselem Israel’s demolition of schools, killing of teachers and students, and continued imposition of conditions…",
+          "title": "EVs outsell petrol cars in EU over a full year for the first time",
+          "link": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
+          "pubDate": "2026-12-02T07:00:23.000Z",
+          "snippet": "Analysts hail milestone in shift to cleaner vehicles as EV sales reach record market shares in 49 countries Electric cars have outsold petrol cars in the EU for a full year for the first time, in what analysts have called a milestone in the global shift to cleaner vehicles. Batte…",
           "_priority": "ALTA"
         },
         {
-          "title": "UK defence spending exceeded cold war peak as it rose to £70.5bn in 2025, thinktank says",
-          "link": "https://www.theguardian.com/politics/2026/dec/01/uk-defence-spending-exceeded-cold-war-peak-rose-2025-thinktank",
-          "pubDate": "2026-12-01T09:42:05.000Z",
-          "snippet": "Figure above £60.6bn in 1984 and comes after Labour under Starmer slashed aid to expand military funding UK defence spending has already exceeded its cold war peak after Labour slashed aid to expand military funding, according to a report. The defence budget increased to £70.5bn…",
+          "title": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law – as it happened",
+          "link": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+          "pubDate": "2026-12-02T03:02:43.000Z",
+          "snippet": "This live blog is now closed. US House votes to pass sweeping reforms of federal permitting rules Sign up for the Breaking News US email As Chuck Schumer and Chris Van Hollen vie for the top position in the Senate, ahead of Democrats taking the majority in the new year, here’s a…",
           "_priority": "ALTA"
         },
         {
-          "title": "Kim Jong-un arrives in Beijing on armoured train for first state visit to China",
-          "link": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
-          "pubDate": "2026-12-01T06:46:14.000Z",
-          "snippet": "Trip underscores importance of Beijing-Pyongyang relationship, with Kim to hold talks with Xi Jinping on ‘issues of common concern’ The North Korean leader, Kim Jong-un, arrived in Beijing on Tuesday on a surprise trip that reflects his deepening relationship with China. Kim arri…",
+          "title": "AI-enabled hack appears to spook Andy Burnham into pushing for safeguards",
+          "link": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
+          "pubDate": "2026-12-02T07:00:26.000Z",
+          "snippet": "Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls Andy Burnham looked spooked on Monday as he told MPs the moment had come to “draw a line in the sand” over AI risks. The AI-enabled hack that brought down the Department fo…",
           "_priority": "ALTA"
         },
         {
-          "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
-          "link": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
-          "pubDate": "2026-12-01T03:19:08.000Z",
-          "snippet": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned th…",
+          "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
+          "link": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
+          "pubDate": "2026-12-02T04:11:43.000Z",
+          "snippet": "Motion to ratify a 2019 referendum defeated by 81 votes to 25, after a decades-long pursuit by Bougainville to secede Papua New Guinea’s parliament has knocked back Bougainville’s bid for independence, refusing to ratify a referendum in which residents of the outlying islands ove…",
           "_priority": "ALTA"
         },
         {
-          "title": "Mass deportations and priority for Spaniards: what far-right Vox wants to do in power",
-          "link": "https://www.theguardian.com/world/2026/dec/01/mass-deportations-priority-for-spaniards-vox-pp-spain-election",
-          "pubDate": "2026-12-01T05:00:15.000Z",
-          "snippet": "Party’s record in regional government offers clues as to what it will demand in a national coalition, say observers A stone’s throw from the party resort of Magaluf, the far-right Vox candidate Jorge Buxadé laid out his plans to “save Spain”. Speaking to supporters in Mallorca la…",
+          "title": "Jim Chalmers concedes federal Labor is on notice, but rejects calls for policy reset and gas tax",
+          "link": "https://www.theguardian.com/business/2026/dec/02/australia-economy-gdp-slows-interest-rates-oil-prices-consumer-spending",
+          "pubDate": "2026-12-02T03:42:01.000Z",
+          "snippet": "Treasurer defends government reforms as national accounts figures show a slowing economy through the three months to September Get our daily political email, free app or daily news podcast The federal treasurer, Jim Chalmers, says the government has heard the message of angry vot…",
           "_priority": "ALTA"
         }
       ]
@@ -143,44 +150,44 @@
       "color": "mint",
       "items": [
         {
-          "title": "Why Is Kim Jong-un in China, and What’s in It for Xi?",
-          "link": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
-          "pubDate": "2026-12-01T09:49:16.000Z",
-          "snippet": "The North Korean leader remains heavily dependent on Beijing. His Chinese counterpart, Xi Jinping, can build leverage from being a conduit between Mr. Kim and President Trump.",
+          "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+          "link": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+          "pubDate": "2026-12-02T05:11:23.000Z",
+          "snippet": "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.",
           "_priority": "ALTA"
         },
         {
-          "title": "The Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?",
-          "link": "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html",
-          "pubDate": "2026-12-01T08:28:57.000Z",
-          "snippet": "Vox, a far-right party, is riding higher than any nationalist force since the end of Spain’s dictatorship, but the extent of its influence has yet to be decided.",
+          "title": "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets",
+          "link": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html",
+          "pubDate": "2026-12-02T05:01:07.000Z",
+          "snippet": "With the far right close to ruling a German state for the first time since 1945, officials are making it harder for its leaders to obstruct investigations into extremism.",
           "_priority": "ALTA"
         },
         {
-          "title": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
-          "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
-          "pubDate": "2026-12-01T02:55:10.000Z",
-          "snippet": "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.",
+          "title": "The Bukeleization of the Americas",
+          "link": "https://www.nytimes.com/2026/12/01/world/bukele-haiti-elsalvador-israel.html",
+          "pubDate": "2026-12-02T05:51:34.000Z",
+          "snippet": "Why is the president of El Salvador one of the most popular leaders in the Western Hemisphere?",
           "_priority": "ALTA"
         },
         {
-          "title": "Modi’s Plan to Supersize India’s Parliament Heads to a Vote",
-          "link": "https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html",
-          "pubDate": "2026-11-30T22:30:14.000Z",
-          "snippet": "India’s Parliament will consider expanding the lower house from 543 to 850 seats and guarantee one-third of them to women. Old rivalries and resentments are flaring.",
+          "title": "What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?",
+          "link": "https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html",
+          "pubDate": "2026-12-02T06:19:42.000Z",
+          "snippet": "The state of Victoria had been a leftist stronghold for decades. Voters’ distrust in major parties, fueled by cost-of-living pressures, delivered a tectonic shift.",
           "_priority": "ALTA"
         },
         {
-          "title": "Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks",
-          "link": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
-          "pubDate": "2026-11-30T21:00:58.000Z",
-          "snippet": "The general, Bassam al-Hassan, fled Syria after the regime of Bashar al-Assad collapsed, and he has also been tied to the 2012 disappearance of an American journalist.",
+          "title": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
+          "link": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+          "pubDate": "2026-12-02T03:34:40.000Z",
+          "snippet": "A United Nations report suggests that in Israel’s conflict with the militant group Hezbollah, both sides may have acted unlawfully. Israel denounced the claims against it.",
           "_priority": "ALTA"
         },
         {
           "title": "In Another Blow to Europe’s Left, Sweden Forms a Center-Right Government",
           "link": "https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html",
-          "pubDate": "2026-11-30T19:29:42.000Z",
+          "pubDate": "2026-12-02T03:46:02.000Z",
           "snippet": "A coalition of parties on the center left won more votes in the general elections in September, but disagreements doomed their chances of taking power.",
           "_priority": "ALTA"
         }
@@ -191,44 +198,44 @@
       "color": "green",
       "items": [
         {
-          "title": "Trump administration issues warning about dangers of doing business in China",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV2FxTWp6bEU1ZXE0MzczSUJkdWJjVjVacHBoOTlzZnRTV0NtTl9SLXd2dndDeTY3ZDB2Zkh2LWxuNks2ODlwWVl2blBhRVI5Y0plbHlYZjBLTWNKaE5vbk9mbE8za0dheDNxUnlJNXhNRkRzbm83VjNaRzlVdHYzTmlvUzNWOXJRcWYta3NOcjB5dzJveDlGYTBpUnREcUkzeDRNNHRsc2hzY09wZHJPUXZSTEVYMnUtXy0xRU12X2lFMGNVVDNSSDRWTQ?oc=5",
-          "pubDate": "2026-12-01T07:53:43.000Z",
+          "title": "U.S. defenses failed to detect Iranian drone that killed 6 troops, military finds",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSHh2UlhvbXo4QXI4aGhqX0xTaTREQi1SeDJLeDNOTE8yN0MyWHRyNE00b1pJcWZlQlh1b1BYZEVoLTFLOVdfYV96S1BiUzZXMjJVcHYtem9xOWlxTFVSMTQxZE1YbFN2MHpJUkdRaFp5T0FFeFo3TmxDU3FHZTAtWWRHaVdHV3lXYXRuNnhkNkZiOEVFSHpZYWRJRk5TekNQbDJuaDEyQ1FpLVlpZ1BHNHZ2aElqZHpyTDJIR2xNWElDYjl1MlF5MjRwRUZKbGV4ZXc?oc=5",
+          "pubDate": "2026-12-02T03:29:00.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "FAA contractor says routers’ ‘incompatibility’ led to nationwide ground stop",
+          "title": "FAA says it has preliminary culprits for nationwide ground stop",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMk5HMmgtRnAxZ3AtbEx5OUpuSnVDNmt0TllwM3RuRmZNQk5JQUtJRHFVZzd0Z3FQRy12LXlETW9jQ1R0bGdTQTYyOTBwSWhXQWhxQjlZUDRrM1ozcTBoZUVaTG45cjVEVDZIc2hleXVhLVcybjl2UUJFSGZILVJ5RTREcWV0ektrNjFMLVB6UC1LT21lbkZDZDR6VEJzeDRITnE0MC1YeU1OUzBCYlo0d096dUtPYWZRYWF4VE1CSW1NVGV1VTJZ?oc=5",
-          "pubDate": "2026-12-01T06:10:00.000Z",
+          "pubDate": "2026-12-02T02:49:29.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Students taking SAT this week must update accounts after hack, College Board says",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVDBibndsOHVQS1JWak1jQTUzcnhCNnlZN2QwXzQ4SlZoVWs4V2R1TGVScTJwelVnSTg2VmlmSTJpNVdDY0VwcVowQ25KM3JkYkRwX3l1NlNWeFFBay0yZ3JHVTVadlB2eExGSV9tbHJHTUFmUXR6OEtOQnNLQ05uQjFWTENaYjhrSDAzTnBySFNKZGlPdkpqZFhwQ1Jyd0ZKczE4Mm1Ob2ZySGNUcko1a0FUcGZQMUZJODN5X3JpbWMxZkhTUGo3MUlZS2ZZQQ?oc=5",
-          "pubDate": "2026-12-01T05:12:27.000Z",
+          "title": "How the energy bill headed to Trump could threaten historic preservation",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeENVWll5Xy03TW1zRXl6MUNTamJLOWlRQTdrekhyVUlxZGFwckdfdWFaVnJhbkV4d1ZnNlNaV0NVWlhBMExIUUM1Y2F4VlZRSWtpa0xydHZnOFhZVEkta0JWNDR0VVpzcURuZ013TTJxVjRVMGpnb2lrS2lKTUVhcGdKQ0xueDc5RTVlRkZYZ09HMk9KV0VkQ3ljdWYwcnlBdGhMc3h6RTYyOVZqb0EzaHZJek9SbzBX?oc=5",
+          "pubDate": "2026-12-02T07:02:34.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "AI finds a theoretical weakness in U.S. government recommended encryption",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaU1nbmxTeUxFVkpvVDVxLWpyMjh1VzJvUnliWXhITjJNUEJjcEZzbVQ4OVpFS2hwaGJyc3B1anh0Z0pJNVludzdnbXg0OGFGTHU3RWJJR1V6Y0VVZEZsYW05VzVvTTdGdFZlVUZwRm5odTB6Z0s3R2ZEejlwaTlDUUpnNmdPbmdTcTI4UzB4U1l2OEVjX1NuQmJyQnBYV0EtVHpOWXI3UW53Mm9FMm45OXN5bWRsSzJ5YXhqYg?oc=5",
-          "pubDate": "2026-12-01T03:24:00.000Z",
+          "title": "GOP senators float Lutnick subpoena in Nvidia case",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeVNIRFlsU0I5TkNJUVFJa1ZQUGgxeENybnJMXzNXWEVRUTBDM1AzejJLU3Y3Q2FjWE5rMXBYQUtfX3VVNmQxZlhLam1TSDJGeE1WdGlQeGx2aHZabTlQY0VRUE1LTXZmMl9ZbFZ3OEhjbjhnNVc1VldLNXVJaUVqczhFSEpfMnp2c2ZRNUd4bkpEMnZkQVE3NkZxRGtNOW8y?oc=5",
+          "pubDate": "2026-12-02T06:25:05.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Israel approves limited deployment of international force in Gaza",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdzlIT0E1R1I0UWJJZ3NFaWJfXzVVU2NFM3k2YzJyTzZvTnN5czFHdTFKeTM3OWtWYkxPY3Q1cEVHSEU3NW41M25RN3lQWVlaaGNtSnFOdkdvYzRtMXgybk5vcHNjSnFtbUZPQURJS0p4cnFCVmtoOGw2cktQQnVQaVc3YnhtTk5pTzB4dG5OZTFYejltQXYtYlgzUng2b1dSS2ZZN2w2ZXlrQUMw?oc=5",
-          "pubDate": "2026-12-01T00:30:00.000Z",
+          "title": "Vance looks to Trump’s promises as a path for GOP’s future after him",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQakJjTkJmckJlZDQyYU1vR3c4UHp4bDlCa04waVROOW9pdGxyVnhNTVBLV0ptWW1zNTBNSFFHWUViWGlrTHI3VTdJVDNUUGRqeXRDaDlISzJaLVBwT3ZPZmlWejJuMk1oN2pqWDRad2IzZWNsUWN4a3ZHVnZidlhRV0o2WHVrUjRIa1Y1LXI1TGZickF5SERoWHdPRWpXNFpYMTZ1eGVxRnFtXzA?oc=5",
+          "pubDate": "2026-12-02T04:51:05.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Los Angeles area braces for ‘life-threatening’ rain and flooding",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcjY3X0JvaHVHVWhLZDRCcnZ4SmwwU1dmalQ3ZjgxeWF1WXl5LXl4c1Y3R3Y4aDZxVUl3MWU0WWZPTzhoaUpiUnlTaXRyYTdQVEwzd2ZCLVdveFRBN1NTdXV6NE9oTGJFQkM5VFJPQV9ZN2o4ZUNjSi13TkdQMDZlNFZKOXN0Vm5ubFp1WjBlSkpQRjRXbDJsYUtwZGkxUkx4VHhfSGVmblg?oc=5",
-          "pubDate": "2026-12-01T00:11:23.000Z",
+          "title": "Trump library foundation eyes historic Red Cross property next to White House",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVmdqOEN5ZVU2OWFSazFJeE1aYWxOY3ZjTDVFcWZSbmJ1UnFqVDByc2M2TEhNWXRtTWxpLUlidnAxOTllXzkxSDJuLUJfbnhJQU9zbjYxeFZXUTVjRlRhZVV5WjRfWjJWODJFYm9GZ1haa0VVRnhScGhiLTlIVXlmUzJuQ1VWTU80TVFlM3JtWFRoZ1FXZ1lTU2dadEdGeFU4b2Z2Ui1DMmZnb2pEYnhZNjhPYzN1WDU2eUpLTFEzZ09rMm1IeW9FeDNXVUVYTzhNd1g3T2FR?oc=5",
+          "pubDate": "2026-12-02T04:40:14.000Z",
           "snippet": null,
           "_priority": "ALTA"
         }
@@ -239,44 +246,44 @@
       "color": "lilac",
       "items": [
         {
-          "title": "World in Brief: Anthropic delays its next AI model; Spain’s Vox repeats deportation demands",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT2ZMb0JFQ0FiQ01VWkpnZjBIVDVVakpIZlNIZHdIQmd1eWR1dFRKTFBmTFJrZ09ZaFFDT1RFa1NnLUN1TkRxZGhQMHBxc29MZy1Kb3RlR0d2c3BqVzNuVGtNaWVQcVJVOF9wUFhCSmZEeUc1OWFMVnEwd3JJTlJsSXVYbFFLV1ZCQ0pNRFNaX084bFRvWW1z?oc=5",
-          "pubDate": "2026-12-01T05:24:37.000Z",
+          "title": "China fears being caught in the crossfire of American politics",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZHBValNtdGpMMUlOdXc0OXVzQmRlYlBFRnFoOHlPM25DMC1GN0VoeW5DMTYwUExVWTJRNXRNMHFJdk5ZMVhHSzR3eXp6YlFWRkQxdlkyUHliTFVEdm9TNzkxNkRWcEd2ckgxeFNiaW14UnNsV0dRMkp5ZFc0RjViVzJVTm5VZmpDSVpPLXRzNlZzcU1uU0lQanhHY3JHRWZ6UDRIZGN0dG9ETVRON2RBYXhTbw?oc=5",
+          "pubDate": "2026-12-01T19:56:34.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Spain’s election shows how bad housing policy poisons politics",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRXFZeElvVmhzMmtyODdlZkpaZUZsUm1XNzl4OHNQMXl0LWt3UTA2dHpNdXJfZjRBbDU4VTh0ZDhudWhNRmstNnJCWTJWbHlyVHJodzZzaW5uUVNTY3BtNnpScy05bEtUVVM5THl3dVo4VUt1UGlaWXdpMDBEN1NtSFFOal9MemgxWktIM2tnM1pNZmdENTJlcU5wQjlORVlkTU1rdzhSMHdtZw?oc=5",
-          "pubDate": "2026-11-30T21:43:45.000Z",
+          "title": "America’s new chip controls will hit China’s AI industry hard",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa1l5YVZlbUdrV285OGxQS182MzB6M3pfWk5PV09XaXpUb1dNcTR0TFNIQU1JcFN3bmhkUkdQMk1NMm5yTUs0eG1ULWUyQVRHZjhpdFlPZUl3ZFZydXNPU3MtWnRNbTZ6SlRXM2pDb0FSTmZLaGQ3ZHg4ZnVzcTBCdjRLa0tZUjFJWXd2QlZ2V2xyX1Ywd2RmaFhObVMwb2hEd1Y2SzdVTGs?oc=5",
+          "pubDate": "2026-12-01T17:56:52.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Xi Jinping’s purges unnerve officials and puzzle everyone else",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZzN5a1BRQTQyVWtKX19xMG1GLWpvbEtvRmxYNDg5SHc3ZG9oTkZDZDUxLWk0RmdOZEhXd1hOc1hGYWtSVk9YalhVYTFxUlBReTdOQlAtOGp6NFNVOS1QMmU2eHdhNzNNc21UOTRoUzZLamcwS1JQUDgzUllwakRoMEpheFFzWVB1LW9TZ2hIV3htQjJlWFluRWNZcy1UTnF0Rkk1OHFpcw?oc=5",
-          "pubDate": "2026-11-30T21:40:17.000Z",
+          "title": "The War Room newsletter: China’s shifting nuclear strategy",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMzhqcl9xNXdOUUJUcTQ2RlN4dkFmem94a0hyZ1NZR0RQSnhMYjNtWnJoYkJjSVVDY2VDRS1wYU1lOENMUUVPbGJBNWhNaE9tazk0U05XLVdjYkdzcVdIRTE0bWI1bDRNaS1GTnZoa0l1VW9lRi1LN1VJSW55aHRmdjdtYTlKbzh4ZWkwU09CNWJ2eVQxQ1UtNmE0TXRzbS1i?oc=5",
+          "pubDate": "2026-12-01T11:00:29.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Reign in Spain: the right wins victory",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQemZrRmdzRDZ0WldQX3B1U3JZS2JKbEZKVFhpdzVOMU91TlBpMng0b04xM05CclRIVzQ3dEJuUkRScE0yRlg3NXFZbk9wZG5MQkwwM0hGOVRXSTBTS2ZEdkw1YmNkSnJUYTN3UXlNaDI3S2hmQllLU2dhdnJFWXVPak5rTzZuNjBFQnVV?oc=5",
-          "pubDate": "2026-11-30T11:17:28.000Z",
+          "title": "Could Europe go soft on Ukraine?",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYUpzQkRsUC1GYmc1cUtRVU0zajRZTEpzZGFaUmJhMU5rYTlkU2VKMnJzbUFQOVJ0XzJRQ01lMW1La0ZCSW1SbkttNWJRbVJkV21JQnl0YW4tanotb3E3Wm9JdHNBUFlYazVORDVraWpwb1NNVzJQSnBkQzVzcTAxZQ?oc=5",
+          "pubDate": "2026-12-01T18:03:47.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Spanish voters eject Pedro Sánchez from power",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY1VvZ1paWjNKb0g4ZE5Ib0FiamlxdDBsREg5ZkpNZVV4VmZHMXd2c1NIQmJ0bTMyQ0N5VXZmOGhwcU9LRXV5d2RJaF9reDdaaThjd2FhZElFYnlsQ0hmUDl3QnJvMXJBTXNCR2U2c004TzFhV0RhOFFEdWY0TDc3S3JFN25lcndvWFdITklwSGNSb0U?oc=5",
-          "pubDate": "2026-11-29T22:30:56.000Z",
+          "title": "What explained Vox’s success in Spain?",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQVczMnMtb2R6cUtHd3RTeUhNd2NpSzdxN0RsWW5ObF9tZTdUMFFYREpUa3RiWFBvWHpZSlJidGpWaUhmdmhzclM4QjVxLXB6ZkIxX1pXaG02Snd1eXQ0enczOWxwd2tuakkyOUZyVzF5b20yUEFscU1FaFdTTDd3VVc2djNNdWFnZU5mWUZlM3pCQQ?oc=5",
+          "pubDate": "2026-12-01T10:26:29.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Famine may strike four countries in the Horn of Africa all at once",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaERtdC1Zcml4SHo5RTJQX0N3VUNwZWN6VlhRQ2lPQTVnbVloVkgta3N0czhKTmZyVnVoYl9seUdnM2JEdC1fR3lzY05PX0RBQ3ZtU0pWREdJQURUOFVRbWtvcEJ6QnM1ajZtR0FsczF1RlhFQlNuN2gyeVM2QXNocEwyYkVjTHBOeU9BRmJRY0tUNnJhZTRQTlNYSWZHbTZQNFZTOVJ3c1BpYlZMZFBlUFY4b1RsaWp5TlVETUkwU2pwYkRE?oc=5",
-          "pubDate": "2026-11-29T12:53:51.000Z",
+          "title": "Jensen hedges? Time to face Congress",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMjNiRnMyRGJLd3hTX0s5UFR5dFZqNUJIdzc0ZEJPdG1Zd1QwcXNmVTVaM29ab2FHWHF3dGlQYTZvTENjWVZuNGZzTWFqN3NXZDVoQlJxT3ZjQjFTNURENENBVzBnSm5OTS0wWmFhVl9HajJ4eGdMX3pwMTlRWTVBemNCYzB1Z05Y?oc=5",
+          "pubDate": "2026-12-01T10:21:32.000Z",
           "snippet": null,
           "_priority": "ALTA"
         }
@@ -287,44 +294,44 @@
       "color": "peach",
       "items": [
         {
-          "title": "“Combatir al crimen es lo correcto”; las veces que Felipe Calderón defendió su estrategia",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMXdmVl9Zc3RBTThuWGQxMWVNVlhwUDZ0NmFpRkVWSnI3WFVyWDM0UTRza0ptWGpsNHdONkczQUpLWFN5RWlmdVFKR1FtOWNsb0laSmpVLS0tVWRSaWt5aGpDcF81U3JZTXFXb1FLaVNWQnNlMjFhSVQzdVBuVjJ6c281STdJS3FMQmItY3lPZnVFMEJpSk5iZlFmdUJoTE9BYS0tUmxNcG52MFgtVUNGWFo5eEZua2NDMDlSNnhWRS1HY2PSAdcBQVVfeXFMTnZpMm1MWE9mV2JneW5KNHhmODZGRzZ3WXBEYlIwRzF3UlNlT0YyRm5XN2UxLWVuckFucFdqLTNWMk00UU43TllaZG5QWnkteDNCR2RKeGdqRzBIak44YTh6NVQ4dGgxLVVLeG56QjVCUVZaZ3JhWG1HZDFHZUctRkl2N1Rac3A4V2E1YjFaSnRXZWdPbXhVN2JVVk16Q2k3NlozVWlydlFfQW5kWHM4QlhsSE1VbG9idHU3OTc3ckF3Wl9qOGl6TU14Z19pa2tVSURBdkRTak0?oc=5",
-          "pubDate": "2026-12-01T08:29:24.000Z",
+          "title": "PAN clausura cafetería del INE en protesta por sobrerrepresentación",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSW8zUWp0UUhrRlpaQnlmdGhWakgzUURwa1FnWkZWYTR2bmQzSm9IdjRwd0o5RGZUWnhNa2g1eGt0YmJXTFdIVnZ0d0ZHLVU1UUFZekFFQ1dENWlSMEtxOVFtM3RaRGRvbEFIc0NfdkdTSUZPUjg1dlhFZEF4bTM3UjlkRUZmZlZEMS0zeDB1NEYtV3BtcVVKTzNVN0UtclVhbU9zSWtSejV1X3BnSUxGcVhQalRBUEhUSGxheDRJT0NpLVFoV2xERTB1ONIB3wFBVV95cUxNODE2bVB6T2tFV3k0NjNZUjVTN3NrWmRaX3hqX3J1N3dOWTRpMzF6WkJubWdEdUREakdXYjE3Q1NUUWJlZVJnQzNMVkp6V0JwQm14TTFPVXJVYUZzN21jT0FWNFl6cHI5amtGVDRuR1ZQMXBmbGRxUjNmNzZLb0Z5MnhvSmN6RngxWjE1RFB1VjNxNGdXVTRoalB6MElLZEdJOUJUb2pnTjh1N1p4bDdoQUM3cFllenNoMG5RaGNKcTBiMWtnUlFUU1UtbmlQQ1Eya2lUdEVqa0JTS1pWUWdN?oc=5",
+          "pubDate": "2026-12-02T05:16:12.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Morena lidera encuesta rumbo a comicios de 2027, pero los electores quieren contrapesos",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQVpRTUZjOEU1TF9VVWpxZXhVVXMwX0VqTFgxVm1hV2FKU0dNTGhmQWpocnVCbkJzZ0J4eHRCRFlrUnY5WXd5NFYxNFRsM3djSElRMV84VnZwOFUzVTY4dHJZa2N5a244SHNaRDVzMzNaakxEVFYteWk2R0hRUXdwYWt5bks1cU5BZDV3VjlqaTVubGxqQ2xWTU5ncmdoZFI5QllQa2JfcFoxZGg5NXF2UENxMVZBaDJOUXZMM3U2SUNzckhxdGJVcGNtcHdnbGpZcW93WUFvTlVGa2pxVXYxOGlmdWNsVThJTTZRT9IBgAJBVV95cUxPMjdJZGpnWWJ1blBReGlSXzJZQU4zR1dPSmZUZ2YzakpLYUtqWHZTQkQ0dnAzYWJSMldMVEVaa25jMTdDV1RVZzE4YVlHSm9zVE9FNHlCOGtfeVlrQ3c5OVJRb3FTSmJxSWJFeFh2Nmtub2tTZnRzanZJVnBNd3JDWHV3MEV1Vk9mWV95ZTR1ai1JelM1d0ZVd1dESVJZblJJZVFIX2hKb3dZT1AtekR4Wjh4UnZ1T3RmMDBNUmxmZU1sSWpKa3BMZ2xKZEY1c1l4eWdRMjVWbHNtMEdKdXJaMVBWZERSa2tPc0Q3WmhOUnFqY1BVSVhmbzBTY0hKLWt0?oc=5",
-          "pubDate": "2026-12-01T07:27:00.000Z",
+          "title": "Gobierno federal prepara protocolo por basura espacial de SpaceX en Tamaulipas",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWEprOGVCQWZYTHdMdm14TUhyVEJUWHA1RV9UTWM4RC05akVMZ1NlRTVWTUdrbmFHa1RhNmxHSFRlN3BIbzRyOXB3SHNRQzMzUnRyTnI0VWdCVnRyR2Q2dVFOeEQ3czlXLWJ2Q1FCOFQxb0Mxc2dCb2RyV2FjdnNzSDcwV0Y1LTVrd2hPaU5hektaWDJhNU9BYnV0NVFFZjZudjY0bEpPOEg4RXpzR3lZS1ZnNzZRN1dYZV9mUS1Xc25Jb1lTVmFzVkdaNHhZWWtYSEtZT0RkdmpCYjJvM0HSAfIBQVVfeXFMUGJtdm5SY3VoekxQRER2dmZJZGZMREhHbXVfZ014YXBCNGJnVExXcWRKcnFWVnQtZ2pubTZvUnhnZUJNRWRpV2FrSFo5bmxtMkNzM1ZNcVpJdl83bWdKb3A2Q2VXY1BxTThKVkFGUWFoejEyMG1YajNVMUZxU2ZjYm10SWtoekVjMFZjaVVpVUdpeUQzdUpiZE1zb0otblN2SG1ZTGZEbkRHd3NWQTNBQURGZXlUTXpFMFNvWDhhNFhheFZYUjhrTmZROTJiMDE0UG1OVmFjbC0tclVxanljQktvMWJKZGF4RkdNREk3bjZFcWc?oc=5",
+          "pubDate": "2026-12-02T05:10:48.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "INE ratifica multas a Morena y PVEM por afiliaciones indebidas",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeUtqWGhaMzR6RWcxTFVsS2hpVXUwX0NXeUhWM2ZneU1rcjY1Y282d2k2QmZPVzBVbG5xSHcwb0NZQWtsRWxja1I4SmdXMGkzS0hTNVlHSDgtWU5QVmZ2QXhob3hZaG9CZFlVV2FzR0cwTXlMMmwzZ28tZVZjdXpPaUxQUTF5QUlKcGxpTzR2U2g3OHctTkFNY0Q1RzVISUY5UGNvUHdiR0N0Uk9OU0Q5YTN3S1ZUZHUtR0lldGZfSHh1UWdZX1ZLUzVnaENqcUI3RUVmcjQwOXdLcmNpcXl1OF9paTJ2SUxNT3JzS3NRMNIBgwJBVV95cUxPdVFJdUtaWll5TkxFX0tjaFpFSUJHc0JlWGF6QlNidTBiSXBfQW90dTVXM1pMdGIybllRWFQ3MlRUblYxbGtIOWFGNGthWkF1QUVRRHRaMkZqMzIxU0VWWFk5LUtOdzlrWk9Pa2pQb3EzYXhlak1NUkE3WUtqTkZ3dGNDVVVUdEZIY0ZIdTNraEJlcjdoMm1rZHdTd29hU242VFczVFBiQjU5TUNFUURRT1Z0TU5XN3Rvcm5ucVRoY0tnQVhBVmxwSmxJeXUtTGlveUlKRVNuTnlWZk9sTXQyV2NUcncxOGl5Znh5ZGtyY2Fua2RaMk1zYmhGYUZ2VDU5ZTh3?oc=5",
-          "pubDate": "2026-12-01T07:18:51.000Z",
+          "title": "Somos acusa al gobierno federal de intimidar a consejeros del INE",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNX1NxbXpkQWFEdmMzMEZfZWNxT0wwODBSTnBEWldWOXo4NzRFM1J0MER5Uk9pYUg5VzRWVDJ4ZEZ2TVFDQ013WkgzbUVLX2xoZ2tOUVlhcUl4aE8tcUFpS2FsNFdCOTdmdDFZRWRJUS1YSHlnOGt1NDN6Z253cXprZEEzVUcyMFVUWnlnckFfTlBfUi0yclZDcTI5VFpnd0RGaVNLdkZSWDZ6cXJ0ZGwxQlF3OXpKZGFFcjQ5NUhjNjJ3UXF3TjBYRmpVb213VHNXUldWaFZOWG44Y3ZYN0lQMlFNdXB4eXlmVlHSAf4BQVVfeXFMTWx1aWZUemdvVy1wUGphQ1VaYWZodjRVeXZlczdJXzYtM2NOTHVoV1FoNVdFWmxQV21LX1NCcTY5Z1VHWGhrSGUydW40Z0xFWVZaU3FKUTRJakx0WjhVc2VHWHcxeHc0TTI2TkFRV19PTXoySm5fUzVYRlExVk5EbmJIZzJ6UWUtdHlTaVF4bU5TOWJpYlVRNXRucm1JZ0N1YkNMQzJzZ2o0VTF4R2FVZzlKeVJRd0lNcklhbnM0OTlIWDRFSXFjcmF2QjFHbFQzdFhlZjdEaUkzZEJuN2lyZkVvNnI3RnNfU2NUc1hJYWJIc1BsQ0w2aUd4YzhlbEE?oc=5",
+          "pubDate": "2026-12-02T04:51:23.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Consulado de México en Fresno brinda protección a cinco connacionales; fueron detenidos en Lamont, California",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYmVXazY0ZnFTanBkazljeUJWS25pS0dYRXlwT3d5ZHVaWXlKNEF5bGtvX3FHQlZKS3ctU0pjTTlXbzByblgxWUpUaVliQkhKMEppaXRJakVkbEprdFFfUUZjVE14NGItUDRzQ3dxdFp0ZEQ3Z3VoWExUWlAwc1htVlowa1Z5a25SdGtpenpyOEJiTl9FQVF2bkVxaDVuOVhfY2Z3MEpra203bldNeDU4bDBPZjU1X3gxVHBSSUEwNXp1SGxMblJpbkNXRzJfSjNzaVlwTkFYeUctU1l0c0xz?oc=5",
-          "pubDate": "2026-12-01T04:05:40.000Z",
+          "title": "Siguen protestas de trabajadores del IMSS en la CDMX; exigen mejores condiciones laborales y salariales",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZ2Nta2FKX1ZUOENham9NVmNPSnhUUGJWbTRINDRBTU1NLTZvT0Z2Q2lpbzkwSFdVNzh6Y3E0UERnOEJaMzNiSWNrOWZIMUVKVDN6NzRwcUxMRzNjRGdpZGRZVkwtNWhxQldPMWRuT3dreFBwanJaWDc4S0ZzM0lDX0NJX2NMUGcyS25MUmxVMEFDdVdWcGRsbWlTSVhIaVBpd3lWU3BtNl9qeGlQR09SSnNpOGhoZFdrc3F6WWM3NlZ1MHphbGFKeW9RMW15LUdLOVNsVTZTSnDSAewBQVVfeXFMUG9hRklxOWJSWnJ4YzN4cXpkUzdGVXM5cEtDeDBpVFFHRmctRHRfS3EtQTZKQy1wbG1nQmpJeXdhcnY3czR3cVBHTTZCTl8zaWlRclFMN3FLN0ctVW5kNURvWTJXRXJOSVh1SnY1c29LdEpJdzBXZmhOWHhRTWQ4Y0VhdWs0cFc4UFdMWnZtaWhxVzFyb1RfbWQ3blFQeWRPZWFBUnNSRmd3cTZiTFZ5RUl2RDMtSjBCSTdWS0Y0V1R6SGtuM1U1NkVlMlgwR2k0UDdFcWE0MzV6U1RwV3pLZ0Y2dmw3YjhjU3F6UWE?oc=5",
+          "pubDate": "2026-12-02T03:59:59.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Marx Arriaga critica rumbo educativo de la 4T y advierte falta de certeza laboral para maestros",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPX3U0dHpxQ0VVZGdpTDFZdXM2Ylc2MVBFbG9ucVZGQVNvWFBSTFUwTHhqUGYwX1NMRUJqMmtMN2h2dmtWb0NtYTA0dHZtVHpGWk5NUWtOUTJ4bHk4LVVRYkhucWtLcHZLUTlhT0FyM2VYdkFBbDdkWnJZeEdSRjVsMHZTenVuVk54Q1liUUdWZEszdDRvamlsdzZGUnVGaHFoSUpzVGo1Zk5HUzZnUWNmOWlZTWx2OGdYMXl0OHBoeTZzVWZScVNSTDdtUF8yQWVwT2g5ZXZKVThXNGRidHFqRDN3?oc=5",
-          "pubDate": "2026-12-01T04:05:23.000Z",
+          "title": "Corte avala expedir acta provisional a bebés nacidos por gestación subrogada; pide verificar consentimiento a \"vientre de alquiler\"",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdVNqZGFmOEVOOEpSTmtTaHBUZ24wZmNKbUE3LWRxSUZ5ZmgyUGxMcy1NTEhzYVQwbWlNREZQbVQ0U2dNbElYYUNEQ01aLS1UM3hBeUZoVGRNUTVZRk9hLXBDSUdRMGVZQXhhOUswNUFTdEJobHZmOVNjeFhfSXRPRlYySkZyR0VPTHRyRmU1azBQVmJHWExILVN4NmdERlRQNXpyRFU5bFpLN182U0FYQ2JIaFlXa0V0b3BfWVZ3dkktRzFhSzYxM3MwWGZvNDhkT3JPUFlKenpYNVhUbWVFWEFVS3FZeUtDalFoR2JhaDNnUXN5SWhESGhyWdIBjwJBVV95cUxONDJ6bGQ5TVJPZE9xUVRoNFpNVUxJTGxuWEMxdmsxbzJIbnQ5SHp3c3ZBdUF5Q1NkMUZJd1NOaW5tVXh5dmVIT0U1MFpieXQycU0xNU1Mb1VpX1B4OFZMaXlSUF9Jc1QxcXVjSXV2X1RQN2drWTUwNlAxOUx3TWpmdU9xR3Z5dktaRmI1a2p1MUhNaWd2cUZycXcteW5FalBhYktiZFlJZW9FMDcwQS04R0xlNE1aRThqVkZPSU5xV0lnakRYSTJIdnpmaUxLSmkwOHlTZ1FsX3VHdTNnV2xweW5tOXZlbUlnUS1XYW82ZUs3c2tEYVJyZUFKall6ck5rcUluQUo0QlZwSjlIZkkw?oc=5",
+          "pubDate": "2026-12-02T03:41:09.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Amnistía Internacional insta al gobierno de Sheinbaum a desmilitarizar la seguridad pública; pide plan verificable",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUkZscVU0UmViY0xYSzRIUmZXWURJNjh1X0tuTWY1azJYWWNSN1BHekYzVzg3Zy1GWjhhc0RKT2g0SjlZQTJCQ2MzbDFpc1ZWSW1VTnE4TVBVNFNnYmdrUEcwbTB4RGkxQkU5YWdFb0tVQTVxTkJZdThrLWI2U2pWZkVCUjJiMjczTERsbkhSRXcybmlqZ2ZXVkVIR1gtbDhFQmp1c2lGYVNybHFZdmVzdmwtOUNHNVg3OWpWS2Y0NUZLa2p2VGloQ1U3ellvaW1HM3NpRkRyYWdueUhhSER5UGJlOWFnMFE?oc=5",
-          "pubDate": "2026-12-01T03:32:31.000Z",
+          "title": "Cae “El Chino”, jefe de sicarios del CJNG en Nayarit; detención provoca narcobloqueos",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbGNkSGZSSFNiaHNkTy1JQy1MTl8zZGJZV2xiQXFUdE9TUktTbzZQVGlPZ01kU0l2OWJrNFd3Q0htLVBNYWc5alRNVk40MlFLdHhQbWR3eHItbjV1dG5MbUhIWVdnWTljc2txdU8wTUN0QmI4QUwzSmxMREtFS05zU0xnYW9zWDRHNjdaSXV4T2NVM2QxMHhhc2pBY0xodjQ4VWl6YTMtaFhadnpnbVE3N2Q4TC11VlJKUkpSOdIB0AFBVV95cUxPSGxnSklXbG9tU0paNm02c1Z2aHFjS1Q3aXFjc0UyTm5KSDNrVk93WnI1TDJsMnNlaW9tYTRlOVRVRmlhbHBpaTRWN1ltZFBLbzBZZlMwaUZTcXFGQVpfV19VRndTemFzNGVVSEhHdnVZc2RvSTIzeF9KQkxYRnhOYldfTEZtb01iVjJaQlVxTjI0ZmhnY3VfeTJWRm9VT2xnSDZmTXhoQ2RZY0NCN3V2VW43SnpjdWdpTWV1SjRWdGRlRVBaaHVGdHQtTXY0Y3F3?oc=5",
+          "pubDate": "2026-12-02T03:24:24.000Z",
           "snippet": null,
           "_priority": "ALTA"
         }
@@ -335,44 +342,44 @@
       "color": "blue",
       "items": [
         {
-          "title": "Kim Jong-un viaja a China en la primera visita de Estado de un líder norcoreano en 44 años",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZlVlVm81aGdUb3FoUnFPUU5TMURjUVRwc1NzYjUtMXZFeDhKd0hzeUN6SmZrYzFteVpSNk9HXzZlRTN6Z3RjemFYQlQ1YkZZakFiME8xTzc5THFmRUhpYjRFYTduejZmdUpOalVPWWlERlBacmxRV1ZpaV9WS2JZWHg2akozNWY4X1dTLVZPTDJ3QlBUSUtCSGdzbTkxU2k3dTdWNVR6X1dhNkJ1aGxmQnJxMWptM1AwV2lERGFxRFc0LTDSAcgBQVVfeXFMUFo0a2dFQUJ6WER6eHlmaGpEWWd2WXduRUt0b3MzR1VnU2tLb0dzbnJKaXAwQXVNRGg0YkthRWczc2NMbjhzMW1ZX0x1M2VNYXZSczVFSEFld2xsYnN2OE5ad2xEWEJ2UUd3Ynpxcl9qUlBhaFlCcWRhQWRMbnlMbGNoN2lJbWRuMUVBQm5SRVdIRGpLcXFLd3g3dDRxenM2MUhzYzhhQV9zVGdkaFVpT3pNN1dlam15RUdGYWZkSjFqZjNZNkJGWTg?oc=5",
-          "pubDate": "2026-12-01T02:30:00.000Z",
+          "title": "Feijóo respalda democratización de Venezuela tras encuentro con Edmundo González Urrutia",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaDh1WkRXVG8xQ3ByWTNCZE1oMnJGb1BWc09rX0xBVWY2R0JIb2xwZWhWR1h4RFE1c2w1X3pWbWVpaDN1Sm9pbHNxYmJiNmFHWklMSUw5Q29MMUpGbnhmRDNfa0dxZy1rU0xzQXlzbXVLZk9mZHBIVkY2dmpXRHZjXzhqZXFqQmN5dmdwcFV4OGtucVVqbTg2YzJFSjVISlVTcTMxYkR2Z2QtWEJNM2pFc3ZUbnFuVmFtbDA3V0dSTW42LU50dGQtWVgwR2hUcjjSAdQBQVVfeXFMUG5fTkNZNWMxdlNwSDBhZ3R2Wl9WYk9UcnhzN25JaUVINXZUSzllT1k3MFRwRmFiVVNiU1UwYk1kRVB1SlYxbm0yT1BSQ3NlNEdwTmJjQXdmZDBQcGtfSnFzWXozS2o5Y3VyVXRqOXV5SUFkeHhXOGRRZ0RvUHJFV3YyN2hFcWxsQzQ5SjZ5UmRNaDJCVTBJNnlwTG9vQTRDVEEta1NGWUNWYWdQYzh5aXNGOTBIaTVWVThvSU5ETTdicTEySTdUa2NyM0lvZGExaDR3MTU?oc=5",
+          "pubDate": "2026-12-02T03:09:00.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Auditoría revela el costo de operar el centro migratorio de Guantánamo",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTHFOMTAxSlhXLU01YXc0bkpuVlBKUXVreWR1QlFKVkpCRHQ5R3J2Z1BMVFVEMHpqVkN2RTlFZGpqSEhOZFZ0SHl1VWJidzg4Sm1kRno5dGp3MGY1dnZIVjVqVHN5RERwZ19rNGc5M1NDQy1IM3hQeEdpa3NGTGZCbUZNd2JlQl91U3NLRUpQLXIwRUhLWVhtNzlvNGpmZS03NktERnVSeWhYWng2bUw1YU930gG3AUFVX3lxTFBaV25XaG9IRy1QN2ozTVFtUUtVcGM1dXBnNHBlYzYxVmhZSFFadXlKOG0wVmpzaURiQXR2U1lxNXlwNGtaZGxlWVlBeGJIRllGTzJ0eHNPWFd6RmxTZEUtT3V2S0ExeWpRZlNyc3VPZmk4bHVzZldndlpydV9uWV8yUExpdEZqZXNzelRNQXFnU1c5ZWJTX2RXMFkxakV4emE4MnMzMHlLQmhsTW52SUI3RnBNcGNsQQ?oc=5",
-          "pubDate": "2026-12-01T00:40:00.000Z",
+          "title": "Rescatan a 360 migrantes hacinados en un inmueble en México",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMF82NFdsYzRYZG9panlhcjJpcVdIcXpUdkhsYWpwS0VIYlFmY3RQRUY5OGNvUU9tM2xWM3RZbkc0eU53VUhubV82N3F0QzBEaWFHd0k5VHU2N3VPRHNWbmRmZmdzUE96S3VVcGxJa1RhM21OWDBFS05QTzJ3TWZiSzhBUzk2YkV2dEFaT0U5VWxUTXNUMVljNUJiV01saW1oTzVHS2cxZ2twcFlXbl9wZEt6WdIBswFBVV95cUxOMF82NFdsYzRYZG9panlhcjJpcVdIcXpUdkhsYWpwS0VIYlFmY3RQRUY5OGNvUU9tM2xWM3RZbkc0eU53VUhubV82N3F0QzBEaWFHd0k5VHU2N3VPRHNWbmRmZmdzUE96S3VVcGxJa1RhM21OWDBFS05QTzJ3TWZiSzhBUzk2YkV2dEFaT0U5VWxUTXNUMVljNUJiV01saW1oTzVHS2cxZ2twcFlXbl9wZEt6WQ?oc=5",
+          "pubDate": "2026-12-02T02:04:09.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Putin podría llegar a Doral y exilio cubano prepara una protesta",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYi1TYmp1T0pmZktWTTNPakJTWFNXall5Sm00SVBIbW1SdUYwYlJEMm0xdUhmeTVoOXhXSmp0T0lPY3lpd19za0htQ2FUc0RrNjJ5cElaeU4wdEtneG1QWmEwS09ZaUh4SVp5THg1Q0FnUDRPWWh1eGZLU3VZTGFkY2FFOEphcktWcVRjX05jUE5kemVCeVFxSU9nOXItWmFiREZIdEZFZTRXM2gybkMxZ0RMVdIBuAFBVV95cUxOcVg2aDZvb3NnVVdOQkJCTlhxdmNwNVRXYnBtM2M5QkdaX0Y0dU41aUFFZDE5MjFLVEFNOUZxWTRhVUFUV3c4ckRoeGJYSURvTVc1aDJrXy1aWDNuMENoT3hocTVIWFpwRlRjUEJqNHpFNGRYQjd1V3VuTTNrZkRqanBZYnl5NDU1U2NQcWFiMkZlVjJMYmN6RklLMVdvNVFTWVlLQ2JDY2dQVHZLaUh2R0lSb3NmZlJl?oc=5",
-          "pubDate": "2026-11-30T21:26:00.000Z",
+          "title": "Embajador de EEUU en España se reúne con Feijóo tras victoria del PP",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUVdxWnNzMDdJRnc1azVGR21lRENaQ0FQNnpDRHFrRjl0ODBVTDF2aEdYTjRjNzI0aFNzaUNLWGlEcjJvamoyYXNPZ01hdUg0VzQzaU5QTFpiNjVJTjdGdjFSbUlmWllYeVZjai0yQUJyZUt0YW5WdEFTbjBZX2xVVHY0RmtMV2lBTXFZcHdoTWxHMnJIM3NCMmxoZUhaaTBralJNetIBqgFBVV95cUxQQWVKYWw2UWU3alhTSTVKR3dwZENKYlE1Yy11TS1IQTRvSUhzenR4Q0dzbmdIVXo2cnZ2dDBlMUc3NExSLUVaSDdMZmRsRFlIei1zNEl5SVlrZllSYUV1WW8yVzdmM2lGR2JOSi1VNVlZMjRQdXhUaUpfSXY5Wm43TjllZ3ViRVVnbWtlSmF4bDRXMjhtUkt2RUQ2NUxmRHV3YVVGYUlybHdXdw?oc=5",
+          "pubDate": "2026-12-01T23:03:00.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Marco Rubio envía un mensaje a Feijóo y anticipa un nuevo capítulo entre EEUU y España",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWkpxVGlCUUFONWFvczRvX3JzcFR3b29qaUh4UDh1Nzk2bGRKQ1F3U0dFU0loZU9GVFRzMnlMb1c5RThidWZlWnJ6NVhKU01HZmZENFltUTNpUm1RaFRPZGVpWEJxRkRFLW1TMWxKc2hpdDU5X2Y3QVVza3I3a1p5WjFGYVZHSzQwamMwWGxHM1N6am01OENqTkFvMUpwSWVhVGlHVVhpSU1fdmh0QW5OVVpMdzdCZFZFRVFZVjllMTFoc0FF0gHKAUFVX3lxTFBSUUF1aHRuWEdpOWNXb0hjLXoyQVhhTWRWdHNyWUZzZG9WVm94cU10U0phSndOWG1JTUstTk1qa0E4elIxdmhnUFBQZ0dqelRrOVVJSVNDZ1ozWlloTjFUQTRnNzZBQTYwbnBtYld3VVVDTTFGTzBYbm1fZFBtSFNwX0xzYWhmc3FVZlgxZnpaMDFERVp2QXRfQUZsdHphVUV5S0R5cVN3ZlBlY2NqNUpnbGpJSG5OTzhPWjZXbnBUbFpBQXFoZ0NrWnc?oc=5",
-          "pubDate": "2026-11-30T19:46:00.000Z",
+          "title": "Investigaciones por presunta corrupción alcanzan al entorno político de Pedro Sánchez",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY0l2WnEzTEx0UlpjT1huZnc3RV8xZkdVaDlYcjIzLW11UDVDV3M4OVcwUWhObS1RTWJnR0JUNVB3S2MtbmlOdHVZelZfa04yNThfbEdmcWRpbGcteTgzSnBxVVNjS2dadVZod2JGcVBQemhvVDdtNDhQX0dhM2FYWXRsMlpVUFJoTUlMV19tWmlXajlOX1NqTHg5QlZPcXlsMXBZRzR3QWp2M1pqcldnQ2g0ajQxR0FUZE1tZE1MTGgyOEx6bHfSAcsBQVVfeXFMTUl5T3BWNHdiWHA2YUtDb25CWDJmTm1wZmJIeFJ1LW1oLTRSeVVBT2tNbm9vc0Y4OVR5empWTm5ianN2RHlUaHVFZGZlN21sNEozVDhqeER0cnFuSEVqeXZJR2ZPUS1oUTAzMEI1TmFwdUpWVEtlWjFiaXFwby1ZSkVxMkVuZUxzWHA0anJ0S0prNS11eEZYU1lBcWIyUi1XY1pXbjdCRmtaTkhCNU1yVjltbUU4ZnU4dVNkSkNKZk0yaHVpMmRzVTg2YXc?oc=5",
+          "pubDate": "2026-12-01T21:43:00.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Venezuela: María Corina Machado promete \"condiciones súper competitivas\" a inversionistas extranjeros",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaHZBalFsN2Rrd3I1dW9sUTBTWU8yTjFYUVU0WE5NQUtfcVZjMnVtajVkRjlVWk5ndDFEMHUyNmV2d0pVa2sxNlRwNEJvV2l1cENTWTFIdHJXSDk4VU56UWNzUDgtUTRwSTZNbDdCaTZRVWlXR2JZUXJNcFZ6ZmhlbnVlbnNxU21MVldiVXo1V29PT1dmZlFfbTVlZ3p2OVYweWFjMEdCZzlzRzBndmJ5alNUY1BQa2d4dXZGeVZTUzBZUzhHQ2hUVWZ6OXZIdVlVM0pfd0dCbEZuaV9vaGI3NVZ6QVhud0g1ZGFkNkFFTdIB7wFBVV95cUxOaHZBalFsN2Rrd3I1dW9sUTBTWU8yTjFYUVU0WE5NQUtfcVZjMnVtajVkRjlVWk5ndDFEMHUyNmV2d0pVa2sxNlRwNEJvV2l1cENTWTFIdHJXSDk4VU56UWNzUDgtUTRwSTZNbDdCaTZRVWlXR2JZUXJNcFZ6ZmhlbnVlbnNxU21MVldiVXo1V29PT1dmZlFfbTVlZ3p2OVYweWFjMEdCZzlzRzBndmJ5alNUY1BQa2d4dXZGeVZTUzBZUzhHQ2hUVWZ6OXZIdVlVM0pfd0dCbEZuaV9vaGI3NVZ6QVhud0g1ZGFkNkFFTQ?oc=5",
-          "pubDate": "2026-11-30T18:20:00.000Z",
+          "title": "Millonarios testaferros y miserables desprotegidos, la realidad cubana",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdDhHVkpFWkJTTnU3bm45Z1U5UTdsTVhDdmxINlhCUzFYQjYwVzN3WkJhS2tYd2hlVS1UYnA3VmJEbkNnVk1NZHRsYVZhbjRNb1JORXdrVGtsd3RKOFZwMXdmMWtPbFlWZFlmQnp0UHdaNThZejl1YkxoU1FJQ0MyaF95cmZQZ29GWUdtaWw1U056V2swTk5FUG1rVXU1VWV1X0ZCUlZHRzlJUVAxZWI4UEdWbGJyRk9Ral8zQ3RuRmx6TEFBeFHSAcsBQVVfeXFMTmpZcWlaQ01YaHVrTnRsWVlIQnExemNKY2k4NG43Z3NPMFFhVmdYNUZuSWswWmR2NVV5WVdhYmVtOVY1alRzWVhLQi1wS1dvWmpQTDg4bjVqeG9pTldKSTQ2Skt0bHBPdVRBZ1hINEJKT1MyUUFReEY1LURGR2pObXlwX3NNcFJJWnF2eGxnTjBZRmhld1V3NjlLYzNUeUp3eGtmQnhFd1VuaVY2bmZpNERQVWI0X1FVVTRQS1BBblhmbVVWUFhCdlZncmM?oc=5",
+          "pubDate": "2026-12-01T21:23:00.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Medios: SpaceX y Tesla cerca de alcanzar un acuerdo de fusión",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbEhLTDFIeFp2VHhkcG55UkEwZ253YmJqNUR2eHY5QVZnZEprSVZGRERhQXduc1YwLVFVNmYwTlNnZlk5ck9XU1I1MFJoejJfLVQ2UFJFMlF6SDljdmk1dWxhdklVVHRsQVRhQmNJcGhrbmJsanRRb0FyYlRaNW9HYkZ5YTNGZEFSNnhJNWdKQ2ZVem9hbGhEMDJSRkR4R0tScHhUTDNPU25hd9IBrwFBVV95cUxPZ18wSDBRLU5NU0tUVVY0d2NWV1B3VGctcU1EUWFHTVpCbE8tbk85aGF5S2w3SFFscW1pMW1NSVpDTmhpRkNSYy1SQ0M5SUpKTmFFWm9GX0xMZFJzRFU2R2g2dG11cnpTUk4wOXBOYTMwWFpZenZaR3gyeVFiMWJOWU11Q3h0RDdRN3pBRWNvY0k2WEtqaFVlZnRoZkw4WlR4MFV3N3BULTdDblQ5X3ow?oc=5",
-          "pubDate": "2026-11-30T17:04:00.000Z",
+          "title": "Deyanira Nieves: el cuestionado expediente de la jueza que ahora revisará credenciales del nuevo TSJ",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaTQtRUdMRy1Kb3F2MGpHZ1pGclRmLXljbkRuVEdERmJxeVhlWHhOZVAwcXo5dWpYZG4tWEQxOWVydHBFeDE1T2M4UWFGeXN4cjhmak5SVVFpN2RXLUExQ01JcnE5dlRCRVAzaUFuODd5THhLcHBqN1N2YzFleXFxU3BjcUdxOFB0YjRLM0lfWkg5S0lHbjRGaUh0MkJQNElKR1A0VkRXa0pabGNvNkM2RWxRc2U5SUNWc1NOV2ljdnpQdmNnVkRzUzlzVy14amh2S1FRLTNSZ0FXQzZVOWI3eURCaTktckNTcGfSAe8BQVVfeXFMTjZXMTZfa0dya3ppNnNFOXM5MnVKaDBVa0dKZXpObUZVMVkxQ1RMQ3ljWlRYNXVFUUVkVktERXRYWC0yN25ORF9UR3RjSl8xXzBOSTN1LTBfYktOOFNXWG5NUThzTnowLXNRZ2N0OFV3MzhnVk9iNV9KNzhLU04zakNMbUI5WGRyU0Z0WkpHRlE1aVdycXBKbTdPX2ZoWVlpR2tPdnFFVHgxVmZNUmM2ZHBfRVd2SUl0RUlUSE94VGVCZjFGdW5FYXNaWjRIYjJ5R2VoM1pnUHhEeUYza1ZjYmJocmtWeTZDaHZNOTh3Rm8?oc=5",
+          "pubDate": "2026-12-01T21:15:00.000Z",
           "snippet": null,
           "_priority": "ALTA"
         }

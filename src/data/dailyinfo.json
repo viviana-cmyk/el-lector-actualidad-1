@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T10:05:41.092Z",
+  "generatedAt": "2026-12-02T07:37:13.956Z",
   "dia": {
-    "nombre": "Día Mundial de la Lucha contra el SIDA",
-    "descripcion": "Se conmemora la respuesta global a la pandemia del VIH/SIDA, promoviendo la prevención, el tratamiento y la eliminación del estigma hacia las personas afectadas."
+    "nombre": "Día Internacional para la Abolición de la Esclavitud",
+    "descripcion": "Se conmemora la adopción de la Convención de la ONU en 1949 contra la trata de personas, recordando la lucha contra la esclavitud y la explotación humana en todo el mundo."
   },
   "dia_en": {
-    "nombre": "World AIDS Day",
-    "descripcion": "It commemorates the global response to the HIV/AIDS pandemic, promoting prevention, treatment, and the elimination of stigma towards affected people."
+    "nombre": "International Day for the Abolition of Slavery",
+    "descripcion": "It commemorates the adoption of the UN Convention in 1949 against human trafficking, remembering the fight against slavery and human exploitation worldwide."
   }
 }
