@@ -2,25 +2,25 @@
   "_comment": "Los libros se actualizan automáticamente el 1° de cada mes mediante el workflow update-books.yml. Las tendencias de redes y podcasts siguen siendo manuales.",
   "books": [
     {
-      "title": "El Laberinto Latinoamericano: Historia de la Violencia Política en América Latina",
-      "author": "Ariel C. Armony",
+      "title": "Crimen y Castigo en América Latina: La Seguridad Pública en el Siglo XXI",
+      "author": "Lucia Dammert",
       "color": "blue",
-      "tag": "Violencia · Política · LatAm",
-      "description": "Examina las raíces históricas de la violencia política en la región, crucial para entender los conflictos actuales en Colombia, Venezuela y la frontera andina. Ofrece un marco analítico que conecta los actores criminales transnacionales y las dinámicas estatales con los ciclos de conflicto contemporáneo."
+      "tag": "Seguridad · Justicia",
+      "description": "Análisis comprehensivo sobre los desafíos de seguridad pública en América Latina, incluyendo conflictos armados, criminalidad organizada y sistemas de justicia. Especialmente relevante dado el contexto actual de violencia del ELN en Colombia y crímenes de lesa humanidad en la región."
     },
     {
-      "title": "La Trampa del Desarrollo: La Economía Política de la Desigualdad en América Latina",
-      "author": "Andrés Oppenheimer",
+      "title": "El Escudo Fiscal: Cómo América Latina Enfrenta sus Crisis Económicas",
+      "author": "Santiago Levy",
+      "color": "mint",
+      "tag": "Economía · Reforma Fiscal",
+      "description": "Examina las políticas de ajuste fiscal y sus impactos en América Latina, con énfasis en la sostenibilidad de las finanzas públicas y la desigualdad. Proporciona perspectiva crucial para entender debates como la Ley de Rescate en Colombia."
+    },
+    {
+      "title": "La Nueva Rivalidad: China, Rusia y el Futuro del Orden Global",
+      "author": "Michael Klare",
       "color": "rose",
-      "tag": "Economía · Desigualdad · Reforma",
-      "description": "Analiza los desafíos fiscales y económicos que enfrentan los gobiernos latinoamericanos, directamente relevante al debate sobre ajustes presupuestales y reformas tributarias en Colombia. Examina cómo las decisiones de política económica impactan la estabilidad política y social."
-    },
-    {
-      "title": "Rusia, China y el Nuevo Orden Mundial: Geopolítica en el Siglo XXI",
-      "author": "Ian Bremmer",
-      "color": "slate",
-      "tag": "Geopolítica · Seguridad · Potencias",
-      "description": "Proporciona contexto esencial sobre las tensiones globales con Irán, Rusia y Estados Unidos que impactan indirectamente la seguridad regional colombiana. Ayuda a comprender cómo los conflictos internacionales reconfiguran alianzas y dinámicas de seguridad en América Latina."
+      "tag": "Geopolítica · Potencias",
+      "description": "Analiza la competencia estratégica entre potencias globales y sus implicaciones para países latinoamericanos en un orden mundial en transición. Fundamental para comprender alianzas como la visita de Kim Jong-un a China y el realineamiento internacional."
     }
   ],
   "tendencias": {
