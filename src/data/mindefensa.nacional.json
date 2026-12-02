@@ -1,70 +1,70 @@
 {
   "fuente": "Ministerio de Defensa Nacional — Observatorio de Derechos Humanos y Defensa Nacional",
   "documento": "Seguimiento a Indicadores de Seguridad y Resultados Operacionales — 2026",
-  "periodo": "Ene-Ago 2026",
+  "periodo": "Ene-Oct 2026",
   "generado": "2026-12-02",
   "homicidio": {
-    "casos_2025": 9256,
-    "casos_2026": 9434
+    "casos_2025": 11581,
+    "casos_2026": 11537
   },
   "hurto_personas": {
-    "casos_2025": 194903,
-    "casos_2026": 179684
+    "casos_2025": 248627,
+    "casos_2026": 219465
   },
   "extorsion": {
-    "casos_2025": 8436,
-    "casos_2026": 8717
+    "casos_2025": 11035,
+    "casos_2026": 11344
   },
   "hurto_residencias": {
-    "casos_2025": 17237,
-    "casos_2026": 16290
+    "casos_2025": 22008,
+    "casos_2026": 20585
   },
   "violencia_intra": {
-    "casos_2025": 93509,
-    "casos_2026": 105108
+    "casos_2025": 120808,
+    "casos_2026": 129298
   },
   "hurto_automotores": {
-    "casos_2025": 6247,
-    "casos_2026": 5838
+    "casos_2025": 7925,
+    "casos_2026": 7451
   },
   "masacres_casos": {
-    "casos_2025": 65,
-    "casos_2026": 72
+    "casos_2025": 77,
+    "casos_2026": 87
   },
   "masacres_victimas": {
-    "casos_2025": 232,
-    "casos_2026": 260
+    "casos_2025": 270,
+    "casos_2026": 307
   },
   "secuestro_casos": {
-    "casos_2025": 208,
-    "casos_2026": 159
+    "casos_2025": 270,
+    "casos_2026": 273
   },
   "secuestro_victimas": {
-    "casos_2025": 434,
-    "casos_2026": 238
+    "casos_2025": 593,
+    "casos_2026": 374
   },
   "fp_asesinados": {
-    "casos_2025": 135,
-    "casos_2026": 73
+    "casos_2025": 155,
+    "casos_2026": 98
   },
   "fp_asesinados_ff_mm": {
-    "casos_2025": 74,
-    "casos_2026": 41
+    "casos_2025": 87,
+    "casos_2026": 54
   },
   "fp_asesinados_policia": {
-    "casos_2025": 61,
-    "casos_2026": 32
+    "casos_2025": 68,
+    "casos_2026": 44
   },
   "fp_heridos": {
-    "casos_2025": 550,
-    "casos_2026": 545
+    "casos_2025": 680,
+    "casos_2026": 686
   },
   "fp_heridos_ff_mm": {
-    "casos_2025": 363,
-    "casos_2026": 371
+    "casos_2025": 460,
+    "casos_2026": 450
   },
   "fp_heridos_policia": {
-    "casos_2025": 187,
-    "casos_2026": 174
+    "casos_2025": 220,
+    "casos_2026": 236
   }
 }
