@@ -59,7 +59,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - name: Clonar repositorio
         uses: actions/checkout@v4
@@ -91,4 +91,16 @@ jobs:
 
       - name: Publicar en GitHub Pages
         id: deployment
+        uses: actions/deploy-pages@v4
+        # GitHub a veces no "ve" el artefacto recién subido ("Found 0 artifact(s)").
+        # Si falla, esperamos y reintentamos una vez en lugar de tumbar la corrida.
+        continue-on-error: true
+
+      - name: Esperar antes de reintentar publicación
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+
+      - name: Publicar en GitHub Pages (reintento)
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
