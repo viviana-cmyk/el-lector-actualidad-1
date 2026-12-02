@@ -1,10 +1,17 @@
 {
-  "generatedAt": "2026-12-02T07:36:55.807Z",
+  "generatedAt": "2026-12-02T10:01:41.244Z",
   "outlets": [
     {
       "name": "Semana",
       "color": "blue",
       "items": [
+        {
+          "title": "“Ingenuo” y con “ceguera deliberada”: las acusaciones contra el CEO de Nvidia en el Congreso de EE. UU.",
+          "link": "https://www.semana.com/tecnologia/articulo/ingenuo-y-con-ceguera-deliberada-las-acusaciones-contra-el-ceo-de-nvidia-en-el-congreso-de-ee-uu/202612/",
+          "pubDate": "2026-12-02T03:52:12.000Z",
+          "snippet": null,
+          "_priority": "ALTA"
+        },
         {
           "title": "Tabla de reclasificación tras golpe de Millonarios al América: así van los cupos a Libertadores y Sudamericana",
           "link": "https://www.semana.com/deportes/articulo/tabla-de-reclasificacion-tras-golpe-de-millonarios-al-america-asi-van-los-cupos-a-libertadores-y-sudamericana/202600/",
@@ -16,12 +23,6 @@
           "link": "https://www.semana.com/loterias/articulo/resultados-de-las-loterias-del-huila-y-la-cruz-roja-colombiana-este-martes-1-de-diciembre-de-2026/202612/",
           "pubDate": "2026-12-02T03:58:12.000Z",
           "snippet": null
-        },
-        {
-          "title": "“Ingenuo” y con “ceguera deliberada”: las acusaciones contra el CEO de Nvidia en el Congreso de EE. UU.",
-          "link": "https://www.semana.com/tecnologia/articulo/ingenuo-y-con-ceguera-deliberada-las-acusaciones-contra-el-ceo-de-nvidia-en-el-congreso-de-ee-uu/202612/",
-          "pubDate": "2026-12-02T03:52:12.000Z",
-          "snippet": null
         }
       ]
     },
@@ -29,6 +30,13 @@
       "name": "El Espectador",
       "color": "peach",
       "items": [
+        {
+          "title": "Corte Constitucional busca respuestas por abandono y desprotección a habitantes de calle",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTDBHREZaQTI4a0VUUTdhY2lxYXVETXRLcDRaN3RwRkQ0eW5tR0s5ZjQ1aFNKWVZCbm43cjRoQXBVR1hkQkNETUJNanp3T2RreXJvU3dkeEE3WHhKZC0tNUduTExMb2hmQW9oOU15dmplZHFTb0NnQVdUb2lLRWIyTFJ3YzFDTzdRbFRPN0k2ckNUNVVNekNXZF94OEFJY01HQ25ZZ1Fqd1VBM2hqaVRqbnZSLWVXNTFDbnRnam8wazczdHo3VlHSAdoBQVVfeXFMTllmWkFZR0lnMGNZdWZjMEZVazU5NDVybHdWRTlnc0E4LXBxT0xrbmV3Z09xb0QwdmVWakQ0dnkwQjQ3YmE1TnFvX3ZiVnh6RldfN092VUNMaWVrd2xfdy1PeUx0bGNLbnI1RTljRE5HSVc2MTFzM3NHc0d2d2pHaG4yYjZoQ0xYdFVwV2ZWR01BVnJYUjJDTGNVdmlLem5NcEhHXzZmN2hKTWloWl94WTg1TjR1TlZEUE5kUzVka3ZJQUhuUmNEZmJsZmoxSTZCTS1IU2NNcEl0YWc?oc=5",
+          "pubDate": "2026-12-02T02:44:11.000Z",
+          "snippet": null,
+          "_priority": "ALTA"
+        },
         {
           "title": "Inversión y lucha antidrogas: lo que hablaron el vicepresidente y el subsecretario de Estado",
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcWFPODhnSnlCTE1Ba2VsVVVzaUIxMnZGTmdRc0NUUHFMeDdIQUUwTEVnelJqLUtKTFp3VzNndUFqbnRNWHpJLUVMOW1XNWdwOGlNU2hKSzFRbVZ5d0ttY1NXMGNIamJhVGRBazlrT1hXQ2Nlb3pzVGVaNFNtNW1CbGFIcW1WVDJwNlZabGpHNDdJb1pZcms3dkxGUmZ6aXUtTmZGMUU0REoydDlzbDBQN2FQdmp5c1l0NHdtR1R3M1pBR3lEdnpJSFdRTlZXZ05M0gHkAUFVX3lxTE8yZDJsbjZyREZCUU04bEVlLTNENnByenQ0OUZuVVlKVXlUaDZCbF95Q0tyNmo3dld3aUxfb2F4V1dac2xjV2dkZzV0VFRpa2hnNzJnbGR0YUxYVk53aVdyU3VqQ196NzhzQ2dncl9ESUFVa0RLUDFtcXVERWdkV0pfWXBsUnlmalJNNFhpYmZrYmx6WVlyMFdCdkN4TnJaT25qbzU4cjZOb1RLM25CTFV1WUItZldSSS1raDFieWl5TWhOSGg3SkJMZU0zcFA2c3VKSzk3V0dTSkJiOGdTaXBrUTdYRA?oc=5",
@@ -44,13 +52,6 @@
           "_priority": "ALTA"
         },
         {
-          "title": "Denuncian aumento en expediciones de pasaportes diplomáticos durante Gobierno Petro",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSmJLWmpOTkZkTTlqOFowcDRHS0o2MDUyNlUxSTB3ckpGYy1TLTNtS2llaS1Pb1JQMHpibU95dDJKN05nbVZ1QkpCUXJkSUMyMUoyaHdaTjlVNENvRU9uRVI4QlVGR2w2YTY0UmJLUmc3cm1ZRFdwRmZYZUo3YTJPNFllY0lPaHBsOW5hWXJNaVozN3dVLWtqSlMzVFAzRUQyX1BhOHBSQU1ENHZHajlaSGRVUjRhS3pJZTBGNURzNk9sUzhraDUtQmNDczBtOTJiMFRr0gHTAUFVX3lxTFBKYktaak5ORmRNOWo4WjBwNEdLSjYwNTI2VTFJMHdySkZjLVMtM21LaWVpLU9vUlAwemJtT3l0Mko3TmdtVnVCSkJRcmRJQzIxSjJod1pOOVU0Q29FT25FUjhCVUZHbDZhNjRSYktSZzdybVlEV3BGZlhlSjdhMk80WWVjSU9ocGw5bmFZck1pWjM3d1Uta2pKUzNUUDNFRDJfUGE4cFJBTUQ0dkdqOVpIZFVSNGFLekllMEY1RHM2T2xTOGtoNS1CY0NzMG05MmIwVGs?oc=5",
-          "pubDate": "2026-12-01T16:52:40.000Z",
-          "snippet": null,
-          "_priority": "ALTA"
-        },
-        {
           "title": "Nuevos cuestionamientos por títulos académicos sacuden al Pacto: esto responden congresistas",
           "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxONVZWY0dJZjJOUVFjRHpiZjZVandXTV83M3lkeFY5OE4yVjByS2lHXzk3WU80RHlmVW9XZEx1Y2k5TU1uek9IeTdHVGNHY1VEZjZ3aHZGMnZaRmdPMzlwc2VfVEMxeVpqeEdyNDkyUVVOU3d2WTFqb1F2ZTlxTmxMMF9pbGkxZE9FZjcwbGJ2UmhXSlBpeHZPVGgxekdFa2c0cFpfRVZ4YzNFLWR5VHJQMlVrVHNxWEM5bmp1dzM5SVJuWWZHTDhUOGR3RVpHam9LUF96T25FdmdzT001UmZ5SU9QNVQ2ZG5Kd3FWRzVFNDVEbzk3WkI3M0JvMy1mc2paTF9aVWZEX3pNZlNC0gGMAkFVX3lxTE41VlZjR0lmMk5RUWNEemJmNlVqd1dNXzczeWR4Vjk4TjJWMHJLaUdfOTdZTzREeWZVb1dkTHVjaTlNTW56T0h5N0dUY0djVURmNndodkYydlpGZ08zOXBzZV9UQzF5Wmp4R3I0OTJRVU5Td3ZZMWpvUXZlOXFObEwwX2lsaTFkT0VmNzBsYnZSaFdKUGl4dk9UaDF6R0VrZzRwWl9FVnhjM0UtZHlUclAyVWtUc3FYQzluanV3MzlJUm5ZZkdMOFQ4ZHdFWkdqb0tQX3pPbkV2Z3NPTTVSZnlJT1A1VDZkbkp3cVZHNUU0NURvOTdaQjczQm8zLWZzalpMX1pVZkRfek1mU0I?oc=5",
           "pubDate": "2026-12-02T01:59:07.000Z",
@@ -58,16 +59,16 @@
           "_priority": "ALTA"
         },
         {
-          "title": "Restrepo habló de próximas “Milagro Weeks”, ajuste fiscal y alianzas con el sector privado",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeGc5UzNSU0FCNWczTDJyQWF6Mkhid3dWa0ZvSUcwbkI4YWdMS2wwSkxGZW11NVRmd2NvaUstYW5Hel9haDYxLUx4MVAwMG1meXZUTmlYMzJQN3BfTk9JMUdkczB2N0J5SWFHdlFhMVRjUVpuQkV5eHNpRlI2cWQ1M2QtS2JCU3VxTm5EXzlrcHdZbUxKQVJtV2l3ajhDM1Z1S1g3d0RVUF9kbUJxUGtWMlM3YlBtdmlpNVE0d29GMEwtYkFvM0lDU1JBa2hTbkF3d0tBUk9VNGnSAdgBQVVfeXFMTnhnOVMzUlNBQjVnM0wyckFhejJIYnd3VmtGb0lHMG5COGFnTEtsMEpMRmVtdTVUZndjb2lLLWFuR3pfYWg2MS1MeDFQMDBtZnl2VE5pWDMyUDdwX05PSTFHZHMwdjdCeUlhR3ZRYTFUY1FabkJFeXhzaUZSNnFkNTNkLUtiQlN1cU5uRF85a3B3WW1MSkFSbVdpd2o4QzNWdUtYN3dEVVBfZG1CcVBrVjJTN2JQbXZpaTVRNHdvRjBMLWJBbzNJQ1NSQWtoU25Bd3dLQVJPVTRp?oc=5",
-          "pubDate": "2026-12-01T21:19:19.000Z",
+          "title": "Presidente de Fedemunicipios pidió a alcaldes apoyar \"rescate fiscal\" de De la Espriella",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOblNVb1JFOW9JZTVJR1Q4TzhaRGp3akFsZWNacVp3b0ZlNVhCRWtjREE0Z1FPZzFiVVpSRkpEX1J5cmdaQVFleWRTeUdaUEp6dDkyVUdQQnNoSUI5Uy1KdERydXRQMnFjeFpGWnV1UnZCcFNaMlQzcGtnRXpKRk1zZlo5ZHI2UlBfVVc5NHNKNWlVN082QTNzU0ttaVhLZXFhUVN4RTg2M1hxM0l5S3Z5TkhVVG82aDFKQk42cjB6UGFmWUJSLW00VWRNOEVwblNWUEM0bmtiNNIB1wFBVV95cUxOblNVb1JFOW9JZTVJR1Q4TzhaRGp3akFsZWNacVp3b0ZlNVhCRWtjREE0Z1FPZzFiVVpSRkpEX1J5cmdaQVFleWRTeUdaUEp6dDkyVUdQQnNoSUI5Uy1KdERydXRQMnFjeFpGWnV1UnZCcFNaMlQzcGtnRXpKRk1zZlo5ZHI2UlBfVVc5NHNKNWlVN082QTNzU0ttaVhLZXFhUVN4RTg2M1hxM0l5S3Z5TkhVVG82aDFKQk42cjB6UGFmWUJSLW00VWRNOEVwblNWUEM0bmtiNA?oc=5",
+          "pubDate": "2026-12-02T00:45:00.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "\"Actuaré con firmeza\": De la Espriella firmó decreto de líneas de base sobre San Andrés",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOajg0aWxuN3Z0dWxteFRUVmJMdmdrM2pYLUk0X0pBVGxEdm5GZ1VEbWk1Q2std0dNWEZWSTV6RzhuMmVPbjh6TjRNZ1NPWFJYbThDcnR0QnFYTDNBejAyN2g3SXQ4U0h0V0lEdGtVRzFabzR6aW5FZGNUWDZjUVZZN1hBWmlWaEstSG9vbzVQbEJpZ2FPY01fZm5WeWNoeTFJTzlsN1lxZTdTUmNuSVpRSXlDMzhVanhjTEVKUGJTUkzSAdQBQVVfeXFMTlBOT1RwNWlPQUdOWV91c3B1QmFsZjFDTUZ1eWZRT29FQmQyd1M4OFN0SzFNbVZrQTNYSDNjYWlIWmJwaHcySnl2cnJlT3BScEFFaHpfNW1tTk1odFR0U3oyU0ZhcU5Wc0l3T2V2dGJad1QwVmgzLXZmNlV5MGladk42d1dTRUdSMzVPbDdfUkxhLU14cTdweDI3bGtmV2RIZ0loMGhhSE1GTkh5dDF5TFFmdEFvazFKQWx0V0UwejZzaVRHTklxTTVLUHVTQm1LWFlELVI?oc=5",
-          "pubDate": "2026-12-01T12:52:42.000Z",
+          "title": "Corte Constitucional ordena medidas urgentes de salud para reclusos en La Picota",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMnRyOHhOaGV0Qng1OGJ1NmpXaDRybWxndnNkc1FVR0cydlBqdFN1X0FOaHdoSjA3eUJ3QUJaUmg4VXlKWGlRYlVPNmZoa2M2QkRMdUNaY3lZZUhDQmhMSjluNGFUX0pEY2t4RFIzcmlITDJ3VnE2dUdHUWltNkdKdTN4d3NfS1AxLW9NXzU3MldUZXJudmZWbkdRRGZ5di1IbENxcjFkYnpVRVZjbHdHeUsxNFpFMHZIdUlR0gHPAUFVX3lxTE5jVXFKcW1heEpBS1pOU05EOGs2dUVQdlVGa09idUU3T25qampEY2QyTHVBOXRIXzZvUlVtQkhacVBRRzZlSXRuNi1pWFk0eEtpTnhZTWZ6NVNFN2FtWTVvSXl1RlMxY0FIZ3BFUUh0Q19DckxRX3VnZW9WMk41UndtTFdPSWREaG42NHNJX2V2aHBIVjNyY3dXWDhYdXpXM3REZzRoOE1wU0ZXM1dwTFNhS0lyUjRjZDh6T1JxV0NqSFNwVlJWNVV1ajB6TXJGWQ?oc=5",
+          "pubDate": "2026-12-01T21:22:54.000Z",
           "snippet": null,
           "_priority": "ALTA"
         }
@@ -78,31 +79,10 @@
       "color": "rose",
       "items": [
         {
-          "title": "Explosión en cadena de tres minas de carbón en el municipio de Paz de Río, Boyacá, deja un saldo inicial de dos víctimas y un desaparecido",
-          "link": "https://www.eltiempo.com/colombia/otras-ciudades/explosion-en-cadena-de-tres-minas-de-carbon-en-el-municipio-de-paz-de-rio-boyaca-deja-un-saldo-inicial-de-dos-victimas-y-un-desaparecido-3606126",
-          "pubDate": "2026-12-02T00:45:15.000Z",
-          "snippet": "El accidente se presentó en la vereda Sibaría, del municipio de Paz de Río, en límites con el municipio de Sativasur.",
-          "_priority": "ALTA"
-        },
-        {
-          "title": "Video | Robo en tienda de celulares en el norte de Barranquilla quedó grabado por gafas y cámaras de seguridad: tres jóvenes armados participaron",
-          "link": "https://www.eltiempo.com/colombia/barranquilla/video-robo-en-tienda-de-celulares-en-el-norte-de-barranquilla-quedo-grabado-por-gafas-y-camaras-de-seguridad-tres-jovenes-armados-participaron-3606157",
-          "pubDate": "2026-12-02T05:26:24.000Z",
-          "snippet": "Los delincuentes irrumpieron en el local y amenazaron a las personas que estaban dentro. Se llevaron los productos exhibidos.",
-          "_priority": "ALTA"
-        },
-        {
-          "title": "Reaparece carro Spark azul que intentó subir a un puente peatonal en Bogotá: conductor terminó esposado y habría intentado evadir retén en Yopal",
-          "link": "https://www.eltiempo.com/colombia/otras-ciudades/reaparece-carro-spark-azul-que-intento-subir-a-un-puente-peatonal-en-bogota-conductor-termino-esposado-y-habria-intentado-evadir-reten-en-yopal-3606159",
-          "pubDate": "2026-12-02T04:44:25.000Z",
-          "snippet": "EL TIEMPO conoció que las sanciones al carro aumentaron a 16,3 millones de pesos, tras cuatro nuevos comparendos impuestos en Yopal.",
-          "_priority": "ALTA"
-        },
-        {
-          "title": "Taxistas de Barranquilla estarán bajo vigilancia durante diciembre para evitar cobros excesivos: así pueden denunciar los pasajeros",
-          "link": "https://www.eltiempo.com/colombia/barranquilla/taxistas-de-barranquilla-estaran-bajo-vigilancia-durante-diciembre-para-evitar-cobros-excesivos-asi-pueden-denunciar-los-pasajeros-3605929",
-          "pubDate": "2026-12-02T02:23:35.000Z",
-          "snippet": "La ciudad cuenta con mecanismos de inspección y control para vigilar las tarifas del servicio público individual.",
+          "title": "Caracol Radio denuncia que lanzaron un artefacto explosivo contra el edificio de su sede en Cali: el objetivo habría sido la Librería Nacional",
+          "link": "https://www.eltiempo.com/colombia/cali/caracol-radio-denuncia-que-lanzaron-un-aparente-artefacto-explosivo-contra-su-sede-en-cali-el-objetivo-habria-sido-la-libreria-nacional-3606163",
+          "pubDate": "2026-12-02T09:49:23.000Z",
+          "snippet": "La noticia fue comunicada a través de sus redes sociales. Hay daños materiales en el edificio.",
           "_priority": "ALTA"
         },
         {
@@ -116,8 +96,7 @@
           "title": "Pico y placa en Pereira para el miércoles 2 de diciembre de 2026: estos carros y motos no podrán circular durante 14 horas",
           "link": "https://www.eltiempo.com/colombia/otras-ciudades/pico-y-placa-en-pereira-para-el-miercoles-2-de-diciembre-de-2026-estos-carros-y-motos-no-podran-circular-durante-14-horas-3606032",
           "pubDate": "2026-12-02T07:30:00.000Z",
-          "snippet": "La restricción estará vigente entre las 6:00 a. m. y las 8:00 p. m. Consulte los números de las placas que tienen limitaciones de movilidad.",
-          "_priority": "ALTA"
+          "snippet": "La restricción estará vigente entre las 6:00 a. m. y las 8:00 p. m. Consulte los números de las placas que tienen limitaciones de movilidad."
         }
       ]
     },
@@ -126,6 +105,13 @@
       "color": "slate",
       "items": [
         {
+          "title": "Congresistas Aida Avella y Carlos Benavides del Pacto Histórico tampoco terminaron sus pregrados | El Colombiano",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRy1HMEVFWEF5SVNMdHJrWGJpdUUzU1dhSWVNM3BHcW1fQXNIYkYwUVNwcnFGaGVCWjRhc2hpZlByaWFRNXp4V3h2QW9oNDBveV8yWWRwNUJka3R2LW1IWFFfaWg3ajlLVFc0YlZ5R0xvSnNuV2REMHRuNTB5SkhFeUllaURhYkdzMkR1WENhVFZUU2NlMk5xbzFMMGxoOHY2T1hVUmFGV1dITTNqT1ozZ2xNNmtuM2M4QTlpSkJic9IBxAFBVV95cUxNYWk3azlyYWpLTUI2RzBkT3R4bTBxNEM4dW1TWGFSNmdoeFhsMGgzVE9sVEgyTDE2a0FVWWFkNzFKTkVTUDRCQWNBbXc4MHBGOXJBdVdlWVNaV2FiR1ZPUWJodmtmcFFXZkt4UURtN1k3RUVqU2VITjVFY0I5MGdGa1FCdTRhM0s4dTFMVDROQzFYMmRJTXItQmgzMmI3bTRZMm1zY1NDcXhHWTE0S0hFeUlEd1VZVy01dXcyY0k2VEhkUHNJ?oc=5",
+          "pubDate": "2026-12-02T02:20:56.000Z",
+          "snippet": null,
+          "_priority": "ALTA"
+        },
+        {
           "title": "Condenan a tres integrantes del ELN a 16 años de prisión por reclutamiento de menores | El Colombiano",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGdmSEpoU2w2NktreVhqOVZRS1V0YjIweXNXSHJuU3V6UHF6d2VGSE5LZUpZUmVncWRBcGxVSU1QRWZZc1U3MEdYeTJLTjNPc1YydXdYQmZPOGF1Sk5DenJZanFjVjN0NEZZSl85ZXp2ZzR4Nml1M3VDdzJNU09nSkp2cmRrWmNfbmFiVVZlWnAzWlVYTkI4VFhHVkRoQXVoLVFzYWdtOUsxZm1yUU9ieUpJaXRNUFdhMmfSAb8BQVVfeXFMTlJJMTA0c05qdTkyc0pKemFnZ0xxdXp1VUFDRl90R1ctdHlKbF9Pek1VZm8zUFkyT2JxV1p6bDBVcDFZaklJV3ZxaDFmQWRDQmlpb2JPZU9oSWVtbVVYYnFNZjhPMDhmMnZCQ2gzRF8wYlNQcHgtVkdMZ0J1YjE2dzY1Zm8ybkpJLTdGMTlHQ3FWb0owWG5nUmxodmJDMTVwbndONEdHYjEzTExpRUZGTlFHU1RxektDNmU4T3NCdXc?oc=5",
           "pubDate": "2026-12-01T20:37:03.000Z",
@@ -133,30 +119,23 @@
           "_priority": "ALTA"
         },
         {
-          "title": "Atención | A juicio Jorge Alfredo Vargas por presunto acoso sexual contra cuatro mujeres | El Colombiano",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeldpd2YzME5pcmp0blhNV1hJMW9WNXVDc1NocXFydXhudDNQZlNTM090Y1o3bllTWDNlb0xnbTZDRlJYcXpOelIzTXpISHE0QWdfODQ3TWFhRk81MnkwbWxCYzN1Z21haG9DdlNLN2dVenZDRUF0bTdtbm5JSmJLTjlQWnFiVFNiMjBhbWRWYnVxb05DMXFSRmtoVURteU9tLUxHYUw5eFU0dEVBVE5uU9IBtgFBVV95cUxQNkxBYVVRbEo4Z1ZEY21yNU9RUHdDWW04bC1FdGdnem5XSkJJUXdxSDM0Rml0UGxDWjF2bGlOWTNKVGJwQm9sOGZEWkRDZTdjV0FhaWRsR0tydm1UVThoMWZ5UUVsdWs0M3Q2VnlVbkpkOTFXSVl1YTdubEtVdlBVbGVqcGNTcTFUMmg5RVF3MTREc2tabndmTC1fQjYyck4zd2tmY2xhSEx6Y0xWTlROYTVTdjRUZw?oc=5",
-          "pubDate": "2026-12-01T17:59:07.000Z",
+          "title": "Ayudas del Gobierno para afectados del terremoto no llegan al 10%, según alcaldes como el de Pereira | El Colombiano",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMGM4QjVQQlhGblNyemxJbzhxZDVqMmNNOVUwVzhOQUdudngwdEcyNlAzeHVjdDdzbnFLclZBQy1yOG04bXR1LUhPZzdWLXEwOVNIQXVoX0NIbFN4aWhuRTUzV1hSUkZHSXVQT0M2bWhCaWdYXzFtdlZ5TUtEYko2YlRoZmdIakcyU1FQQ3NsZDNqZTh5aWFHR2c0YUJ4TFNXcUx0Rm1paXBUVnJjNDlXaGcwaHFmeGNCaTYxNzlR0gHDAUFVX3lxTE1TbktWa1duZW1PekpfdmU5ZE92Y2NKV3cyTjFHYWdBT1RpUkdUYmFfdkxmSzh0ZURiQzN0aFpWeFV4X1VheGs0d0RyeVdkOEgwWGI1dXFlWDRxay1QZS1VTTNpN1ozU1hXNG9oOTVVdUZBblZnN2EyWjVKLURqbGNmbXFJQ0pEdURyQ2FpYnVKYTlPUVpXbUo2QWF2QWloQnZKQnRYYjdSaTNKa09QRmtCVWdIX0EyTEhjaXR4THNmM0pLRQ?oc=5",
+          "pubDate": "2026-12-01T14:37:05.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
           "title": "Escudo de las Américas en Medellín: así operará la alianza de 19 países contra los carteles | El Colombiano",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR0dpbHRsTGhSRTFaSlF5TDBSMjRsTWNMcHVRSmI2ZW9LTnpHTWRaY3dqcDloc2hZc2J6MGRtYUNPUXk5R1N0Y3FmVElIX0VVWVBYQnJpTlN5NnZuZjY4c3JhdWhZamtweWF5R3FkempjOEVRR3BvQmJUSzFJNTBMcDVXT0ZNUWpfZjZTRW80cmcwdzM1LXcw0gGcAUFVX3lxTE9qZUhjb2w5YkRnUUd3U0xsOFVWU1hXTk1mS2Y2RC1JOWVHMHd2OHNjRkJCY0xaZlJZN1pZS01iNjFoU0hkV0xkdGlSLVQtbTNYUTBFTGFicjJ4SGp0dm1LM2hJcWZoZGFFSHZnaEowMHV6VUc1WUxMa19rbG93VUZ4SHJ5N2l1YU5PMElVYlpSN3FRZFBOaVFoZWJKYw?oc=5",
-          "pubDate": "2026-12-01T14:49:45.000Z",
+          "pubDate": "2026-12-01T11:55:49.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "¿En qué va la extradición del exmagistrado Leonidas Bustos, condenado por Cartel de la Toga? Minjusticia responde | El Colombiano",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZFFDMDVocFdOMzdFT2VlY081T09jZjFsMV9DN2FINjRQM2JDcFB6em1QdV9ac2tkanIzb0FIakNCRFpOTkMxXzZCZVlkQTNCeWo3TTRLdktxVEVxdzZibGpvR0xVWG05TTZEMjBsWTd1MW1KR3lJb2JlbVRvYWh0NTNWMGVfYVVjRkRhVG1LTmVQb0RTUVNlN1ZpQTRoN2NsQXY1YVliY3VocTZzZ1dOQU41VGhSNXB2SXF4eU9CYTBmSmFJMmhWYVRn0gHPAUFVX3lxTE9oUnpCY3NXRzBnRy13MndlLTdIRFppcl9ycTl4dGhVN1FvcllodVFCZklVNHRKRm1hdVVMeUw0NXdzMVB3a1JNUDRhTThBNmVnNDljTnJkcndxOXFsZmR0MHBZblQxX0M4ZjlDYjNweGFxSEFTU2JBNE01VnVrQnM5OWFocXF3cHBBN0lIUFpRSEh4dGFEVGpLRldkcVpZdEVScEEwOVFpbjhfOXhjb2QwZjFaNzN1VmpQS3BxT0lDcnRFdjBLZVJ1bnprbG1mRQ?oc=5",
-          "pubDate": "2026-12-01T01:20:36.000Z",
-          "snippet": null,
-          "_priority": "ALTA"
-        },
-        {
-          "title": "Alborada en Medellín | No valieron los llamados y hubo gran estallido en la ciudad: así se vivió | El Colombiano",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSWFMcHZuM0JKNjYzd3VSU3Q0SS1DbTUxaS1TRnlUdEtxRFpRUldhZmMyNjhnLS0xNVdXNHk0bTVNbVVyUnFuVlI3RmpqaUNtbDhJODNSaFFvbDVLSVM5d19ma1ZnY3pFTUc0S2d2N3o0d0hYeWljak0yOWlNb29xMGJHcm9sUTRPVVZUVW5JYjhqSWV1QV9XV2lFNWNMTGVBNHR1T21yNm1tSkE50gGyAUFVX3lxTE9GaWFTT1BnUVd6UmJWRjhHTW9GSlhpM05zN3VlV0RLcUJJOGFWSjJNWUYyTmZGTlMxUk9wTFlnMWZWTHc0RGdjZWdTc2NFaUhlQVl5bEJWMkE5bXNDR2tpZ2FHcEhYeE9RYldxblcwY21WZVlDbHZhYXA2U1AyNUx1YUNxY21QTkNscEx1bVNBckMxWV9LYW1odUdDZDRiZDNEazZHbEVBT25Vb1ItTW9KRkE?oc=5",
-          "pubDate": "2026-12-01T06:55:49.000Z",
+          "title": "Colombia perdió 325.000 empleos en un año y se prenden alertas por el agro | El Colombiano",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ3YzU2JmQzAtNEg3dDd3ZHBtcFFqcUFLNFQ4YkZXbUo0TF9DcEk1N1NIWFBTb01XQUpxYkM5ZGZzUl9UZ2U4VWhBMnFOWU9aTU9ydnFaLVNfUEV4SW5hWDZnWnpyenN3TkY5cTUwTkJLX0d3RlJ1cXhxdkkwNUZra2E5aE5FcTR2VFhfaHhFa2VCZnk5cGdxS1VnOTNjWTdBenduWnhjb1XSAa4BQVVfeXFMUDZnek9uaVBhdmhkN200cXZDMGFqRFBwQkNudEllNXVIT1F6ZjNzWDZWTkkzUEg0cVR5U1hUVk9IR1ZpWGNneGRKSHQwOTlXOUlzaEVWczR5ajRFWHlqMXpBSElvVmxqRDhSR3lYNTlqUUNVTVVpZkduaTl2cWZXMFRhMTdkWmRMM05vTHI5aXVQc1NzSERScUxwNEhEVXVoN3BxdHktRmVOWk5YbzBB?oc=5",
+          "pubDate": "2026-12-01T11:15:49.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
@@ -174,6 +153,13 @@
       "color": "cream",
       "items": [
         {
+          "title": "Dejan en libertad a dos comerciantes secuestrados en Ocaña, Norte de Santander",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWjR4S003a2ZPbHJrem14MDhUVFNjZjJlYkdvQU9pVXhaOHZaMlFreWJ0dndORkFGU01ERTRFNXZ4Qi0yYlJ6aUphWk1HRUZsVE5iQTVQYkdvMllYNW8wMjU0M29UZE1CWGN6T3ZZM1N2aVBCWGFXVmFDNVd3Smg4R1RaSzA4ZHh3anZYd3B4NnhWTUp4SFduN3Q4dkZqQ2w1a0lFNW5wQUd4SmdVYjRGemh2dVPSAcIBQVVfeXFMTWJBTGxtRS1mT1hRbkktYi1BMTRmLWNFcHhRcERSOUljWEJITmFXdXFteVFHR3FjZUFBR2c5aDNkZklOd1RKaVFJdXBtanJhTVd1T0xDNXJMd1k0UTJXTE9FQlhibUNHYlVQRzVsS0RGblpwSkJsOUJnam81aHNCcm9jRlMyUWVJWWw5TnlMWFMwWXYzUWVtWEZ0S2MyRnVodVh3YUhrektTS2I5STdIVjJEYV9GR3FEVDVQZ0dxZk1iYnc?oc=5",
+          "pubDate": "2026-12-02T02:27:30.000Z",
+          "snippet": null,
+          "_priority": "ALTA"
+        },
+        {
           "title": "Impuesto de renta del 40 % a empresarios frenaría inversión y empleo: advierte la Andi",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbDBmX3lQSVJtTkNvRlQwWTR0QzM3QUpyMEYzZE0tbWZMaHZoTnZxTi1xQzlsR1U4VTBfeDc2WXZpU0VPTkF3THMwNDhnSm9rbGpYUW1LSGpPVGNfRHNXdTItUGJJeUpvLXE1dnhFeG9jaktOcHdheWx6LVB4bXFLV3YwVlhnSFRWOG1Dc3ZQekhqOEY1T2hxZGtkaTJySTN2eUVZWHN5bmhrRE1MQU02OTJUV2NZcFRJMGJYdjBLRdIBzAFBVV95cUxNaUxQMDJ5eWZjcDRCQzlld0VIa0l2OHlhTzMteGJhdkhxMGY0VzNHTnJCZjZ6UDRINUcyQ0VES1ducmdOQ0o4M0RDU2JRYWc3ejJEQ25Ld1ZQRklTbXFOcjk2ODBuZUR1YlJHaENDVXdxRkVFZHNvbXNQUXFzWktFa1BoNi1na0l0SmxyYnV3LTR1WEZ1WEhoT1FLNkpXdFFfcjJIcE9xdFF1RjJ5ZFE0ZElWV0JReU95Q0F1SGl3bXpOdVpPOFZWcjhyN0g?oc=5",
           "pubDate": "2026-12-02T01:00:11.000Z",
@@ -181,37 +167,30 @@
           "_priority": "ALTA"
         },
         {
-          "title": "\"En enero y febrero es casi inexorable que tengamos racionamiento\": advertencia de Amylkar Acosta",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZWhzb0Vuc3I2S2FSeS1JZ3lnMnBnc1B4LWlUSTlIWUJGTmZBc1lIa09IWVlBcnc4YkJDNDBpeDg4WThvZkZXRHBZZmhSa0kyUnpjcDNDTlZ1aTIzUE85Tzg3aUhwUFFuQWxRdk1NdHF4VTFkaFJTeHRKWWZCaDJJVHdseU9JUXVqelYxTXRNSVVYSDdCN01uWmlIX1pfWDJqNWJGc0gzdWQ0dWNrSWFnekVZZUVDdW9yOTNNOXBvYmo4UEgyTUtjbm1OcmpvUdIB2wFBVV95cUxON202WG1Ed1hnZmhOd2FkRTRaVWdRV2RULWJpNlVXOHhrdW9MMjhyYjdnczg4ZUZPUWZmWHduMGE2MVFiZWEwYVR0bC1YczBaLUc1SU5WVHlGX0dkbnRZQ1g5YzAxNENxNnhLUzJ1aFF6VTRhS2VEQmRCY2hKdi1KdkU4WEI0SFdpazVkbG5NM2xRekszU3FtdTZwTmVhX0RyZnJTTHJ6Uk54cjlYOG1RdlVGYVdyQzBLd184dnpyTlhyZ2o2TlpvTHotUTM4bFVvWDlqM1VmNUFoZm8?oc=5",
-          "pubDate": "2026-12-01T16:59:02.000Z",
+          "title": "Colombia registra 45 lesionados por pólvora en el inicio de la temporada decembrina",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMUVBZ21zWlBhQmhQS2dFSVdnMHc3VkJ4R2t3TEUxbk1vWjNiSXNIeVBOc1NVdUNOMzZEQ3VyYWhMb1Q2a2tNX19aMDR6TDhqbWl5eExTLWg3cU0teUhaMTl2SjdDWUlzWHkzZG8xd1hmb0F6eE1GRl9KVWZhUXotVmZab2R0a2JTa3poQXFUQjhQdDhfbmMycU5KWGdUTXdiMTRhMjdQNlJtNF90NTZTMUF6THFnMHB1MWNj0gHIAUFVX3lxTE04YVp5MXFiYXVGRTREd0M1UnAycWRGWEF6M1FyUGNOOFl6MmpGd0hOX1MtT3hRQVJVQVRpWDRfZ2N5VFRCRkVCMHFVdkxBNm5XNHhpdDRzMmJheHJERV9nZ3U4UlhvU3NmYkN6ZWcwMHpfWUY2Qm9nSHJDZ3lEWXZ1RGRhdFJJeWp4Tmc0OVBwWlJtcFM2d3lXTmxXUHFnTGo1RFdwcEtGR2kzUEFFLTdzb2VTRWppeWo2SGpVQ00xaG9PTDBuSFRG?oc=5",
+          "pubDate": "2026-12-02T00:18:52.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "FUNVIDES pide a la JEP abrir incidente de incumplimiento contra exFarc",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX1FCdVBWblE1eDg3cjZHVkkzZ0VpS2syNHBSWC1EMi1BajRkQ25jMFJEM2p2RThlNElLTlVHQ3RiTldDTFR2eWpSbDc0ZFlNaDNUYzE0dndXQzNqbG1xalNacUJkODY2NFJxdEpWQWdYWXNpZWtjUmZxSHpvMzNxUjVjVk5VNU95YXA2Tko2RkcwYWFHOWxEX2JuaW1UVWpvTVdYRlJTLUVzTEnSAbgBQVVfeXFMT3lSbVRGTXdlVC1TSmVWSGpfbTdGMmhPMWJGLTNXZ1dHS2tFbDNXc21SYXRWd3Q4MEhEdkhvSjNIaG5tdFdvUk5kdUlObVdUZ3N1Y3VEeVBBSVYwMncteVZSNXlyXzZCc3EyRjZjaEdMbHcxQXROUHo4UGJsM3NVY3NLeFg1UGZvbnQxeVdZTmkxVWYwSk80VTl4Mkk3ajNkNGJXOXZVTEM4NWhmYkZzVzNQX19CcU5qYw?oc=5",
-          "pubDate": "2026-12-01T21:46:18.000Z",
+          "title": "Justicia argentina rechazó investigar a Álvaro Uribe por presuntos crímenes de lesa humanidad",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTFRvLWd1SWZRVF90YkVCbjZCVjMwa3JBY01zbGJmSzZNRUwwZ0J6bV82S3JqdDRpRDY5NmNkeTdpNWlxRkctdjdwVV9OWnY5SFRDY0N1ZlFqMUV0eFloNXp1VHVnZWZjX3E3dEJ4U1VZMHlWbDhaQ2ZZZ1JveFpTSWJFb3hkOVdXVGRDcU1mYzRLWVNkUVVhSWpUR3lFVW5mRmYyRzN4U05LNG4zU0t1b0hMdUtJU1ZWbDZZRjAtNnFpQjRxakgtZmxhWV_SAdoBQVVfeXFMTU5QWGpYSURpVF9YU0xnRWp4V0F4dUhpYy1SdEJEUl9lenJGb3ZpUzRPYmhIRzVRalg3OHJPUGxoeFh4NFAzVkVjRFdyQkpiRkxQQVNwU0hhZmdDZnFicXZkTGp1ckw0LWhUM0M3Q2ZrNnpsMl9aRW0wVWFWTDFvbWhQckEwRXJrNHF0OU0xMS1KcVRoQ2xEWDVOc2gtRlVVYmM3bG1Ed3J5VFI4V09EdnZ2eXBVaktsOW4tamc0b1ROTUZRSTRaVnVjRzBtVm5tdWlGRy1aNFpEUnc?oc=5",
+          "pubDate": "2026-12-01T23:49:30.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Abogada de Laura Sarabia defiende su participación en el Fondo de Garantías como un encargo oficial",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUnFiNXBiQ0tzN1R2S0ZSSHdOYUdISkVDeUtWVUhqZGp1ZXpCakl1YnpEZFVBLVk5NjRyREVuX3FSbndRRVdkNzdZWUlYai1kRXE0QzRweGJWc2RxUEh2cXNyQjBpT0Q2eUdOcGhlZ0lGeV9SZFRmN3VqaHVuSDdkV0xHN1JwcndRelJQZndhMU5rREpma3VYSVhkNUREMVJfUF8tZWpQRUM4VVFvYjZPVy1tUEM3aUZ5T1VVZHZZbXA0VThsamZCeGNFekdXOXdyM1HSAd8BQVVfeXFMT2ppSTNhc0tRUy1RYVM5c0ljNFk4RDluMTJBbFBKQUJOWVlGbGJSX05zMGN1UUg3a3owZXU3QnFESDJiM3BBYkJNbTVyeS1TczhlNmhvSVhHY3B4UzZ2dmJLcy0xLVRGV0RQYXduZUtrQ0tCQUxKbDlTXzZQcWZOcldRQkFvVmpMN1dNN2dqY1luQ01aYzRhTVhfeWl4REFZdnNXTXZkd21ZSUhXTjVtUkFLRVg5dlhJOGRla2E1Znpnc281Uk9WNUREZ05HcTQ0QWxiRWhvR0tpMzZJTk44OA?oc=5",
-          "pubDate": "2026-12-01T21:34:48.000Z",
+          "title": "Unidad para las Víctimas acuerda ruta de reparación étnica para 2027",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb3YzaHZKNW5qa1loWHp3Z21qMldFV3ctVFduNEdMbjRUUVFlbW5SZF94SV83cDdaQ1ZfdUE1akJZVDRjSFV4NUJOR2dmQ3NNY0pfM3BvRWkyLWRCZE03cTZuNzktaEJIZjZ5anZaaUpCU29pMUlMRURoalBHcExxb0dSZjNZZVJOVDJZbXNFbWx4X3JrQzRkcXFZTWxYdTQ5dnUxbXUyTmfSAbYBQVVfeXFMTThQRUMtaEpPLUlQVnZjc1RvemRpZW5lWU5xaFdkekdqYW1wS2M2cGxtRzNLVUZQMjdWbkkwM2d1LTh4R2sza0xwc29CcDFpSWVPTkdfWTZmSEVKWU1naDhwSmxJdDVZZUR6NWx6ZGNzWXJXS003ZnBlR0N4cnhud0hyQ0swNS1yM25iWWlPTnpoOVJTOUVMejRpYkl6NzFqS2JiS1pfcXdZc1BINDNDbUFKTkxpYmc?oc=5",
+          "pubDate": "2026-12-01T23:10:02.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Laura Sarabia enfrentará juicio disciplinario por doble función cuando era embajadora",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSlBFMGtTOGM0M3g0eUVQWWlNMzdtSW0yQmxPaUVjSzhmWnQ1bkk5aGJXRjhsQmlLcE5zZjZQd2hneDl5Y2R1Zm1DOHV4ZG1abjBCeTNsNnBNMjA1YVZDYVdMX0lyeXhyQTdudmJ0ZEdNeDhDbm9fMjNjbExyb2NjazZ6aktON3ZUSU14eHlqbFFSMnhMQkdfRThITHRaNERBOXhRRUR1eHltZk1WSUF2d0ZnajZtNEFyOTZDc2FCZ9IBzAFBVV95cUxPMmdaWHdXTTFINWd3T3NqY0RUOFJUUFoyWWs4RlM0OHllaDBtdldiY1FaWGJhUGVyalJJNEhSNEpmZUMtLVU4T2NtbzJpTG1ia0VaLW5kOFZyTTJscXdMUEN1ZTZhb2VIaHNJS0xvX2RlLUtTNS1QWGFyZlNxc0pVUWpxcDhpaEVqUDhldi1mUmRqSlR2dGRCNVp5cEY1VjVsX1dxMkI0UXpQbU91cWtyUFY0ZG1XdzYyS2ItdWcta0JjbFA0RlhyaUdXaUE?oc=5",
-          "pubDate": "2026-12-01T18:39:59.000Z",
-          "snippet": null,
-          "_priority": "ALTA"
-        },
-        {
-          "title": "Dejan en libertad a dos comerciantes secuestrados en Ocaña, Norte de Santander",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWjR4S003a2ZPbHJrem14MDhUVFNjZjJlYkdvQU9pVXhaOHZaMlFreWJ0dndORkFGU01ERTRFNXZ4Qi0yYlJ6aUphWk1HRUZsVE5iQTVQYkdvMllYNW8wMjU0M29UZE1CWGN6T3ZZM1N2aVBCWGFXVmFDNVd3Smg4R1RaSzA4ZHh3anZYd3B4NnhWTUp4SFduN3Q4dkZqQ2w1a0lFNW5wQUd4SmdVYjRGemh2dVPSAcIBQVVfeXFMTWJBTGxtRS1mT1hRbkktYi1BMTRmLWNFcHhRcERSOUljWEJITmFXdXFteVFHR3FjZUFBR2c5aDNkZklOd1RKaVFJdXBtanJhTVd1T0xDNXJMd1k0UTJXTE9FQlhibUNHYlVQRzVsS0RGblpwSkJsOUJnam81aHNCcm9jRlMyUWVJWWw5TnlMWFMwWXYzUWVtWEZ0S2MyRnVodVh3YUhrektTS2I5STdIVjJEYV9GR3FEVDVQZ0dxZk1iYnc?oc=5",
-          "pubDate": "2026-12-02T02:27:30.000Z",
+          "title": "Ecuador prevé sumar más de 20.000 barriles diarios en 2027 al perforar en la frontera con Colombia",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLUdHUDF2RndQdFhjMlBqaUc5MVRCa201RTh5LUViTTJDY193MDBKZGFuVUx5MXdlQXZiLUhWWGI2anc0RzhnWlZQekM4VDRJVEladnpjREIteFF2SVRPWDAxMzQxTU54clQ5X2JxakNERUgzdWs2NzgwVTA0UWx6UGFkQUU1YUFZeHVpRnBfY3NiTUw2azQtLTVTdExjMTJwN3pqUGw5TTBEanlhMjN1YXotdzE1eC0xRFBscXNsWnEzT0daRG9sdHBSNG1lY2_SAdwBQVVfeXFMT0VwZVByOEJWZzlnSkY4RTFYdS1lUzdUakxuVERWaTBxT3dCaGo3ZS12SmxpczZvRTNJYmtfMzNoREpLVG9Cd3p2dzE4d2VsRUctei1MbHpUMFZqZmFweTE0VnQyY3JfdXNUT21NeWpFU1lHNVowSExDRlc1M0pNR2NQUjQ3UEdSRVpiQ2hOWkNXTEktV2REZHFNNWNleFVCU3M0Y0xjaVZtRGJHeXBqTmE3dUlwWFVIYXUxWjhJcnhlcDZ2ZmxzVllGbEEtbE45c2ZKaDVHOFhXQVU0Nw?oc=5",
+          "pubDate": "2026-12-01T21:58:51.000Z",
           "snippet": null,
           "_priority": "ALTA"
         }
@@ -222,30 +201,16 @@
       "color": "mint",
       "items": [
         {
-          "title": "Se enredó el trámite de la Ley de Rescate Fiscal: aún no hay ponencia",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdnBpU2lrTnRTTG15eW1JX1Z0ZG5CczdHd1UxdEpsZlRVajBoWjBlUmdQNEM1Yk0yUmYyWmVEME5oWWRCTkFwVF94QkFEN1pIaXZVRmRVeTBTbWdxWXhDUnFBQXVubDA2Tk9vTFdvcF9CSThNTjRCaV9lSUhuZHJOeEkweEtJcDVPMlJtT1ZvZHl3aTN5NHR4WjBjQmd5b3hmUHJuX25CaXpWdUxBdlRVWnNGT0IwWGQzVlNvWERqMnhkbTFYNmxYRmI1VVPSAeABQVVfeXFMT0pMWVJ5NzVZdHdKclhoRk9vekpJYmpscmlNQ3ltZXl2MnJ1d0otbldsdGcyUXJFYkJmZzBfV0lmNjNwZUZSTFg5VGJRSU14X01vNzlCc2F4MjJWNGItMm1rTkczU0lNZzZxZG1aTFpSZFN5M1RUdm1GNElCRnhNNFhDSTVtYlNpWDhzMkRQVTA0d29yQXZzRzhyejF5U0x3b0ZfRTVfUnZKWWdZdWFoMkR6R2pmZWhFRXB4bzdTYWp2Vmk1aVdtZ2hQSmxYVEJGOS10UFlyWi1FdkUwVUthT1I?oc=5",
-          "pubDate": "2026-12-01T22:25:52.000Z",
+          "title": "Lanzan explosivo contra edificio donde opera sede de Caracol Radio en Cali",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORWtib2lyRVpKdnA5OWIzaXpXeEw1cngwRVluRXJvVlViU2oxdzNNdWFFT25vOW5fVUctSUFMc3UtWFFQaURRVUlQMjJqR0VfblRBRGotYVF5S0xBU0J0RnBqd3drWjlvTWFwS0dUbnJ6VWxpWkNKV3ZzN1VsY1I3Q0hWWVhEM0ptcE1aUE5zdFhLU0xKaklnMDhVYnVlcjdfUzFUQktKMm5ZNURCRVHSAcIBQVVfeXFMTUlybGRNal9uXy1kcnZvUnJpYWtsZ1k3UXQ5S29qdHpIR1NjQUYzTkphN1JYaWJ1SC05TGU0U0lIMDFkWllkM1J0V3RDMjg2bUlqUnFTdkpvaGdCczBoemdFSlU1NmROQzI0dHJ6aG5YLThROVRNQUFFZHpWZjRHbGxMMGpzOWVZRGwtRnQybThVdDVMa09WWFd0ZkIxT0w4T1NtS1BHcGhoVUxXU0QwNEgyOExJU2syZE1KTkhNUDRITWc?oc=5",
+          "pubDate": "2026-12-02T08:39:12.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "“A mí no me engañan con informes, quiero problemas resueltos”: Abelardo de la Espriella a ministros",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdVVvLVBBanVxQTBvTWVGb2p4WEVKOE84alpjZVJFQzQwc1h5V2RnMmkwem9jdGRpaHZqWE1FSGhGNGdzdTZXVmxTd2tQT2RCcERKdVhhaVJWWVh3VmpEWThmYlR3UU1QMU54ckxmRDd1SnZucFlKTVM5V0RlOVN1dGNoaTdtTzRfTGFleWdNamI3RVZzVGJuaDJmV1c1S2dXemlMTlFxazVnYm80LVZaeEpzNWpIZ3RQbi1pWGZoTXlMMjJLNVRBY3VB0gHeAUFVX3lxTE45cnZHVmt1bGRXelFLWEF3bFhqTWRlUGlzenk5akwzTDlSM3JiUW9WSld3SXNKb3ZTWHgzZHMtT1ljMGpXWUZDaE9JdlRCU0pUNkVlOElvdW5LbFBDSDNEM2FBVjVSWkNzMmtzalVVR3dHLW5sQmI2bGFiQlZnT1U3YzVUNUctbUZfSVdKR0RBMnJtTzczT2NxczhrT1ZqYXl6bkpsM0tMb293eVNHb2xFWlEydjFUSHhldXhDaVI1VG5hSlpOSmtRS2k0LWJZMVNzNTlwNkVvNUVuWXdkUQ?oc=5",
-          "pubDate": "2026-12-01T23:42:38.000Z",
-          "snippet": null,
-          "_priority": "ALTA"
-        },
-        {
-          "title": "Alcaldes con riesgos podrán portar armas de uso personal a través de convenio con Indumil",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd2t4VEx4OHFIUUlkY1owOGFoaVF0NzVJSHViY3VCRW9sMVowQk9sdlJMTGg0eGFqMzZ3ZkliWjVjOGRKRHl5MEM4OVJHYnlpZURtSlpNeXFMOGF4ODdSMk5jYnFFb0NpVWVpdDFNTUVKNjdzckpCVGR4QnJhSEJLVG5XT1M3Y01RWUJZc0MtNlVRTHl2TlV0Z21vZGlaU21FT2JVOW9rMkpvdjktRWhlNC1JU2FEUHRJZk9NSktCdHFjLU5aeGQ3Q204YXQ4UdIB4gFBVV95cUxOVzNoTm9JcGlLWDZ0eUJSZWdFMkRUYjJyaHZsY0pRMHBmeFJ3TEJFVGZOb1hJbzNjREFfZGxSd0I2MXBXSFdvQ0VPbGdUUU1ITkZ3c1N4X3NHb3dSMGpvSTBqekUySEsySjlqdWFTV2hHVTlNVHQ1QXBpU05TenByaUFIM1l5OVV0QmpBaUlyUXpuRnRkWDU5aTJuZ3FQaGFnWWVIZ2d5eUFNbDRNQ3JSMFhxSzV5endXbmY2M1YzR2tSY3VwYTVKQzl5VDFnX3I5eVg0dkVldlg1T1hRMDBhVlhR?oc=5",
-          "pubDate": "2026-12-01T22:13:51.000Z",
-          "snippet": null,
-          "_priority": "ALTA"
-        },
-        {
-          "title": "Liberan a dos comerciantes secuestrados en Norte de Santander",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTktpbnJOM0hKTjdPckNMMFJDakdiX1ZScGxMR0p2QVBpN2lCRHoydl80WEljSTE0WjVqWkJ5RGtPWjZISGthZ3A5aF9GdzBIR2ZkVFN2ejlNRU1ld2NWY20tak5OMmtXb25JYktqeS1TTVJxRjdfWDcybE1ZXzdzVWE2MTcxMVg3cnB2QTA5OFliY3JpTmJrU00zOWTSAbABQVVfeXFMUGhSSXI2dEVZbDU5SGlMOGRfendaU2hzUVoxUjZMT0tsYVlWUTF5eUxReERBcl9FV3BIa0tyZm9vM0RzYWtxQXd5X2JST0NMMFY1YUtLOC1pY09zQkp2dmppOV95N0NBMFlWdHR6bjhpOE9icGpIbHBvTzRmekhBYXdTVEVOc3hLdWpRR1Zfc2pQT0U5aHdWdDYtNE9TVnBKUk9QNlI3bXByaUZOcWZlcVM?oc=5",
-          "pubDate": "2026-12-01T21:11:57.000Z",
+          "title": "Delcy Rodríguez anuncia indultos a presos políticos en Venezuela",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVm9teW1pbEgtTFNUeFRxVHlIM3g4X3luWnBiR0ZpYVB0cDJJaEs1LWVWWmpCOEhvNXZnT2ZWWXI5bE5xSmJlT3Q4OFVEb1U0UTllU0lHcWxSZnNIMy05U1lwN3pndl9RMWUxaEgxMVEtR1dWbHdxdTIwV0NaaHFlT0tTZElWb2pZSTBscXVSWGMtUlIzaUJseUdWd1RFWXBS0gG0AUFVX3lxTE1xRzdPYjl0dXQ4YldNQWI1R1BqZ1V1NmVKODZhQV9YM09EaW1SczVFcXZ2NV9LMXk3ZVhCQ2E4bHZzM055NUlXWkpoOHhmcG82NFhBY2JtR3NPVmU0eDZyM2p5blY1VHRDWUVvVVV2M2oyR0tVUnVScG1SMmRBaVFkb21sNUVjTk95c211VGxUWnZjNU1ZVXgyTjhjQWpiYjB3MUZ6R1ZqYWQ2WlJmQWZiRm1rQw?oc=5",
+          "pubDate": "2026-12-02T00:31:24.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
@@ -257,9 +222,23 @@
           "_priority": "ALTA"
         },
         {
-          "title": "Muere operador de grúa tras caer nueve pisos en edificio de construcción en Barranquilla",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNGFEZ1VjMnJ0aEdrTWxQR0FrSHAyMWk0YlVSZ3BpZndlMFRJNXBXdDVJb094SUhSWk4tcWJGVmFIckxEUlJsakJsMzJ6T01vbU9TNWdIZ2JrZEw0ZjEzR0VOeDBRaUZsSmFzbnVnX0tqVk1MbXo2Z21maHVjbi1pU092WFd1MFRzV3ctOW9lTzhXT3F3QTFjTHE1cmJERWw2cmptTVZtOVBhbTZyN2d1c1B3bW91d2RSVHdDZmZRbWXSAdQBQVVfeXFMUGJQRHZMXy0xbUdsdElNWklCaTkyaHNsMjAtbW8xZWh0endNX3RxUmVHSjFwbmxMendpbWFLUjctamYzTmcwX1FGQ2lQTXdZUzJRdTdTQXkzZ0JXY01MbHY0QmVfZFBLazBvX2JLb2dmN0F4RlBJQWFiMXJQRWtKTUdwRlBHbzRDbGZXeFNSZExyNXZfcC1JOVdjRm1aMWF5YWxtZUdyUnRDNHNmLV9nM1RrWW1ob0o5LWtEcFprQWxhV19tYWxBZ1NQWXBnRFk5aU1yd28?oc=5",
-          "pubDate": "2026-12-01T23:20:42.000Z",
+          "title": "“A mí no me engañan con informes, quiero problemas resueltos”: Abelardo de la Espriella a ministros",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdVVvLVBBanVxQTBvTWVGb2p4WEVKOE84alpjZVJFQzQwc1h5V2RnMmkwem9jdGRpaHZqWE1FSGhGNGdzdTZXVmxTd2tQT2RCcERKdVhhaVJWWVh3VmpEWThmYlR3UU1QMU54ckxmRDd1SnZucFlKTVM5V0RlOVN1dGNoaTdtTzRfTGFleWdNamI3RVZzVGJuaDJmV1c1S2dXemlMTlFxazVnYm80LVZaeEpzNWpIZ3RQbi1pWGZoTXlMMjJLNVRBY3VB0gHeAUFVX3lxTE45cnZHVmt1bGRXelFLWEF3bFhqTWRlUGlzenk5akwzTDlSM3JiUW9WSld3SXNKb3ZTWHgzZHMtT1ljMGpXWUZDaE9JdlRCU0pUNkVlOElvdW5LbFBDSDNEM2FBVjVSWkNzMmtzalVVR3dHLW5sQmI2bGFiQlZnT1U3YzVUNUctbUZfSVdKR0RBMnJtTzczT2NxczhrT1ZqYXl6bkpsM0tMb293eVNHb2xFWlEydjFUSHhldXhDaVI1VG5hSlpOSmtRS2k0LWJZMVNzNTlwNkVvNUVuWXdkUQ?oc=5",
+          "pubDate": "2026-12-01T23:42:38.000Z",
+          "snippet": null,
+          "_priority": "ALTA"
+        },
+        {
+          "title": "Se enredó el trámite de la Ley de Rescate Fiscal: aún no hay ponencia",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdnBpU2lrTnRTTG15eW1JX1Z0ZG5CczdHd1UxdEpsZlRVajBoWjBlUmdQNEM1Yk0yUmYyWmVEME5oWWRCTkFwVF94QkFEN1pIaXZVRmRVeTBTbWdxWXhDUnFBQXVubDA2Tk9vTFdvcF9CSThNTjRCaV9lSUhuZHJOeEkweEtJcDVPMlJtT1ZvZHl3aTN5NHR4WjBjQmd5b3hmUHJuX25CaXpWdUxBdlRVWnNGT0IwWGQzVlNvWERqMnhkbTFYNmxYRmI1VVPSAeABQVVfeXFMT0pMWVJ5NzVZdHdKclhoRk9vekpJYmpscmlNQ3ltZXl2MnJ1d0otbldsdGcyUXJFYkJmZzBfV0lmNjNwZUZSTFg5VGJRSU14X01vNzlCc2F4MjJWNGItMm1rTkczU0lNZzZxZG1aTFpSZFN5M1RUdm1GNElCRnhNNFhDSTVtYlNpWDhzMkRQVTA0d29yQXZzRzhyejF5U0x3b0ZfRTVfUnZKWWdZdWFoMkR6R2pmZWhFRXB4bzdTYWp2Vmk1aVdtZ2hQSmxYVEJGOS10UFlyWi1FdkUwVUthT1I?oc=5",
+          "pubDate": "2026-12-01T22:25:52.000Z",
+          "snippet": null,
+          "_priority": "ALTA"
+        },
+        {
+          "title": "Alcaldes con riesgos podrán portar armas de uso personal a través de convenio con Indumil",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd2t4VEx4OHFIUUlkY1owOGFoaVF0NzVJSHViY3VCRW9sMVowQk9sdlJMTGg0eGFqMzZ3ZkliWjVjOGRKRHl5MEM4OVJHYnlpZURtSlpNeXFMOGF4ODdSMk5jYnFFb0NpVWVpdDFNTUVKNjdzckpCVGR4QnJhSEJLVG5XT1M3Y01RWUJZc0MtNlVRTHl2TlV0Z21vZGlaU21FT2JVOW9rMkpvdjktRWhlNC1JU2FEUHRJZk9NSktCdHFjLU5aeGQ3Q204YXQ4UdIB4gFBVV95cUxOVzNoTm9JcGlLWDZ0eUJSZWdFMkRUYjJyaHZsY0pRMHBmeFJ3TEJFVGZOb1hJbzNjREFfZGxSd0I2MXBXSFdvQ0VPbGdUUU1ITkZ3c1N4X3NHb3dSMGpvSTBqekUySEsySjlqdWFTV2hHVTlNVHQ1QXBpU05TenByaUFIM1l5OVV0QmpBaUlyUXpuRnRkWDU5aTJuZ3FQaGFnWWVIZ2d5eUFNbDRNQ3JSMFhxSzV5endXbmY2M1YzR2tSY3VwYTVKQzl5VDFnX3I5eVg0dkVldlg1T1hRMDBhVlhR?oc=5",
+          "pubDate": "2026-12-01T22:13:51.000Z",
           "snippet": null,
           "_priority": "ALTA"
         }
@@ -269,6 +248,13 @@
       "name": "RCN Radio",
       "color": "grey",
       "items": [
+        {
+          "title": "Bogotá inicia última recarga de Pasajes Gratis de TransMilenio: Así puedes acceder al beneficio",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdXBad1MxYU13blp1M1pmMDN3d0FvQmlEX3dDeUhXU0lJV0FRT3JJczY0UURhOWJiemNkeUFDcTk1Um56T0JCd1JKamZUMjVxNHR5TTZLNWtBNFVES3FpNEhvTWhTRkZPd2ZFblFGVksxbFF5MlQ5NGZYSlpRUUMtd0ZadTVlOHhRWWs1MXhNOFdqVEc4bE9JWEdkbVdHVTA4YVFMR3VpaGw2X0VwY3ZyeUlBOVRFb05sNXRIOWpOZnhsdTVVb0hfNHU0S01oSzQ?oc=5",
+          "pubDate": "2026-12-02T01:08:03.000Z",
+          "snippet": null,
+          "_priority": "ALTA"
+        },
         {
           "title": "Reforma tributaria: Estos podrían ser los nuevos precios de los licores en Colombia",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNODhyOGFBYTluUC16aTNJc2RGWlZHY2xfSkhrTEZwVkFqcGJpVUlhTXFGZFUycmFJYV9PNzVJVlBsWjNoa18tRGhpZmxnUVNPS3RpeEZiekVQdGZPUzhNMFdEWmRrNDlObXZvSGtMZXBRQ0ZCc2gzS0tpODc4ZXliUWEzNmc0THhRUzd6Z0N4Wm81RHlsTUp5NHdvQXg0T1NmdjZaMFJCQWdZWjE0ZDdVeld0NUFzS1o1Y1lkWUpB?oc=5",
@@ -284,13 +270,6 @@
           "_priority": "ALTA"
         },
         {
-          "title": "Banco de la República anticipa aumento de pensiones en Colombia para 2027: Así cambiaría esta mesada",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ0poOER6V0c2T0VtcDMxT2pDQWlhMkxwbXlxQjl0Mi1wNC1naHdjSDdtVDhCajI5eWRfOG5pc0JRdWc4aTAxRWdDOURvVnVSVnUtR0hxREdBZWNKcTRJSEJKdlN6Vjh2d1JBaHF0TnVxREdleU82cVdadFRrRk85cFc2Q3pyMFFIaURrai1Lb2w2TTFmQXJUMWNHSE1PTFltaUtiYVZCQWpfdm45N2lNVk5rcG8yZ18zWi1HX2t0T3laV2tSZjFrQVgyZjJ0bDBaaVZueQ?oc=5",
-          "pubDate": "2026-12-01T07:35:37.000Z",
-          "snippet": null,
-          "_priority": "ALTA"
-        },
-        {
           "title": "Cortes de agua en Bogotá del 1 al 3 de diciembre de 2026: barrios afectados y horarios",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYm5Fc0FmUVdKeGxOa3Q2cDFMVWZBUko1N2c1Y0pfbjllWGw0WU5ZNlk3UkFFTzROWFNhMzFXdkV5SXVSZmFoSjI3S09fQXNXTGdYd2pMckxYamNWT3AzWkVEc0Q0el9CbThPSUt2TW01VzJLc3RmOVRGUEJXT1Y4Wnl1djAtMmRwQ2szYUJyaXFtM21DeDVWa0c3em9yMTQ2WEhUMzJUSUttVkdtd1hfRUVmSHRiTkl2TWZ2T3FHdVNzUQ?oc=5",
           "pubDate": "2026-12-01T14:36:12.000Z",
@@ -298,16 +277,16 @@
           "_priority": "ALTA"
         },
         {
-          "title": "Ejército Nacional abre oportunidades para bachilleres: estos son los beneficios que se pueden obtener",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeDVucnlQbEtjOU5URHVwaE1nUDRPRG1IZ2I5VFFhd2J5TWVXeHZKSWFrRTkzTHNDS1d0LVllOXpHOF8ydVdnaXdFR2R0QjVQbFl5bVpueVdyckRTdlc1ZUtJMEV5YlJrUWVNVXRLVEJMYXF2elNCcUxuNmhaYlBERG1TV1U3TVNMb0lGUURCV3Rmd2JuTlNIS1FqTDVOUERkaWRGcXBURUFRa0tjSmhkRjdGUEg1MFpKdk9MWEJPWjg2VWY0SVRRUERiVVduZGgzLVVueGF3?oc=5",
-          "pubDate": "2026-12-01T05:59:06.000Z",
+          "title": "Banco de la República anticipa aumento de pensiones en Colombia para 2027: Así cambiaría esta mesada",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ0poOER6V0c2T0VtcDMxT2pDQWlhMkxwbXlxQjl0Mi1wNC1naHdjSDdtVDhCajI5eWRfOG5pc0JRdWc4aTAxRWdDOURvVnVSVnUtR0hxREdBZWNKcTRJSEJKdlN6Vjh2d1JBaHF0TnVxREdleU82cVdadFRrRk85cFc2Q3pyMFFIaURrai1Lb2w2TTFmQXJUMWNHSE1PTFltaUtiYVZCQWpfdm45N2lNVk5rcG8yZ18zWi1HX2t0T3laV2tSZjFrQVgyZjJ0bDBaaVZueQ?oc=5",
+          "pubDate": "2026-12-01T07:35:37.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Motociclistas en Bogotá podrán solicitar la devolución del dinero por comparendos de Halloween",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY245cElsZjJxRUtfS0UwXzBpQk5sSWprTEd2UXBteGt6MHhkcU9yd0xmSlpiRUlscnBnLXRlME9OT2N5X1Y2VlV6UjRJTkVGSWUxd050elYtOERoRkFiVGFZU3ZrMWsxWklDUG4zR2tKdzA3SUNwWHEzZ05WRl8ya09jYjZzdFZzRDE3aEV1WU0tMTlkWjhwZHp5ZWVUcThLb0FWYzc2UGRlSkdqV3lGblFqWEJYRkpTUlc1dlpIWUtXdTJ1QlI5eXVFVG92Zw?oc=5",
-          "pubDate": "2026-12-01T08:01:22.000Z",
+          "title": "Ejército Nacional abre oportunidades para bachilleres: estos son los beneficios que se pueden obtener",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeDVucnlQbEtjOU5URHVwaE1nUDRPRG1IZ2I5VFFhd2J5TWVXeHZKSWFrRTkzTHNDS1d0LVllOXpHOF8ydVdnaXdFR2R0QjVQbFl5bVpueVdyckRTdlc1ZUtJMEV5YlJrUWVNVXRLVEJMYXF2elNCcUxuNmhaYlBERG1TV1U3TVNMb0lGUURCV3Rmd2JuTlNIS1FqTDVOUERkaWRGcXBURUFRa0tjSmhkRjdGUEg1MFpKdk9MWEJPWjg2VWY0SVRRUERiVVduZGgzLVVueGF3?oc=5",
+          "pubDate": "2026-12-01T05:59:06.000Z",
           "snippet": null,
           "_priority": "ALTA"
         }
@@ -318,16 +297,16 @@
       "color": "yellow",
       "items": [
         {
-          "title": "Tata aprueba plan para salir a bolsa",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdWhQTF85UlRBN2RoNGpfN1UwNTc3TmMwYmYtc0Q4NEdYU1ZyMVhjaHo2ZmpWcHBmS2ZkenVTSlZydVhTdHJkZS1OQlhld0ZZZ01HYU9RVXRJdkZvSm5zQ3JpdjVoMXRDalhCaFVTS08wRDJ4bEt0OWxTcHpmdi1jbGEzWlBCaXYtNVFJ0gGQAUFVX3lxTFAtenhzYXhlMjZIZExtaFRSenBkSjI4VEdnZHg3cDlJbUg0VUVLSi1reWVGS0JtUFd1YnFQbmJGSnZKTG9femZ1cXJaXzVNTXhKelZqcW5JdUxGNHRkTFhIUlhadUJVeXIzcXB5Mlh4Q0tfWFBiM0xqMXJnZk90N01Scy1MOXV5RmJnMWI4NjFqZA?oc=5",
-          "pubDate": "2026-12-02T02:48:39.000Z",
+          "title": "Berkshire Hathaway cae casi 1,5 % en el mercado after hours tras confirmarse la muerte de Warren Buffett",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMXNXSFdhdW16dWVjZUNGWWVULXZrN0JKSm11bE5Zb3ZwLXFreGN4UkEtX3gwTEpPbHUyUGQ4dWRiNVMtczJONzUtV1R2NmZ6TF9lUU4wSzJBZGw2SnAzVWtNTTY3eHdibHJNZGJlakVRMENCS1pqdVJEczdmdmZEcjA4blg4bVZ4VGZPbS1oUDl2eGl0d3A1XzFZRXZrMktpUjBsQVQ5aEk1U1JtWGFXNW10eTVFMU5lRWNQVFV0UC1Ga1loeDdWTDBOaWZTZ3VVQ0stcFBIR21rVEtZMzh1TzFCa9IB6AFBVV95cUxNMUVCVVlNcklxQlloNVZGUS1GMGI1dG1MRWh4b2ZsVTNZZkxyMC1VamxiLXNyeGVHVlZpcS1DNkF5RTAxZ2xXaXVzY044ZnRJWmU5YnFMaVpvWmlYZ1NIWVRYTlJuRG5oYjVzejZTV3RjOWk4WDNhUG5xdHZaVEFsODd5aC1rUFlWN2lIYkswOWpkMFJHWTVHOEhUVmpCS0Y4aU1ULTYtdmhteFdHNkdXbzVOOFdUN04zVEM0eFpFRlZLNVMtbFlBMDFXckVkSDB2Qzl5QXlTSHZvRlRJaHVqNEhMTW9rZU5L?oc=5",
+          "pubDate": "2026-12-01T23:50:52.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Ley de rescate fiscal, contra el reloj: se aplaza su debate a menos de 16 días de cerrar el periodo legislativo",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbl9OM0ZNSDVxLWxKdk13SnMwcEFmbU1hQVVaMEhSbE16WDdfX3hhSlhFd29QOXY1dDRvbDREa2s4cl9Tc3V4ZGtYR1VQQzlkazJhZUZaNXB6cUEyR1BGdTFoSnpLelJFaWRrZTBlLV9fU2IwUzRuWjZpS21kcGpCSXhwbFJxYkgtZDZEaTM0NE5HLUJWbTY0akNLZVNGUnlCZ3c5REpNMVdOTm1uM3A4aE4xSUhZSzlrczcyaXZ6bk4zMEFJTllwaXRaWjNIZHBJcGNKNmYtcWpYQW9oX05QcW9iTjdIQdIB6wFBVV95cUxOdnVibGNwY1gxU09WeXMwS0c5RVVsN1Zla1Q5SExhdVd4RHYyMFhYa1VUaThGY2ttSV9ibDRCVXR2RDVpZHZOQVNFQXlCWU5zOW5xckpydTR2bUF0dVYxc0NQdVJmc0xxakRzazZib0ZRNHo5aHl4bEJkOUhfcnhIanNoSmJJWjVxenR3QWtSSWlpRG4xd0RpaGprZXV3NVpwc2JyaXc2RzFnTV9jSW1yMWRjQ29pUU55dV80c0xUNHlZUTJPSW4wdmFVVS1jOUtBQzROV1lzQlFiTWdFMW1jN2FpMkM3elNrMnpz?oc=5",
-          "pubDate": "2026-12-01T23:04:19.000Z",
+          "title": "Sin codeudor y con inteligencia artificial: así crece Finky en el negocio del crédito educativo",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWE1PcDFaQm5GeGh0RV9UTXlBb2w5Qk5DYVZsSl9KcHhtVU9OdjljMWlwMW5XWTRERVdtc09xMmRfalVYUWxjNmUyazQydE9NV1pOU0l5bkRVRDVXSFBrb0xRdElxUTcyNC1lcVp5VU1DZHRGaHAxdEtZd21jU21nWlBPb2NhU0F6ZmlRaVZ4VnNCOUdVeGszTF90VlloVmFjVkJ4WVZXTUdnbDlBWVVNUVh1Z3F1cDlHYkM3a3RzVk5mQmtLRXJwX0h4bjMwMVdzaGIxcFpCYmxIZ9IB3wFBVV95cUxNV2sxYWlnWmFlSlJEQlNFaFByRTJzaHIwTmpqZm5XczNfdUhtcmhLTkxqRFVna1U3LVBuSy1jUW0zRkdwcndNeUdlMXFDMFgyNmp0R2VualRaTzJwa1dCdGk0d2s3S2dGZXlTNVQxSGpuMmV4WFJ3UXc4YlVTbDVXazNyek9IS29HanJYVG5Ka0NOanZVaHQ2YXVFbVFOZDFlV2E5OHJkNDk0dFFrRHVBbnlNQl9ZTDRkNFpseFRIY05ZdVVRcWtSM3U2akNrbHJqN1oxN1JyNTBxUnMzaHBF?oc=5",
+          "pubDate": "2026-12-01T23:04:01.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
@@ -339,6 +318,13 @@
           "_priority": "ALTA"
         },
         {
+          "title": "¿6,1 millones de colombianos ganarían el salario mínimo?: la cifra de Anif frente a debate por dato del Dane",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPenJJMUVHNUpULUJHdHVHZUViRmI2YWp1c3Bxd3hBOG54ZTlLZlpJTy1laDJQTk9XR0RXcFd5a19KR25EWmZ0VkZoaHpiQ2dOd2ZlNE5mMlhaQ01jdHRyQjIyQXdNdnNIX2FtODFNeWxzUVFwQVE4ODltd0dsSEtvR2FseTNSR01iR0N3TXJhU0daOVZXMWpiOUpneUliaHR1RjAwb2JWMThyVkxwb2JJLThOSlAxVlVXVm9JM3hfUExNNUVyYXNQeE5MRFBEMVdlQ001OXgtUjlGRXc1UEJoclBaaHl1RERQN2fSAe8BQVVfeXFMUHFZdjdzcjY5NjlUZTZuZE9VdFZWal8yOW82RGw0SEFtNGszeU1XbWsyU1J1c3lDcWVlSU11UGNQUnl0NFdNZkUtMEd5R3lOVHU3RXF1VXhSakl2SHh0aVNRbDg0WndNcjhldVNCLXhtTHpWWktXazdjZ1lPX1FzQmRRUmswZ1hMOG91YmNjT1R5VTJNVzJwd2p2RmFUTGc2TFhBb1NHa0ZJZGxSUkVWVVNXSzhNQm9VU3dZRllaVmo4NGVlQ0VOd1UzNEc3R0dHR3kwaGo1Z1YxRlhSYkNDMUtOdFJQTVJDQ19hbmtqdmM?oc=5",
+          "pubDate": "2026-12-01T21:53:09.000Z",
+          "snippet": null,
+          "_priority": "ALTA"
+        },
+        {
           "title": "Amazon lanza Ergo y desafía la carrera de la IA con un modelo abierto de alta velocidad",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObnJlWEZpMVVrV01VVXYtZVFNUDJUa2xmNm9JRzNtOFpaaFdDdDNOQlcybUNaOUtlbi1mLXE4aU5wYmE5OGNXVEZrOXdHSjFGR3NRaHpSUHphRFpCTnVNMUxTQmtSamNkaXdTc0FrdmJMZmE0SDNNLWw5NDM4SHFsMGg5VVdWbzFTY2hNMWNUUXpKX25VN043ZWt5NG1TOEpzcDZXQzJybWJsYV9KMFBiVVNLc0lmNmRldG5zMWlhZFVXdEdrdDdGMkZvZ9IB0AFBVV95cUxNaGVhZFY3TzlGS21XN0hhcUJ4eXFwNWhUOVBQX214Q3hTVThERTQ0S0s1bV9MRXdrRVJURHpqWWRZTHhkZEU1ZWpaRmRnRmpxOEl2VGtiaVpqYzlKOGdIWmVNQmZ5LU9qZ3ZFUGkwZnh0QTd6TndzSExnZEhqcXVIVlZ5N3NpdDNuczVCaXhLUTNkbGxfc3Zxb1N0QmtNMWprQW9SQlE3TVptMHFJQVItOE9NTDcweHBYMDR6cTBxbTRrZjJ6SFJla0g4TW0xV01T?oc=5",
           "pubDate": "2026-12-01T21:32:21.000Z",
@@ -346,16 +332,9 @@
           "_priority": "ALTA"
         },
         {
-          "title": "Grupo Energía Bogotá espera que su acción comience a cotizar en la Bolsa de Nueva York entre marzo y abril de 2027",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNVhrczdXY243SVBoaGdyQnN2UElvbXNyaU5MZjdqTHFyLUVyZXlIMlFkMU9VUzItbWVOcG9RLVpUb2VqUlhHYWFPX2Ixby0zOHZ4YlFMX3BqdVR0OVkxanJHcUkwR2x4ZFpiM2pNR19TaG9Hbjk5Z2F5WWNpYTBXcHduWS1VaFVWWkwtSnFDcWc4RHNydkFvQUlVaGttUlN0V1V1QUlkYkFBRGVJdUFiQzZ6UlNvbVhsVi1Jc1RVWjVkMmlTX25pTmdJcGJsWDNqaXZjNTZON2xPSHlzREt4WG9JcVNObnpqR1lLTUozZ3BzUdIB9wFBVV95cUxNMVlUNUdlUVpkQW9LbDhtWWdBMmtGandiZXZiaENxM2kyd1BZQlcyNXdUZnItc2UySVNiRklyZjctdDRISWJhWklIZFBDdWJ6Z2VFZE9aZms1VGdRd1FrbU5PYnI5bjdDcFYyVDNkUzFWcEdCRktBYk1jcEY4bXNxcUtVZEFKV0Fib0JqZ0JKSmFfWDlTSi1Fb3RBQnAwMEhER09sU1FPb2lLcXpyU2hkcGJRRU5waTJCYzUyYk1DZWZGSFp4b1h0b0NDQ1gtQzMwU01Ydi1vbkZXVWREQjYtdV9RODNYWVpIQ2N5S3pzTlFucFNBNlNZ?oc=5",
-          "pubDate": "2026-12-01T20:09:15.000Z",
-          "snippet": null,
-          "_priority": "ALTA"
-        },
-        {
-          "title": "‘Si el plan de rescate del Gobierno sale mal en el Congreso, no se atraerá la gran inversión’",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNVJXWGhkNXMzMmV6Vlp0RUg3ZWE3RGtkV1VqV2RUZHpGWG9mcktQazlScmhuUFdSU3BGMHFCQS1CcmVRZkQ5dFlNMGZzek9NTUlDOWhTcThHQXpTS3ZBZFFyQlJHcjkyZjF1bTVvUFVKOFpOdlVCeWo0eWZub2lJaW9uRmFybEN6aHFDTmJtSlNpS3NORG5XUFJmTVdUZjNyUnlzVHZlUS1sUlRrV0JOZWtqckk5N0JuYTIwWVVPcUNKYXFQUEFtbG82bDBpWFZaeVlMbzZZNDnSAd4BQVVfeXFMT2RsN0ZKdnItLU85Um9fNmY0RG1WUHBQQzBXaGRTeFpMSFJLTnlCQUJYZDVkN19LU1NFWG55WVRPdm1fSmJ3WTMxa3huVl9XQTRIVmppVkJFMjlRVk1YMFVkTUV6ckNuaW4xck5TWWRmWldyTUZxWDBqMnhnMUgzcnNsa1JtZTlDaVc1WGtJM2tIeVFwNUpGeVFLVGVGUlBjb3JnOUUtQVYyWHQzVV9ndFpFZFRDRW1ITGhfT3l5OTRLeDZ5eG9IZmVFMlVNTW5YZ0wzaUZ2QlhEUWJ2YndR?oc=5",
-          "pubDate": "2026-12-01T19:18:42.000Z",
+          "title": "IceStar supera los US$20 millones de inversión en Colombia tras ampliar su operación logística de frío",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTHZZcTNvQkVhQklQZ3BNLUthT3hTei1ZZ0Z1WE1COVVzOURPTFRyN2ZFcHM1S3ZvdGQtWDVhZWVMWDBjSzhraHJObGxTdDF0alhEdTlGbG9IX2dwNHJUVnU4R2NBTXBVT3U1aDM5d1lxajZWcGZyUlNVYnRmdmZaS3JJSVMwS1J0UWRiVkhqVEtlU2VnTF9JV1h2anRiaFhXbGM2czNmVWI5MkRtcHVjQkpwQjFtcGxwbWlUN2hPbEhRNXROQVJTMkpmXzQyNEdfeWxKZF9LUml4ME5PT29jVW9WWW43c2hq0gHuAUFVX3lxTFBXVGdqdTZrWllUUGFlYW5adzBSeE9lX1NWbHh1UG9GZFNPMDRqTzQyeHptWU5UZzl2cnlIVFdkUzBRdGs1NUlEdDRFQ2ZzdXB5dVZibFR3VzJpZ281VlN6cWtyUUM3ZG53cFRhNTN5V1lRMVQ3Z1hLRzNGcDdmcFNLbHlwbjROamRIdWJSN1d6RWw5akp0VzkwdkRwOFZ0YWo5eHpFakdlM3ZCV0xIWmdSUHJHN2ZiX3VFYzgtUHV4ZjNDVlFmdzg1REozNDZTaFVtR0FZM0NoYU8yWGxJZVFzTzVmZEtla05HVHJtREE?oc=5",
+          "pubDate": "2026-12-01T21:26:40.000Z",
           "snippet": null,
           "_priority": "ALTA"
         }

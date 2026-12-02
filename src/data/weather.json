@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-02T07:36:55.807Z",
+  "generatedAt": "2026-12-02T10:01:41.244Z",
   "colombia": [
     {
       "city": "Bogotá",
       "city_en": "Bogotá",
-      "temp": 12,
+      "temp": 11,
       "description": "Nublado",
       "description_en": "Overcast",
       "icon": "☁️"
@@ -21,32 +21,32 @@
       "city": "Cali",
       "city_en": "Cali",
       "temp": 21,
-      "description": "Llovizna",
-      "description_en": "Drizzle",
-      "icon": "🌦️"
-    },
-    {
-      "city": "Cartagena",
-      "city_en": "Cartagena",
-      "temp": 28,
       "description": "Nublado",
       "description_en": "Overcast",
       "icon": "☁️"
     },
     {
+      "city": "Cartagena",
+      "city_en": "Cartagena",
+      "temp": 28,
+      "description": "Despejado",
+      "description_en": "Clear sky",
+      "icon": "☀️"
+    },
+    {
       "city": "Barranquilla",
       "city_en": "Barranquilla",
       "temp": 27,
-      "description": "Parcialmente nublado",
-      "description_en": "Partly cloudy",
-      "icon": "⛅"
+      "description": "Mayormente despejado",
+      "description_en": "Mostly clear",
+      "icon": "🌤️"
     }
   ],
   "mundo": [
     {
       "city": "Nueva York",
       "city_en": "New York",
-      "temp": 3,
+      "temp": 2,
       "description": "Nublado",
       "description_en": "Overcast",
       "icon": "☁️"
@@ -70,7 +70,7 @@
     {
       "city": "Tokio",
       "city_en": "Tokyo",
-      "temp": 16,
+      "temp": 14,
       "description": "Mayormente despejado",
       "description_en": "Mostly clear",
       "icon": "🌤️"
@@ -78,7 +78,7 @@
     {
       "city": "Ciudad de México",
       "city_en": "Mexico City",
-      "temp": 10,
+      "temp": 9,
       "description": "Despejado",
       "description_en": "Clear sky",
       "icon": "☀️"
