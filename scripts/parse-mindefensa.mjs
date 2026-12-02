@@ -100,7 +100,7 @@ function parsear() {
   const salida = {
     fuente:    'Ministerio de Defensa Nacional — Observatorio de Derechos Humanos y Defensa Nacional',
     documento: `Seguimiento a Indicadores de Seguridad y Resultados Operacionales — ${col26.year}`,
-    periodo:   `Ene-Jul ${col26.year}`,
+    periodo:   `${col26.periodo.replace(/\s*-\s*/, '-')} ${col26.year}`,
     generado:  new Date().toISOString().slice(0, 10),
     ...resultado,
   };

@@ -28,6 +28,8 @@ const factorProyeccion = (meta.factor_proyeccion  as number) ?? 3;
 // Totales nacionales — fuente Ministerio de Defensa (Excel mensual)
 // Los 6 delitos principales usan depuración FGN de Mindefensa (más precisa que SODA crudo)
 const md = mindefensaData as any;
+// Período del Excel de Mindefensa (p. ej. "Ene-Ago 2026" → "ene-ago"); puede ir atrás del corte SIEDCO
+const labelNac = ((md.periodo as string) ?? '').split(' ')[0].toLowerCase() || labelPeriodo;
 const mdf = (key: string, year: number) => (md[key]?.[`casos_${year}`] ?? null) as number | null;
 const pct = (a: number | null, b: number | null) =>
   (a && b) ? Math.round((b / a - 1) * 1000) / 10 : null;
@@ -168,14 +170,14 @@ function varArrow(v: number | null) { return v === null ? "" : v > 0 ? "↑ " : 
           <span class="cifras-kpi__num">{homNac26ea !== null ? homNac26ea.toLocaleString("es-CO") : "—"}</span>
           <span class="cifras-kpi__label" data-i18n="cifras_kpi_hom">Homicidios · Nacional</span>
           <span class={`cifras-kpi__sub ${homNacVar !== null ? (homNacVar > 0 ? "cifras-kpi__sub--sube" : homNacVar < 0 ? "cifras-kpi__sub--baja" : "") : ""}`}>
-            {homNacVar !== null ? (homNacVar > 0 ? "▲ +" : homNacVar < 0 ? "▼ " : "") + homNacVar.toFixed(1).replace(".", ",") + "%" : "—"} vs. {labelPeriodo} 2025 · Policía
+            {homNacVar !== null ? (homNacVar > 0 ? "▲ +" : homNacVar < 0 ? "▼ " : "") + homNacVar.toFixed(1).replace(".", ",") + "%" : "—"} vs. {labelNac} 2025 · Policía
           </span>
         </div>
         <div class="cifras-kpi">
           <span class="cifras-kpi__num">{vifNac26ea !== null ? vifNac26ea.toLocaleString("es-CO") : "—"}</span>
           <span class="cifras-kpi__label" data-i18n="cifras_kpi_vif">Violencia intrafamiliar · Nacional</span>
           <span class={`cifras-kpi__sub ${vifNacVar !== null ? (vifNacVar > 0 ? "cifras-kpi__sub--sube" : vifNacVar < 0 ? "cifras-kpi__sub--baja" : "") : ""}`}>
-            {vifNacVar !== null ? (vifNacVar > 0 ? "▲ +" : vifNacVar < 0 ? "▼ " : "") + vifNacVar.toFixed(1).replace(".", ",") + "%" : "—"} vs. {labelPeriodo} 2025 · Policía
+            {vifNacVar !== null ? (vifNacVar > 0 ? "▲ +" : vifNacVar < 0 ? "▼ " : "") + vifNacVar.toFixed(1).replace(".", ",") + "%" : "—"} vs. {labelNac} 2025 · Policía
           </span>
         </div>
         <div class="cifras-kpi">
@@ -215,51 +217,51 @@ function varArrow(v: number | null) { return v === null ? "" : v > 0 ? "↑ " : 
   <!-- ═══ INDICADORES ══════════════════════════════════════════════════════ -->
   <section class="section wrap" id="indicadores">
     <h2 class="section__title" data-i18n="cifras_ind_title">Indicadores por ciudad</h2>
-    <p class="section__byline">{labelPeriodo} 2026 vs. {labelPeriodo} 2025</p>
+    <p class="section__byline">Ciudades: {labelPeriodo} 2026 vs. {labelNac} 2025</p>
 
     <div class="cifras-ind-bloque">
-      <p class="cifras-ind-bloque__label">Resumen nacional · Colombia · Policía Nacional</p>
+      <p class="cifras-ind-bloque__label">Resumen nacional · Colombia · Policía Nacional · {labelNac} 2026</p>
       <div class="cifras-ind-cards">
         <div class="cifras-ind-card">
           <span class="cifras-ind-card__tipo" data-i18n="crime_hom">Homicidios</span>
           <span class="cifras-ind-card__num">{fmtN(homNac26ea) ?? "—"}</span>
           <span class={`cifras-ind-card__var ${varCls(homNacVar)}`}>{varArrow(homNacVar)}{fmtPct(homNacVar) ?? "—"}</span>
-          <span class="cifras-ind-card__tasa">vs. {fmtN(homNac25ea) ?? "—"} en {labelPeriodo} 2025</span>
+          <span class="cifras-ind-card__tasa">vs. {fmtN(homNac25ea) ?? "—"} en {labelNac} 2025</span>
           <div class="cifras-ind-card__footer"><span>Nacional</span><span>Policía</span></div>
         </div>
         <div class="cifras-ind-card">
           <span class="cifras-ind-card__tipo" data-i18n="crime_hur">Hurto personas</span>
           <span class="cifras-ind-card__num">{fmtN(hurNac26ea) ?? "—"}</span>
           <span class={`cifras-ind-card__var ${varCls(hurNacVar)}`}>{varArrow(hurNacVar)}{fmtPct(hurNacVar) ?? "—"}</span>
-          <span class="cifras-ind-card__tasa">vs. {fmtN(hurNac25ea) ?? "—"} en {labelPeriodo} 2025</span>
+          <span class="cifras-ind-card__tasa">vs. {fmtN(hurNac25ea) ?? "—"} en {labelNac} 2025</span>
           <div class="cifras-ind-card__footer"><span>Nacional</span><span>Policía</span></div>
         </div>
         <div class="cifras-ind-card">
           <span class="cifras-ind-card__tipo" data-i18n="crime_ext">Extorsión</span>
           <span class="cifras-ind-card__num">{fmtN(extNac26ea) ?? "—"}</span>
           <span class={`cifras-ind-card__var ${varCls(extNacVar)}`}>{varArrow(extNacVar)}{fmtPct(extNacVar) ?? "—"}</span>
-          <span class="cifras-ind-card__tasa">vs. {fmtN(extNac25ea) ?? "—"} en {labelPeriodo} 2025</span>
+          <span class="cifras-ind-card__tasa">vs. {fmtN(extNac25ea) ?? "—"} en {labelNac} 2025</span>
           <div class="cifras-ind-card__footer"><span>Nacional</span><span>Policía</span></div>
         </div>
         <div class="cifras-ind-card">
           <span class="cifras-ind-card__tipo" data-i18n="crime_res">Hurto a residencias</span>
           <span class="cifras-ind-card__num">{fmtN(resNac26ea) ?? "—"}</span>
           <span class={`cifras-ind-card__var ${varCls(resNacVar)}`}>{varArrow(resNacVar)}{fmtPct(resNacVar) ?? "—"}</span>
-          <span class="cifras-ind-card__tasa">vs. {fmtN(resNac25ea) ?? "—"} en {labelPeriodo} 2025</span>
+          <span class="cifras-ind-card__tasa">vs. {fmtN(resNac25ea) ?? "—"} en {labelNac} 2025</span>
           <div class="cifras-ind-card__footer"><span>Nacional</span><span>Policía</span></div>
         </div>
         <div class="cifras-ind-card">
           <span class="cifras-ind-card__tipo" data-i18n="crime_vif">Violencia intrafamiliar</span>
           <span class="cifras-ind-card__num">{fmtN(vifNac26ea) ?? "—"}</span>
           <span class={`cifras-ind-card__var ${varCls(vifNacVar)}`}>{varArrow(vifNacVar)}{fmtPct(vifNacVar) ?? "—"}</span>
-          <span class="cifras-ind-card__tasa">vs. {fmtN(vifNac25ea) ?? "—"} en {labelPeriodo} 2025</span>
+          <span class="cifras-ind-card__tasa">vs. {fmtN(vifNac25ea) ?? "—"} en {labelNac} 2025</span>
           <div class="cifras-ind-card__footer"><span>Nacional</span><span>Policía</span></div>
         </div>
         <div class="cifras-ind-card">
           <span class="cifras-ind-card__tipo" data-i18n="crime_aut">Hurto automotores</span>
           <span class="cifras-ind-card__num">{fmtN(autNac26ea) ?? "—"}</span>
           <span class={`cifras-ind-card__var ${varCls(autNacVar)}`}>{varArrow(autNacVar)}{fmtPct(autNacVar) ?? "—"}</span>
-          <span class="cifras-ind-card__tasa">vs. {fmtN(autNac25ea) ?? "—"} en {labelPeriodo} 2025</span>
+          <span class="cifras-ind-card__tasa">vs. {fmtN(autNac25ea) ?? "—"} en {labelNac} 2025</span>
           <div class="cifras-ind-card__footer"><span>Nacional</span><span>Policía</span></div>
         </div>
       </div>
@@ -267,48 +269,48 @@ function varArrow(v: number | null) { return v === null ? "" : v > 0 ? "↑ " : 
 
     <!-- Mindefensa: masacres, secuestro, fuerza pública -->
     <div class="cifras-ind-bloque">
-      <p class="cifras-ind-bloque__label">Otros indicadores · Colombia · Ministerio de Defensa</p>
+      <p class="cifras-ind-bloque__label">Otros indicadores · Colombia · Ministerio de Defensa · {labelNac} 2026</p>
       <div class="cifras-ind-cards">
         <div class="cifras-ind-card">
           <span class="cifras-ind-card__tipo">Masacres · casos</span>
           <span class="cifras-ind-card__num">{fmtN(masNac26c) ?? "—"}</span>
           <span class={`cifras-ind-card__var ${varCls(masVarC)}`}>{varArrow(masVarC)}{fmtPct(masVarC) ?? "—"}</span>
-          <span class="cifras-ind-card__tasa">vs. {fmtN(masNac25c) ?? "—"} en {labelPeriodo} 2025</span>
+          <span class="cifras-ind-card__tasa">vs. {fmtN(masNac25c) ?? "—"} en {labelNac} 2025</span>
           <div class="cifras-ind-card__footer"><span>Nacional</span><span>Mindefensa / Policía</span></div>
         </div>
         <div class="cifras-ind-card">
           <span class="cifras-ind-card__tipo">Masacres · víctimas</span>
           <span class="cifras-ind-card__num">{fmtN(masNac26v) ?? "—"}</span>
           <span class={`cifras-ind-card__var ${varCls(masVarV)}`}>{varArrow(masVarV)}{fmtPct(masVarV) ?? "—"}</span>
-          <span class="cifras-ind-card__tasa">vs. {fmtN(masNac25v) ?? "—"} en {labelPeriodo} 2025</span>
+          <span class="cifras-ind-card__tasa">vs. {fmtN(masNac25v) ?? "—"} en {labelNac} 2025</span>
           <div class="cifras-ind-card__footer"><span>Nacional</span><span>Mindefensa / Policía</span></div>
         </div>
         <div class="cifras-ind-card">
           <span class="cifras-ind-card__tipo">Secuestro · casos</span>
           <span class="cifras-ind-card__num">{fmtN(secNac26c) ?? "—"}</span>
           <span class={`cifras-ind-card__var ${varCls(secVarC)}`}>{varArrow(secVarC)}{fmtPct(secVarC) ?? "—"}</span>
-          <span class="cifras-ind-card__tasa">vs. {fmtN(secNac25c) ?? "—"} en {labelPeriodo} 2025</span>
+          <span class="cifras-ind-card__tasa">vs. {fmtN(secNac25c) ?? "—"} en {labelNac} 2025</span>
           <div class="cifras-ind-card__footer"><span>Nacional</span><span>Mindefensa</span></div>
         </div>
         <div class="cifras-ind-card">
           <span class="cifras-ind-card__tipo">Secuestro · víctimas</span>
           <span class="cifras-ind-card__num">{fmtN(secNac26v) ?? "—"}</span>
           <span class={`cifras-ind-card__var ${varCls(secVarV)}`}>{varArrow(secVarV)}{fmtPct(secVarV) ?? "—"}</span>
-          <span class="cifras-ind-card__tasa">vs. {fmtN(secNac25v) ?? "—"} en {labelPeriodo} 2025</span>
+          <span class="cifras-ind-card__tasa">vs. {fmtN(secNac25v) ?? "—"} en {labelNac} 2025</span>
           <div class="cifras-ind-card__footer"><span>Nacional</span><span>Mindefensa</span></div>
         </div>
         <div class="cifras-ind-card">
           <span class="cifras-ind-card__tipo">Fuerza pública · asesinados</span>
           <span class="cifras-ind-card__num">{fmtN(fpAse26) ?? "—"}</span>
           <span class={`cifras-ind-card__var ${varCls(fpAseVar)}`}>{varArrow(fpAseVar)}{fmtPct(fpAseVar) ?? "—"}</span>
-          <span class="cifras-ind-card__tasa">vs. {fmtN(fpAse25) ?? "—"} en {labelPeriodo} 2025 · en actos del servicio</span>
+          <span class="cifras-ind-card__tasa">vs. {fmtN(fpAse25) ?? "—"} en {labelNac} 2025 · en actos del servicio</span>
           <div class="cifras-ind-card__footer"><span>Nacional</span><span>CGFM / Policía</span></div>
         </div>
         <div class="cifras-ind-card">
           <span class="cifras-ind-card__tipo">Fuerza pública · heridos</span>
           <span class="cifras-ind-card__num">{fmtN(fpHer26) ?? "—"}</span>
           <span class={`cifras-ind-card__var ${varCls(fpHerVar)}`}>{varArrow(fpHerVar)}{fmtPct(fpHerVar) ?? "—"}</span>
-          <span class="cifras-ind-card__tasa">vs. {fmtN(fpHer25) ?? "—"} en {labelPeriodo} 2025 · en actos del servicio</span>
+          <span class="cifras-ind-card__tasa">vs. {fmtN(fpHer25) ?? "—"} en {labelNac} 2025 · en actos del servicio</span>
           <div class="cifras-ind-card__footer"><span>Nacional</span><span>CGFM / Policía</span></div>
         </div>
       </div>
