@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-12-01T10:05:41.092Z",
+  "generatedAt": "2026-12-03T10:05:51.616Z",
   "tensiones": [
     {
       "rank": 1,
-      "titulo": "Eje China-Corea del Norte: Realineación estratégica en Asia Oriental",
-      "titulo_en": "China-North Korea Axis: Strategic Realignment in East Asia",
-      "region": "Asia Oriental",
+      "titulo": "Guerra Rusia-Ucrania: Escalada de ataques civiles y dimensión diplomática",
+      "titulo_en": "Russia-Ukraine War: Escalation of Civilian Attacks and Diplomatic Dimension",
+      "region": "Europa del Este",
       "noticia": {
-        "titulo": "Xi Jinping recibe a Kim Jong-un en Pekín, en la primera visita de Estado de un líder de Corea del Norte en 44 años",
-        "link": "https://elpais.com/internacional/2026-12-01/kim-jong-un-llega-a-china-en-la-primera-visita-de-estado-de-un-lider-norcoreano-en-44-anos.html",
-        "fuente": "El País"
+        "titulo": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+        "link": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+        "fuente": "The New York Times"
       },
-      "analisis": "La primera visita de Estado de Kim Jong-un a China en casi cinco décadas refleja un acercamiento táctico entre ambas potencias autoritarias frente a la presión estadounidense y la creciente capacidad nuclear norcoreana. Esta cumbre consolida un bloque de resistencia a la hegemonía occidental en Asia-Pacífico, con implicaciones directas sobre Corea del Sur, Japón y la estabilidad regional de uno de los espacios geopolíticos más contestados del planeta.",
-      "analisis_en": "Kim Jong-un's first state visit to China in nearly five decades reflects a tactical rapprochement between both authoritarian powers amid U.S. pressure and North Korea's growing nuclear capability. This summit consolidates a bloc of resistance to Western hegemony in Asia-Pacific, with direct implications for South Korea, Japan, and the stability of one of the planet's most contested geopolitical spaces."
+      "analisis": "Los ataques rusos contra infraestructura civil en Kyiv, incluyendo la ópera, intensifican el patrón de targeting de objetivos no militares que viola el derecho internacional humanitario. La dimensión diplomática se agrava con Alemania convocando al embajador ruso por daños a su embajada, señalando fracturas en la gestión multilateral del conflicto y posibles represalias escalonadas.",
+      "analisis_en": "Russian attacks on civilian infrastructure in Kyiv, including the opera house, intensify the pattern of targeting non-military objectives in violation of international humanitarian law. The diplomatic dimension is exacerbated by Germany summoning the Russian ambassador over damage to its embassy, signaling fractures in multilateral conflict management and potential escalatory reprisals."
     },
     {
       "rank": 2,
-      "titulo": "Crisis humanitaria en Gaza y deterioro institucional palestino",
-      "titulo_en": "Humanitarian Crisis in Gaza and Palestinian Institutional Deterioration",
-      "region": "Oriente Próximo",
+      "titulo": "Colapso de la coalición de gobierno en Israel y fragmentación política",
+      "titulo_en": "Israeli Government Coalition Collapse and Political Fragmentation",
+      "region": "Oriente Medio",
       "noticia": {
-        "titulo": "Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group",
-        "link": "https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide",
-        "fuente": "The Guardian"
+        "titulo": "Una rebelión interna de seis diputados israelíes deja solo a Bennett tras poner trabas a un Gobierno de Eisenkot",
+        "link": "https://elpais.com/internacional/2026-12-03/una-rebelion-interna-de-seis-diputados-israelies-deja-solo-a-bennett-tras-poner-trabas-a-un-gobierno-de-eisenkot.html",
+        "fuente": "El País"
       },
-      "analisis": "La destrucción sistemática del 98% de las escuelas en Gaza por operaciones israelíes genera un desastre generacional que compromete cualquier perspectiva de reconstrucción institucional palestina y profundiza la fractura humanitaria en Oriente Próximo. Este nivel de daño infraestructural, documentado incluso por organizaciones israelíes de derechos humanos, escalada las críticas internacionales y riesgos de intervención de actores regionales como Irán y sus aliados.",
-      "analisis_en": "The systematic destruction of 98% of schools in Gaza through Israeli operations creates a generational disaster that compromises any prospect for Palestinian institutional reconstruction and deepens the humanitarian fracture in the Middle East. This level of infrastructure damage, documented even by Israeli human rights organizations, escalates international criticism and risks intervention by regional actors like Iran and its allies."
+      "analisis": "La rebelión de seis diputados contra Bennett debilita estructuralmente la capacidad ejecutiva israelí en un momento crítico de tensiones regionales y negociaciones sobre seguridad. Esta fragmentación interna puede limitar la coordinación de respuestas a amenazas externas y crear vacíos de poder que actores regionales como Irán podrían explotar.",
+      "analisis_en": "The rebellion of six deputies against Bennett structurally weakens Israel's executive capacity at a critical moment of regional tensions and security negotiations. This internal fragmentation may limit coordination of responses to external threats and create power vacuums that regional actors like Iran could exploit."
     },
     {
       "rank": 3,
-      "titulo": "Fragmentación política española y ascenso de extrema derecha",
-      "titulo_en": "Spanish Political Fragmentation and Far-Right Rise",
-      "region": "Europa Occidental",
+      "titulo": "Competencia tecnológica EE.UU.-China: Restricciones de chips y carrera por IA",
+      "titulo_en": "US-China Tech Competition: Chip Restrictions and AI Race",
+      "region": "Asia-Pacífico y EE.UU.",
       "noticia": {
-        "titulo": "Spain's Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
-        "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
-        "fuente": "The New York Times"
+        "titulo": "Not all America's new chip curbs on China are well-advised",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVEJGbWF0RXdFblFhSG1YbG5qVjNmb0RVdUdwLW9hQ0ZnelctWlktVElMbWZmcUhMR0ZGU2QzYld4d2szWURQVmRSTEdnQUt3emFuYXBWdVVBb1lzMHUtVXhKbXdIZ2J1b2NlQWYwbWZhc3k4YzB0RDg5WG9SUDA5LXpNaE0yWm5VMUhuR2NJeVZ3V1lxZ2tkand2SDZOREY2bkNpNV9n",
+        "fuente": "The Economist"
       },
-      "analisis": "La negativa del PSOE a ceder la presidencia del gobierno y la amenaza de Vox de condicionar su participación en coaliciones crea un bloqueo institucional que refleja la polarización de la sociedad española y la normalización de la extrema derecha como actor de poder. Este escenario de gobernanza inestable en la cuarta economía de la eurozona genera fricciones internas y complica la coordinación de la UE en temas de defensa, migración y política fiscal común.",
-      "analisis_en": "The PSOE's refusal to cede the government presidency and Vox's threat to condition its coalition participation create institutional gridlock that reflects Spanish society's polarization and the normalization of the far-right as a power broker. This scenario of unstable governance in the eurozone's fourth-largest economy generates internal friction and complicates EU coordination on defense, migration, and common fiscal policy."
+      "analisis": "Las restricciones estadounidenses sobre chips a China, particularmente enfocadas en Nvidia y tecnologías avanzadas, generan una carrera por alternativas tecnológicas que acelera la bifurcación del ecosistema digital global. Este enfoque de desacoplamiento tecnológico contiene riesgos de retaliación, fragmentación de cadenas de suministro y posible erosión de la hegemonía tecnológica occidental si China logra independencia en semiconductores avanzados.",
+      "analisis_en": "US restrictions on chips to China, particularly targeting Nvidia and advanced technologies, generate a race for technological alternatives that accelerates the bifurcation of the global digital ecosystem. This decoupling approach carries risks of retaliation, supply chain fragmentation, and potential erosion of Western technological hegemony if China achieves independence in advanced semiconductors."
     }
   ]
 }

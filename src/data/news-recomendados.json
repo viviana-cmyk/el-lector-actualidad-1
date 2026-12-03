@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T10:01:41.244Z",
+  "generatedAt": "2026-12-03T10:01:59.938Z",
   "outlets": [
     {
       "name": "InSight Crime",
@@ -88,7 +88,44 @@
     {
       "name": "World Economic Forum",
       "color": "yellow",
-      "items": []
+      "items": [
+        {
+          "title": "Infografías y elementos para compartir",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV2xCU203Z2F6cTIzQko2bTVzVUdCc3dlM0lfSHhVUmdyXzU5bmtjT0NoVFVYbklvRUo1SEtGUWdpN3pMUmgyZlBYS0NSc3g0XzluZllielh0WWtKOEpJUVBTeU8tSUNMaVh1dDNJRTBnU0ZmN0Jlb2ZGbWNVQlVHWkl1QWo0RVJJQVJ4Q1BzYjBaSXdqbXlGS2t5YkI?oc=5",
+          "pubDate": "2026-12-03T00:10:51.000Z",
+          "snippet": null
+        },
+        {
+          "title": "Infografías | Barómetro de Cooperación Global 2026 – Tercera Edición | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMjZFZ0kyS2F4WHhOT0tpMnlDdl92LXNOMktqQUtJT09zbzljMGRFSVQ3UkNqbGtlcmRFaWNTdVF0WGJSNmdtdGlnWElHdnUzc0tPMDB5TENNdThlX3puRFFENGRGeVhSTUVFWlFuc2FGc0otQlRtOWwweU1RUHE3N1pUai15QTFPSVRrUV92ekswMjQ?oc=5",
+          "pubDate": "2026-12-02T20:37:12.000Z",
+          "snippet": null
+        },
+        {
+          "title": "Resiliencia cibernética de la red eléctrica: seguridad y operaciones | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYkJXMzNaOE80RnV0WHI1TXJLczdWU3VOQXpyX2RCRFA5ZUxTTTBxSGVZa0NkekxXaTJiczdieTNqWlVBdXdMSXZhZlg0VVplV2pleUU0STVZQ3VvVktuZk1qWGsyLUIzSl9jM05HOFV4cjh2Yy1vQUdFMzJCOVE2MXBLd2pmTEpCaE9LSFYtOUtrZ0l6SUk4bDhodkx1Q1BWWFd0SnlINUFOQQ?oc=5",
+          "pubDate": "2026-12-02T16:32:28.000Z",
+          "snippet": null
+        },
+        {
+          "title": "Medición de fondos ESG: Por qué las pruebas superan la confianza en las etiquetas. | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONm0zemhSWTBoNjNJMHRoTzBHbVNOeEhKak41emNLLUpLMVlTUFM5bW5PMUExUXRPNkVzYzZjNE4tWko0S1lIME16WmdWZ19VaFllNnpkUzRxMmE5Wm5aY3RoOWdqSkl6NWw3bXpNay05eWpfWFV6eUZUWGREU3JXRFhUZGlXOFNGN3U5eXZWblp1b2REQkktQ3RwcURDNUxGVHRaN3dVUWlfdG8?oc=5",
+          "pubDate": "2026-12-02T15:40:16.000Z",
+          "snippet": null
+        },
+        {
+          "title": "HIV AIDS Research: Power Couple Fighting the Pandemic | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSE5ieGZPWHg4aGhCNFVCYWotYmtERFdoS0R1WHk5TTBINlJQWm9kN2dDTVAtc2FJLVpySjA1R1pHSjRRRm9WMk1hRHhiYmtsZkg1WTg4bEhpMk9SYm5nNHA4bVkzT01TdzNHX3VyWmV5R3drMWJhNDlNRnR4cE9zcnRidXpiaGt4Vzg3U0RPazhObzJfeGJBTGYzRQ?oc=5",
+          "pubDate": "2026-12-02T10:38:14.000Z",
+          "snippet": null
+        },
+        {
+          "title": "Confianza en los mercados de capitales: por qué es importante para la inversión. | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcHhRZGtDNzVGeUxvMjZlbDZJUTdQUkl3UURJWHFsNzNydnhlV21WV3J5aTBSajFwYnQyYllMZkpfUGlzTFA1MTNfVVhjMkFQRmo4MmtxWWFTaTQtSUNvcWxZWDh1cTUtUVZzTi1yUkRHNnVOLTJLUi1VNzMwQy10QW5XY2NXclBTajJWdlhHemY4MEFfVE92OUxzMlhRZWFpR0FvNDBvYw?oc=5",
+          "pubDate": "2026-12-01T19:17:43.000Z",
+          "snippet": null
+        }
+      ]
     }
   ]
 }
