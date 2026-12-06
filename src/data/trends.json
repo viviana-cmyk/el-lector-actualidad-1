@@ -1,35 +1,35 @@
 {
   "x": {
     "colombia": [
-      "#TensiónVenezuela",
-      "#CrisisSeguridad",
-      "#ContrataciónGobierno",
-      "#CorrupciónPolicial",
-      "#AbusoSexualSenador"
+      "#ViolenciaEnBarranquilla",
+      "#AtaqueSicarialInpec",
+      "#EscaladaCriminal",
+      "#OfensivaDelaEspriella",
+      "#IncendiosForestalesAlerta"
     ],
     "mundo": [
+      "#EjecuciónFortHood",
       "#ConflictosGlobales",
-      "#EjecuciónNidalHasan",
-      "#CrisisPakistán",
-      "#UcraniaEnGuerra",
-      "#UltraderecharEuropa"
+      "#CrisisMinaPakistán",
+      "#GeopolíticaMundial",
+      "#TensionesMedioOriente"
     ]
   },
   "tiktok": {
     "colombia": [
-      "#MachadorenVenezuela",
-      "#PoliciasCondenados",
-      "#AbusoSexualCongreso",
-      "#DronEnRisaralda",
-      "#TragediaDeTransporte"
+      "#BarranquillaEnRojo",
+      "#AtentosSicarios",
+      "#DesdePolicial",
+      "#ColombiaEnCrisis",
+      "#DesastreCriminal"
     ],
     "mundo": [
-      "#FuerzosFortHood",
-      "#RefénenesEnPakistán",
-      "#UcraniaBatalla",
-      "#CrisisInmigración",
-      "#FarmersEngland"
+      "#FortHoodExecution",
+      "#PakistánEnCrisis",
+      "#MundoAlBorde",
+      "#ConflictosGlobales",
+      "#NoticiasdelMundo"
     ]
   },
-  "generatedAt": "2026-12-05T18:40:29.987Z"
+  "generatedAt": "2026-12-06T10:02:12.581Z"
 }

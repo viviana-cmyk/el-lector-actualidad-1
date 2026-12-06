@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-12-04T18:47:54.336Z",
+  "generatedAt": "2026-12-06T10:02:12.581Z",
   "tensiones": [
     {
       "rank": 1,
-      "titulo": "Incidente en instalación nuclear rusa y escalada de tensiones Rusia-Occidente",
-      "titulo_en": "Incident at Russian nuclear facility and Russia-West escalation tensions",
-      "region": "Europa Oriental / Rusia",
+      "titulo": "Colapso de la estabilidad en Oriente Medio y convergencia de conflictos globales",
+      "titulo_en": "Middle East Stability Collapse and Convergence of Global Conflicts",
+      "region": "Oriente Medio / Global",
       "noticia": {
-        "titulo": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
-        "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+        "titulo": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+        "link": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
         "fuente": "The New York Times"
       },
-      "analisis": "La muerte de cinco personas en una instalación de investigación nuclear rusa coincide con una fase crítica del conflicto ucraniano y subraya la fragilidad de infraestructuras nucleares estratégicas en contextos de tensión extrema. El incidente, ocurrido en un centro de armas nucleares, amplifica riesgos de escalada nuclear involuntaria y refuerza preocupaciones sobre proliferación y seguridad de arsenales en territorios en disputa.",
-      "analisis_en": "The death of five people at a Russian nuclear research facility coincides with a critical phase of the Ukrainian conflict and underscores the fragility of strategic nuclear infrastructure under extreme tension. The incident, occurring at a nuclear weapons center, amplifies risks of unintended nuclear escalation and reinforces concerns about proliferation and arsenal security in contested territories."
+      "analisis": "El jefe de MI6 advierte que los conflictos globales se están fusionando, particularmente entre Rusia e Irán, creando una red de confrontaciones interconectadas que complica la resolución de cualquiera de ellas de forma aislada. Esta convergencia de tensiones reduce la capacidad de mediación internacional tradicional y aumenta el riesgo de escalada sistémica, especialmente considerando los incidentes recientes como la caída de un caza estadounidense cerca de Irán.",
+      "analisis_en": "The MI6 chief warns that global conflicts are merging, particularly between Russia and Iran, creating an interconnected network of confrontations that complicates the resolution of any single conflict in isolation. This convergence of tensions reduces the capacity for traditional international mediation and increases the risk of systemic escalation, especially considering recent incidents such as the U.S. fighter jet downing near Iran."
     },
     {
       "rank": 2,
-      "titulo": "Crisis política y conflictividad en Oriente Próximo: Israel-Siria-Hezbollah",
-      "titulo_en": "Political crisis and Middle East conflict: Israel-Syria-Hezbollah",
-      "region": "Oriente Próximo / Levante",
+      "titulo": "Levantamiento en Baluchistán: insurgencia minera transnacional y víctimas extranjeras",
+      "titulo_en": "Baloch Insurgency: Transnational Mining Uprising and Foreign Casualties",
+      "region": "Asia del Sur (Pakistán)",
       "noticia": {
-        "titulo": "Israel Says It Killed Armed Militants in Southern Syria",
-        "link": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
+        "titulo": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+        "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
         "fuente": "The New York Times"
       },
-      "analisis": "Las operaciones militares israelíes en Siria, combinadas con protestas de simpatizantes de Hezbollah en Beirut y las negociaciones inestables para formar gobierno en Israel, revelan un escenario de conflictividad multifactorial donde actores estatales e irregulares compiten por influencia en un vacío de autoridad siria. La acumulación de incidentes y movilizaciones en paralelo sugiere riesgo de escalada descontrolada si se rompen frágiles equilibrios de disuasión.",
-      "analisis_en": "Israeli military operations in Syria, combined with Hezbollah sympathizer protests in Beirut and unstable government formation negotiations in Israel, reveal a multifactorial conflict scenario where state and non-state actors compete for influence in a Syrian authority vacuum. The accumulation of parallel incidents and mobilizations suggests risk of uncontrolled escalation if fragile deterrence balances break down."
+      "analisis": "El ataque a la mina Reko Diq en Baluchistán, que resultó en 8 muertos incluyendo trabajadores extranjeros (australianos y otros), expone la vulnerabilidad de proyectos de infraestructura occidental en zonas de insurgencia histórica del sur asiático. El incidente subraya cómo los movimientos separatistas regionales pueden escalar hacia violencia contra intereses económicos globales, complicando las inversiones transnacionales y las relaciones bilaterales.",
+      "analisis_en": "The attack on the Reko Diq mine in Balochistan, which resulted in 8 deaths including foreign workers (Australians and others), exposes the vulnerability of Western infrastructure projects in historically insurgent South Asian zones. The incident underscores how regional separatist movements can escalate toward violence against global economic interests, complicating transnational investments and bilateral relations."
     },
     {
       "rank": 3,
-      "titulo": "Confrontación geopolítica Occidente-Cuba y aumento de hostilidades diplomáticas",
-      "titulo_en": "Western-Cuba geopolitical confrontation and rising diplomatic hostilities",
-      "region": "Caribe / América del Norte",
+      "titulo": "Recrudecimiento de polarización política en Israel y auge de narrativas radicales",
+      "titulo_en": "Rising Political Polarization in Israel and Surge of Radical Narratives",
+      "region": "Oriente Medio (Israel)",
       "noticia": {
-        "titulo": "Small Plane Drops Leaflets Calling for Overthrow of Cuba's Government in Havana, Stoking Tensions",
-        "link": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
-        "fuente": "The New York Times"
+        "titulo": "La relevancia de los partidos árabes expande el discurso racista en Israel",
+        "link": "https://elpais.com/internacional/2026-12-06/la-relevancia-de-los-partidos-arabes-expande-el-discurso-racista-en-israel.html",
+        "fuente": "El País"
       },
-      "analisis": "El lanzamiento de panfletos sobre La Habana por una avioneta que violó el espacio aéreo cubano representa una escalada operacional en tácticas de confrontación contra el régimen de Díaz-Canel, reflejando debilidad de control aéreo cubano y coordinación implícita de actores opositores con capacidad de proyección. Este acto erosiona los canales diplomáticos normalizados y recrea patrones de hostilidad característica de confrontaciones pre-normalizacionales, con potencial de provocar respuestas desproporcionadas.",
-      "analisis_en": "The dropping of leaflets over Havana by an aircraft that violated Cuban airspace represents an operational escalation in confrontation tactics against the Díaz-Canel regime, reflecting weakness in Cuban air control and implicit coordination among opposition actors with power projection capacity. This act erodes normalized diplomatic channels and recreates patterns of hostility characteristic of pre-normalization confrontations, with potential to provoke disproportionate responses."
+      "analisis": "El incremento de la relevancia política de los partidos árabes en Israel está paradójicamente ampliando el discurso racista en la sociedad israelí, evidenciando una polarización interna que debilita los puentes de diálogo cívico. Este fenómeno refleja fracturas profundas en el tejido social que pueden desestabilizar las dinámicas de gobernanza interna y afectar la viabilidad de acuerdos de paz regionales a largo plazo.",
+      "analisis_en": "The growing political relevance of Arab parties in Israel is paradoxically expanding racist discourse in Israeli society, revealing internal polarization that weakens bridges for civic dialogue. This phenomenon reflects deep fractures in the social fabric that can destabilize internal governance dynamics and affect the long-term viability of regional peace agreements."
     }
   ]
 }
