@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-12-06T10:02:12.581Z",
+  "generatedAt": "2026-12-07T23:39:39.980Z",
   "tensiones": [
     {
       "rank": 1,
-      "titulo": "Colapso de la estabilidad en Oriente Medio y convergencia de conflictos globales",
-      "titulo_en": "Middle East Stability Collapse and Convergence of Global Conflicts",
-      "region": "Oriente Medio / Global",
+      "titulo": "Crisis de Ucrania y cambio de política estadounidense",
+      "titulo_en": "Ukraine Crisis and US Policy Shift",
+      "region": "Europa Oriental",
       "noticia": {
-        "titulo": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
-        "link": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-        "fuente": "The New York Times"
+        "titulo": "Trump amenaza con retirar las tropas de Europa y reducir la ayuda a Ucrania si los demócratas fuerzan el cierre del Gobierno",
+        "link": "https://elpais.com/us/2026-12-07/trump-amenaza-con-retirar-las-tropas-de-europa-y-reducir-la-ayuda-a-ucrania-si-los-democratas-fuerzan-el-cierre-del-gobierno.html",
+        "fuente": "El País"
       },
-      "analisis": "El jefe de MI6 advierte que los conflictos globales se están fusionando, particularmente entre Rusia e Irán, creando una red de confrontaciones interconectadas que complica la resolución de cualquiera de ellas de forma aislada. Esta convergencia de tensiones reduce la capacidad de mediación internacional tradicional y aumenta el riesgo de escalada sistémica, especialmente considerando los incidentes recientes como la caída de un caza estadounidense cerca de Irán.",
-      "analisis_en": "The MI6 chief warns that global conflicts are merging, particularly between Russia and Iran, creating an interconnected network of confrontations that complicates the resolution of any single conflict in isolation. This convergence of tensions reduces the capacity for traditional international mediation and increases the risk of systemic escalation, especially considering recent incidents such as the U.S. fighter jet downing near Iran."
+      "analisis": "Trump condiciona la continuidad del apoyo militar y presencia estadounidense en Europa a negociaciones domésticas sobre presupuestos, lo que señala una posible reconfiguración del compromiso de seguridad occidental con Ucrania. Esta amenaza coincide con solicitudes de Zelensky para aumentar la presión sobre Rusia, generando una divergencia crítica entre las prioridades de Estados Unidos y las necesidades inmediatas de Kyiv mientras continúan los ataques rusos sobre infraestructura civil.",
+      "analisis_en": "Trump conditions the continuation of military support and US presence in Europe to domestic budget negotiations, signaling a potential reconfiguration of Western security commitment to Ukraine. This threat coincides with Zelensky's requests to increase pressure on Russia, creating a critical divergence between US priorities and Kyiv's immediate needs as Russian attacks on civilian infrastructure continue."
     },
     {
       "rank": 2,
-      "titulo": "Levantamiento en Baluchistán: insurgencia minera transnacional y víctimas extranjeras",
-      "titulo_en": "Baloch Insurgency: Transnational Mining Uprising and Foreign Casualties",
-      "region": "Asia del Sur (Pakistán)",
+      "titulo": "Reorganización del gobierno israelí y cambio de poder político",
+      "titulo_en": "Israeli Government Reorganization and Political Power Shift",
+      "region": "Oriente Medio",
       "noticia": {
-        "titulo": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-        "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+        "titulo": "Israel's Eisenkot Faces Battle in Vote to Unseat Netanyahu",
+        "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
         "fuente": "The New York Times"
       },
-      "analisis": "El ataque a la mina Reko Diq en Baluchistán, que resultó en 8 muertos incluyendo trabajadores extranjeros (australianos y otros), expone la vulnerabilidad de proyectos de infraestructura occidental en zonas de insurgencia histórica del sur asiático. El incidente subraya cómo los movimientos separatistas regionales pueden escalar hacia violencia contra intereses económicos globales, complicando las inversiones transnacionales y las relaciones bilaterales.",
-      "analisis_en": "The attack on the Reko Diq mine in Balochistan, which resulted in 8 deaths including foreign workers (Australians and others), exposes the vulnerability of Western infrastructure projects in historically insurgent South Asian zones. The incident underscores how regional separatist movements can escalate toward violence against global economic interests, complicating transnational investments and bilateral relations."
+      "analisis": "El intento de Eisenkot por destituir a Netanyahu representa una fractura significativa en la coalición gobernante israelí después de años de conflicto en Gaza, con implicaciones para la estrategia de seguridad regional y las negociaciones diplomáticas futuras. La incertidumbre política interna debilita la capacidad de toma de decisiones en momentos críticos de tensión con Irán y otros actores regionales.",
+      "analisis_en": "Eisenkot's attempt to unseat Netanyahu represents a significant fracture in Israel's governing coalition after years of Gaza conflict, with implications for regional security strategy and future diplomatic negotiations. Internal political uncertainty weakens decision-making capacity at critical moments of tension with Iran and other regional actors."
     },
     {
       "rank": 3,
-      "titulo": "Recrudecimiento de polarización política en Israel y auge de narrativas radicales",
-      "titulo_en": "Rising Political Polarization in Israel and Surge of Radical Narratives",
-      "region": "Oriente Medio (Israel)",
+      "titulo": "Ascenso de la extrema derecha en Europa Central y fragmentación democrática",
+      "titulo_en": "Far-Right Rise in Central Europe and Democratic Fragmentation",
+      "region": "Europa Central",
       "noticia": {
-        "titulo": "La relevancia de los partidos árabes expande el discurso racista en Israel",
-        "link": "https://elpais.com/internacional/2026-12-06/la-relevancia-de-los-partidos-arabes-expande-el-discurso-racista-en-israel.html",
+        "titulo": "La extrema derecha de Alemania aspira a formar su primer Gobierno frente a un cordón sanitario roto",
+        "link": "https://elpais.com/internacional/2026-12-07/la-extrema-derecha-de-alemania-aspira-a-formar-su-primer-gobierno-frente-a-un-cordon-sanitario-roto.html",
         "fuente": "El País"
       },
-      "analisis": "El incremento de la relevancia política de los partidos árabes en Israel está paradójicamente ampliando el discurso racista en la sociedad israelí, evidenciando una polarización interna que debilita los puentes de diálogo cívico. Este fenómeno refleja fracturas profundas en el tejido social que pueden desestabilizar las dinámicas de gobernanza interna y afectar la viabilidad de acuerdos de paz regionales a largo plazo.",
-      "analisis_en": "The growing political relevance of Arab parties in Israel is paradoxically expanding racist discourse in Israeli society, revealing internal polarization that weakens bridges for civic dialogue. This phenomenon reflects deep fractures in the social fabric that can destabilize internal governance dynamics and affect the long-term viability of regional peace agreements."
+      "analisis": "El debilitamiento del cordón sanitario alemán permite a la extrema derecha aspirar por primera vez a participación gubernamental directa, erosionando el consenso democrático postguerra e indicando una reconfiguración fundamental del eje político europeo. Esta ruptura se suma a dinámicas similares en otros países europeos y afecta la cohesión de la UE en materia de política exterior, especialmente respecto a Rusia y Ucrania.",
+      "analisis_en": "The weakening of Germany's cordon sanitaire allows the far-right to aspire to direct governmental participation for the first time, eroding the postwar democratic consensus and indicating a fundamental reconfiguration of Europe's political axis. This breach aligns with similar dynamics in other European countries and affects EU cohesion on foreign policy, particularly regarding Russia and Ukraine."
     }
   ]
 }
