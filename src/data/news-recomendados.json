@@ -1,10 +1,16 @@
 {
-  "generatedAt": "2026-12-08T10:01:52.075Z",
+  "generatedAt": "2026-12-08T21:48:27.853Z",
   "outlets": [
     {
       "name": "InSight Crime",
       "color": "grey",
       "items": [
+        {
+          "title": "Así fluye la cocaína colombiana hacia Europa a través de Centroamérica",
+          "link": "https://insightcrime.org/es/noticias/fluye-cocaina-colombiana-hacia-europa-traves-centroamerica/",
+          "pubDate": "2026-12-08T16:27:04.000Z",
+          "snippet": "Así fluye la cocaína colombiana hacia Europa a través de Centroamérica Panamá y Costa Rica han pasado de ser corredores tradicionales del tráfico terrestre de drogas hacia Estados Unidos a desempeñar un papel cada vez más importante en el envío de cocaína a Europa. The post Así f…"
+        },
         {
           "title": "Wilmer Geovanny Chavarría Barré, alias ‘Pipo’",
           "link": "https://insightcrime.org/es/noticias-crimen-organizado-ecuador/wilmer-geovanny-chavarria-barre-alias-pipo/",
@@ -34,12 +40,6 @@
           "link": "https://insightcrime.org/es/noticias-crimen-organizado-ecuador/william-joffre-alcivar-bautista-alias-willy/",
           "pubDate": "2026-11-24T22:12:10.000Z",
           "snippet": "William Joffre Alcívar Bautista, alias ‘Willy’ William Joffre Alcívar Bautista, alias “El Negro Willy” o simplemente “Willy”, pasó de ser un guardia penitenciario a convertirse en el fundador de la banda criminal ecuatoriana Los Tiguerones. The post William Joffre Alcívar Bautist…"
-        },
-        {
-          "title": "The InSight Take | Lo que significa para México la captura de Chapo Isidro",
-          "link": "https://insightcrime.org/es/noticias/insight-take-mexico-captura-chapo-isidro/",
-          "pubDate": "2026-11-23T23:30:15.000Z",
-          "snippet": "The InSight Take | Lo que significa para México la captura de Chapo Isidro La captura de Chapo Isidro en Sinaloa marca un golpe al crimen organizado mexicano. Analizamos su impacto en las estructuras criminales y la seguridad regional. The post The InSight Take | Lo que significa…"
         }
       ]
     },
@@ -88,7 +88,44 @@
     {
       "name": "World Economic Forum",
       "color": "yellow",
-      "items": []
+      "items": [
+        {
+          "title": "Evitar la trampa de la deuda intelectual de la IA invirtiendo en habilidades. | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd2pnWEgwVlRDNmlNbVNpUVRqeFhGZDJZZ0xpekxuYVFFNklFeFJ0UFk3Qk5XOGs1UHpUSlJFVE9fSE9mSGVlbjYtcDV4ekg1WktieDhra09Sc2N2UTVtWkJuZm1mT3IxY1RYUndZZmdVTnZkcEh6S2JJdW5kcUdnYndHS1Q0TDFIYzVjOWtrNVJXSjlKMnl5YkxCUXlkN00ta1Q4em9DQ1F3S1pHemc?oc=5",
+          "pubDate": "2026-12-08T12:48:09.000Z",
+          "snippet": null
+        },
+        {
+          "title": "Cómo la IA hace viable la financiación oceánica a través de los bonos azules | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWG5MM29rUzA4b2RDblIzS2xsa3FhdkFjTG9zWmdxVEs5Ujk1Ump4dUxjdDVDcnFwMEZ5ZDIxMXpFWURsMDZJRktkOTNvdERDTkFDV0RBV0pXem5QVkZsOG9BMkxmWU56SldLVHRhMWZ4N2NCQU1ObnRoTThtRUl2WWpZVVFGaWFQcTRkemNjS2wzckU?oc=5",
+          "pubDate": "2026-12-08T10:09:04.000Z",
+          "snippet": null
+        },
+        {
+          "title": "¿Por qué es tan difícil financiar las empresas sociales en África? | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVDlVNGRqNl9YMzFyWEQ3S1FoenJoclVfZDVPN2RXUDE4bl9MdVA1dUFyYm5pR0lYTE1ZdFVkZ2xjV2Jrcml6bzI2X2x3dV9tSHdORlNYUmtJNmVvUDJhUWZQZUNhNFBRMlZlZ3J1S1NlZzVabUVFM25FcXp3THd5NnhjVUg5VG9PM3V3Yl81OGFJOGpsOC00WE1zUUlVN2ktUnBzdV8wZ2xISkxQMndRNVZaOXZYanhfS0dV?oc=5",
+          "pubDate": "2026-12-08T08:39:54.000Z",
+          "snippet": null
+        },
+        {
+          "title": "Mobilizing Private Capital for Water Resilience | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbTg3R1U2cEdvMTJMMmVGWDJQaHZkendlMVpuX3c0OEdQMW04Z1oyYTVNaWRJMmhnVllEOW1EUGZVSGlzWEg5ZFpiZWcwNUtlSDFfeVdDQzhJeGtDcDFsWWtybTdZMjhqeV9VOG1yY1duZ3JyZTNiaXBDTGoxNVZoMnBwTzBXUHN1VEcyT1cySzZIZTRfSkxoTjVnaS1DZ0h2RWt6OC1aS04?oc=5",
+          "pubDate": "2026-12-08T05:15:58.000Z",
+          "snippet": null
+        },
+        {
+          "title": "¿No sabes cómo salir de tu zona de confort? Prueba a hacer esto",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUE82SEprRXhIV25mQ3RNS1pYV3ZsRHR4SzRwQl9ZeG9DeG5jNUl4WEtQajRTMmNkMV9TZU1pa0h0UmwyT1BZS1p2TUtQY3c5c3ZaNnhGWE9hVDlrNExEc3Awby1OUDBWVGZwTVpEcmhvaUtiNUZieWxySklHMUZ2R3FmeTNvTWlOM3ZtUHA5NXpoQzBoMU5KdVdnS3k4aTM1bzcySVN0amtfb0JKS2FQcE1LblVzS0NvQjFXUQ?oc=5",
+          "pubDate": "2026-12-08T02:07:17.000Z",
+          "snippet": null
+        },
+        {
+          "title": "El papel de la infraestructura de IA en el estrés hídrico y la resiliencia. | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNnJyX2ZYQnptOThCLUNFYmVqYThpWXhsc0tDNFpWVlVHVm91TTJidklXakxpX2xQWHdxckRKbXJlUVdDTjNXUEYxZlEwNmpNRkJzMDZKeGM2RlZXUEJQWkNoWkdVcmRmUnRmcm84T2ZDN0pZY25Bb0hjTkVvaHBGRHBPdENNUjFxX1hkTHQ3TUZSMzZqdmxlT0NRaWFnWnp1MXFOWFduZTJDZUxyMEE?oc=5",
+          "pubDate": "2026-12-07T16:59:31.000Z",
+          "snippet": null
+        }
+      ]
     }
   ]
 }

@@ -1,28 +1,49 @@
 {
-  "generatedAt": "2026-12-08T10:01:52.075Z",
+  "generatedAt": "2026-12-08T21:48:27.853Z",
   "outlets": [
     {
       "name": "Semana",
       "color": "blue",
       "items": [
         {
-          "title": "MinCultura se pronunció tras decisión de tribunal de revocar fallo por obras del Museo Nacional: “Para la verdad el tiempo”",
-          "link": "https://www.semana.com/politica/articulo/mincultura-se-pronuncio-tras-decision-de-tribunal-de-revocar-fallo-por-obras-del-museo-nacional-para-la-verdad-el-tiempo/202635/",
-          "pubDate": "2026-12-08T03:42:35.000Z",
+          "title": "“Practicaban cómo nos iban a matar”: el desgarrador relato de Gloria Polanco en la JEP tras ser secuestrada por las Farc",
+          "link": "https://www.semana.com/politica/articulo/practicaban-como-nos-iban-a-matar-el-desgarrador-relato-de-gloria-polanco-en-la-jep-tras-ser-secuestrada-por-las-farc/202635/",
+          "pubDate": "2026-12-08T20:40:35.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "YouTube se va contra canciones creadas con inteligencia artificial: anunció decisión y explica qué pasará con ellas",
-          "link": "https://www.semana.com/tecnologia/articulo/youtube-se-va-contra-canciones-creadas-con-inteligencia-artificial-anuncio-decision-y-explica-que-pasara-con-ellas/202652/",
-          "pubDate": "2026-12-08T03:39:52.000Z",
+          "title": "Al ministro de Defensa, Jorge Mora, le molestó un mensaje de Petro y le respondió duro: “No le permito”",
+          "link": "https://www.semana.com/nacion/articulo/al-ministro-de-defensa-jorge-mora-le-molesto-un-mensaje-de-petro-y-le-respondio-duro-no-le-permito/202605/",
+          "pubDate": "2026-12-08T20:24:05.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Semáforos con IA: así funcionará la tecnología que busca acabar con los trancones y prevenir accidentes",
-          "link": "https://www.semana.com/vehiculos/articulo/semaforos-con-ia-asi-funcionara-la-tecnologia-que-busca-acabar-con-los-trancones-y-prevenir-accidentes/202607/",
-          "pubDate": "2026-12-08T02:16:07.000Z",
+          "title": "Emergencia en Fusagasugá por aguacero torrencial en Velitas: calles terminaron bajo el agua y afectaciones en viviendas",
+          "link": "https://www.semana.com/nacion/articulo/emergencia-en-fusagasuga-por-aguacero-torrencial-en-velitas-calles-terminaron-bajo-el-agua-y-afectaciones-en-viviendas/202610/",
+          "pubDate": "2026-12-08T21:14:10.000Z",
+          "snippet": null,
+          "_priority": "ALTA"
+        },
+        {
+          "title": "Pese a que juez ordenó a MinTIC retirar petición para que cierren cuenta de X a Petro, la red social puede suspenderla si quiere",
+          "link": "https://www.semana.com/politica/articulo/pese-a-que-juez-ordeno-a-mintic-retirar-peticion-para-que-cierren-cuenta-de-x-a-petro-la-red-social-puede-suspenderla-si-quiere/202624/",
+          "pubDate": "2026-12-08T19:29:24.000Z",
+          "snippet": null,
+          "_priority": "ALTA"
+        },
+        {
+          "title": "Advierten qué pasaría en 2028 con los carros híbridos y eléctricos tras el aumento de IVA por la Ley de Rescate Económico",
+          "link": "https://www.semana.com/vehiculos/articulo/advierten-que-pasaria-en-2028-con-los-carros-hibridos-y-electricos-tras-el-aumento-de-iva-por-la-ley-de-rescate-economico/202623/",
+          "pubDate": "2026-12-08T19:49:23.000Z",
+          "snippet": null,
+          "_priority": "ALTA"
+        },
+        {
+          "title": "Steven Cheung anuncia que deja la Casa Blanca a inicios de 2027: “Nunca es adiós”",
+          "link": "https://www.semana.com/mundo/noticias-estados-unidos/articulo/steven-cheung-anuncia-que-deja-la-casa-blanca-a-inicios-de-2027-nunca-es-adios/202603/",
+          "pubDate": "2026-12-08T20:56:03.000Z",
           "snippet": null,
           "_priority": "ALTA"
         }
@@ -33,44 +54,44 @@
       "color": "peach",
       "items": [
         {
-          "title": "Se calienta ambiente en Congreso para reforma tributaria: bancada oficialista pide cambios",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNT2Zfb0hyN1VpQnJka2NsbmZIWWFtZ0w5ZGh4Y3hDRGdNdElCXzFIREppOEs3Nlc5WHpOUGJIUkoxOGlHVjdraDcyeEtxQjV0TllxWk1lTEhCWkdITGhRTFg3eXVSY1dPbUhIdmhjdFFDOWNoWXhHVXJqa1hrd0NYRG5YS3dXNnA2YXBSUkl3cFdkQUVWTzhBS3BWeXRMUlZvZjRTMEFabVM1T2NHdXAxcF9VX3l6NGhpMk9fa0tHYy1JV09ZajY00gHbAUFVX3lxTE1NOHNzZUhmZHhFN2V0a1JJQ1BnbzM2a2pIX1oyaXBHa2xDdlB1N2lhY3RzZ2Rka0tKWkJjdnFCbmFRcERpZGQxWDhYWWRCek92WWVXUHVvZWJyRUtzeWx3UmstWnRZUDRwVUNvclQxeDdwaFJSQjRLd1l0UlZFSDVvTDhYY1NwUFQ3WXFzSTB6alNKUlp4blc4dEEtRHctaHNPU0drS2tzMTBsdVprMFpYV0NPNGFTd0hNTlBiMW4wRUU0d0hVZExtQ0VKaGliNHJIU21oQTlBMHd6TQ?oc=5",
-          "pubDate": "2026-12-08T02:52:20.000Z",
+          "title": "La intolerancia opacó el Día de Velitas en Bogotá: se registraron dos homicidios",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZFlFNmxyWWhOM29JZDlUX25VUXlrNnAwSmRjOHFGWGozSklfSHlaQnBETTJBWUQzdmtwX3ZyVXZHRXZzNjF4emtLNFUtdi1sREhSMHNTejVfNnNzMEltZW13aWlmMUg5a0c0d0NRcHR4Uklkc3BJcTVPSTlQZUFCcVB4cGRpc0JVSFhNdXdzaFhzZm9DQUtpRVFWUXY0S0YzVnZQRHcxbDJpdENrMFBIVmpJdmEzbUnSAcsBQVVfeXFMT0JobHFqNnVyS3VxNUhiQklXNy0wSlA0d2E4Z1poUGlobkJKVUVrTmZEWGp0NDNCb09PV3A0dWp6WHhiTWFjcDBTTjNNdUItbHFJS0pzdjJTbEN6bnhtVUtBOGtxQWQ5VW0weFJZUU1xNDlMTU9Qdkdfa0RaWm5IVXhOLTB6Ymtwdl9fYlpKTWNjRGp6VS1QN19DZnhNR19BQVBxU1oxVHd2WDVhcnNoZWh2RGVadnhpSGdvQVhidE5HVjg4VnlPMHkyTDQ?oc=5",
+          "pubDate": "2026-12-08T17:33:10.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Inflación en Colombia: estas son las ciudades donde más subió el costo de vida en noviembre",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNa3U0c0pkVVlNX1VaUlREbUQtR1M5SU1Db0c2dmVNREZ2N2FLVGZ1Mk5RSzVPZzFSTWFSNnZZM21JTjlqNFg1VlotMV9tS3hyR3dhVDJIVmdvamZzcmVpN2VHRlNnb1h3dUVwQ3dNNDc1NWs1dHQ5eTNPT1RmaGJ3NWlLb3ZtczlxS05USGNjVW1vRFFTT2xmdlQzNWtUMHAtQ3dlU0hNSmIyZ0QwWXhpVHY5U3VBeWhjM21XX0VpY1E2QXBrTnliWXRjelJ5elJGNGZVSmh0ODlqWTTSAe8BQVVfeXFMTV9feUM3R0pzazAzUGhNODJRMmd0UE5kUnNnTzBjb3BFVUNWdklST05wQnFxRUQwdHJIZkVfaWkxN3JST0JhQTBRbTBCZ0hyU3BpalRGZTZYUm92R1A5WmNsUzlJY0tRc1hHcHRfVURBemxFUHp4VlZucGRUT24yM09uNlEyekpDSXh1ZGVsVGRPMmM3NmJDbGdrMkhwNnZUdGJHdkRvTE9yYW5NNDNIRGtpR2ZMXy1xMHlYcEJpb3lmN016Y1VYTWM2UExDM29Sd3BzaWRzTHVueEdOYXRqZmtNNUFOOUlJNTZqdDZIc2s?oc=5",
-          "pubDate": "2026-12-08T01:45:02.000Z",
+          "title": "La derrota de la izquierda en España y Colombia",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT2xyaWRVdUJrWVJOZnJnN01Odnh1M3l2WFQ0TVB4Z01VZS1uVHBmejZWZF9WTy1VOUhFVDV5Y3BwV1BCOEVuRUhZVEhJTHBwZjV3cjJJeXRnOU9UWms2V2dJelN0UU5WSDd1bFBJX1p1V3FXc0JHRlVoUEsxakx0VUZHdnc3WnZJT3o0aXNZeE1pajFGeUxwZmpwME1NVzlDWV9ac2dpajZsRDJHbkRZN1E1TnHSAcgBQVVfeXFMTlN6Q280ZTZCRTlLS3BuNjlpV05KLWlLVHR2SWpNUGt4OF90bnR3YmF2UWtIbnFLU1UyTUFPeFYtSElkY2o4ajVxVjR1VEc5TkpuczM0QTlUR1Zual9vVVVENTFoTGtSenR2OHNGNFpHWUVUc2dUWHI5UGVOWGl3Zm15endJTDg2T2RkWVMwOVV4RksxcV94MWFNcGFuMmQzQkdFTDQ5QkF4M0RvOEsybk8yZVhqeEVoMU9GVTEwSjV3Q1BnTVJxTHg?oc=5",
+          "pubDate": "2026-12-08T19:58:08.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Condenan al Estado por dispararle a una mujer que pedía al Esmad no usar la violencia",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXM0alVka1Eyc01GZkRyajljM2E3dTY1MG0wei0xNGR1aE1CZzhKNWw2Um5vZHdyckNNaTBKMmM2R1ZVSldHN0MyM1RWcEdpZHk2cGV1NVYwQ0JVTmJWYzRQaVRSaUd5amxqdjJ3c2NjTmp1MjJfRUROQWMyQnJuNV9rTDdvZ21mNl9peVYtM3d1c0VFZVMwLW1reFJMeW4tQWl6R0tzbngyLURlbXNtTjUzTG9qNVZJUThKeGRuUWpmd9IB1gFBVV95cUxOTHRzTTlXOWxiNzBtc1B0TDBmcTlMZDV1TUpsUG00SnlyQWJoWkE2eklvUUg3QUE1LTl4NzdwQ1FUT2Znc2F3QlFZWnpOREVJNHM3clh1cTQ0RXpNTzNSWEFhZC13T0lXbUpVOGtsUVVaR01wdXZrYWkwbzVzQXJSdDNlVUsyZmxRNnZzU0RZXzNtU0dVX0tnczZ1Q1h2SFdXR2R0U0FmZzA0bnkyejBmektSeGh6bm5IbjJuM0szaVJ0b0w0X3pzakxJaG1tc21EaXRFRGx3?oc=5",
-          "pubDate": "2026-12-08T01:58:00.000Z",
+          "title": "Gobierno De la Espriella alista nuevo diplomático para el Vaticano: ¿quién es?",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2paZnp1OFRyc0hZQkJ4dDJFaEFsQlBzYXBIeV9YRTdGR2V6QWpkZFlTMmNUbUowOXRXQkRjNUwxVUdObFJlNmlDcTNVSTAyazJJRWxVbjJsY0VTNm9RUERtZ0lYd2pNSnhmcHdlUU91NGppd1NHb3prdjBYNXpxcHVQbDBPdjlUenBrQlROelJoYmFsUGo3NnVvbnpZNVlGYmR5WFJ6TEJ5MlNOalBRTkdRR2c?oc=5",
+          "pubDate": "2026-12-08T19:32:47.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "«Petro se equivocó al nombrar a Ricardo Roa en Ecopetrol»: Representante José Luis Bohórquez",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUGJ4MWxlUHRRUXNxUmUzR3RkWktjaWNDdjdMRWxzSHZRTEdsSXZKMGZmY1Z4NE1xUU5oYU0zV2J0UGZlenNQVFdGbWsxaHhqa3FjaXlvU19takpjR1ZnMzVQMF8wR0Z4bVlEcHdndGVod0xmWjZmWW1ORzJhWU5uVFQ4NGZGN1pqREdPVEQzVGlSd2tlSG1qbEtUd25YLVYzOHJxcGtkM1o4eXdfbXNLT09VczluaTd4S2x3MjlWVXRlZW9uc3ZF0gHbAUFVX3lxTE91SldmNE93MDBIQmFBQk43dlJiVzVsWHFIX1VfVXpzZklmSDdHZmRVS285NkRjakNPdDU4WlMzemVacXM1LXhURlNfSGg1SE5lSm5TMFdoREFacG9hcXpneG5XLUpDcDlCZGpjRVp6ektoR3NYS1lidS01b1kzaVIwLUN5VjZlX2JiNkJVeWNsczIxYl9nNjY1SUVRNG44Ni1Db3BWTkFFUXNHTmZ2ekU4ZXcyTnBobVljZzViWkdvMVBKSEZpcXA0ckNKVVlOWE1xWHZvNE1vZHAycw?oc=5",
-          "pubDate": "2026-12-08T01:00:04.000Z",
+          "title": "Bogotá y Cundinamarca sumó 18 quemados por pólvora durante el Día de Velitas",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMDBaTXYwTFBZSGtOd2Itb2lKSWkzYXdaUkRYSlZwR0dPT0Ryd1ZNZDBUVmNfOS11Nzg4Q0RaSGN2cHRMaVhxcGF3ckZWSlotQ0pRWEhMTDBteTVBVVFVYnZxWWRFdHNSVGVMWWR4MVFaN3JPWTFOSnVVTURvaXpHNDBHVWtYN3g3MVpDSzg5YjdXcDAwSFc4bXRBeHhRUmdPUHZ4YjJUbGE5YzlyaC1WcThhNNIBxwFBVV95cUxQY0VuNTVaZEloU1JBTURpMElYbXc3Q0pHUktQOVNFZGpmSXFzUXBOQU5zRGU2QUEyLXlBRkVROXRkdmpIbnEzdGlfQmc2a2MwOFB3a3lUbTBsbGZhRjAwRURQbTZ5bVBaUC10OE1IeVppM2hSaGYxdUpCeVAzRHhvYWlMZTdNb0Vic1JUZmpwS3dWSm5DSVI5WDBRdnhzNTE3MFBuQnFJX09YWEdCZkwwQ3RDODJSU1JILVA5b1h0TE9fXzA5YkNF?oc=5",
+          "pubDate": "2026-12-08T18:48:26.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "¿Por qué la ministra de Educación pide que le bajen presupuesto?",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONXV1Z3VQcUdaVVZ6SE0tMDV2WFVYSHI4YkVGWmNBWTVEdWVFWjEzazVaamRJRDRpQmNLN3c4VzFHUHVGUnhyLWJiV3ZSa1pLMkpZNlpwSnJSdXpZU0tmUkhIT3lzTENRUnFqYVVFbEdBZ2ZhUXg3SDF4TDlzUERBclpMbGFHY1Y3UzI5WDZKeXZNVDdkWTl6WEJpdlEtZUxWNjUzQkJLUnQ4TUJHdDR3SDgtZjB1YjR3d2V3N0QyVdIB0wFBVV95cUxQY29keUZQSFlGVS1rZ2JBcW1ZUGhPWmhzbjFMMGt2SDRFYVNTWmQzOGxqLTd2Wl9neXJnTDhEdHNlcWV0elM5eFJIU1JpRlNsM1JUUjF5TEtzZ2ZKZ0thaG9ZQXRteEh6Zkk5elhwWC1PSGNFbzZoVV95eHcxX1loRE1nUWY1eTl3YVBsMUtIb09yQ1FmSG1uMUFkWWpKX2N0NlR4R1RHalQzWlppZlVmdXVJMFBIUERMZnJtbjI0ZWp0dWdXc2xvVVVvZ2RCazcydXRZ?oc=5",
-          "pubDate": "2026-12-08T02:04:00.000Z",
+          "title": "Bebé indígena fue evacuado en helicóptero desde Urrao, Antioquia, por deshidratación grave",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTi1UUUd3VFN6Ny05eWxNck1ORUFFeU8zMHBUa1pPM0I5bFdQTWg1MTFtYlRYMEg1a1RKeDBMSm5OVi1pTGQzcldYb2NoT1ZRSTA2ZGtiN0U3YUtpcVRqaUdhcHIzdkxRbUZlTGd6cTc0UFU2ckVscTM0RC1QekNLbVhfNGNpRTFVU1BzVllWdUJSYWotZ1lrYnQxTzRWbTQ2NGpiM19GOUZadHVORUxmOGxpS0ZHSG5UZWVLYldtbGJSc09ibTB2bTRiQjh4VVRtUEdpcTVrYw?oc=5",
+          "pubDate": "2026-12-08T19:48:10.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Comercio mundial: por qué el récord de 2026 beneficia sobre todo a Asia",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTjlQVEg2NDJUWGdMV3dBYk9fMldhOFZJa2o2RHp3dWNLY2lTcU5xd2RPVGFLbDR0SmJ3ZXlKcEVNVjJ0clVpM3M1UjgydXJOQ3RTN2VIZkppVXRRaGh6TEsxVmRzaGhCSW0za3VicmZzWFc3RV9PM3IzZ1FqTmtIR1RuTnIyUXAxYTZmLXNmbVZZWUpubFRGVVZHcklyaXBqMlpKNGhETnMwWW9kVGfSAcIBQVVfeXFMTmJZUmpOYVRNaHpTWUdhZW1fdDc5amhnWVdzNXpzUE5YbTZBN2tKWUpLWGd5Z0xremFQR2NHRGY3WXpJeGFLUW5NVGdWb1RIbU5hcENiMVQ1eGVEYVNQcU9DbGMyVU9GTDkxdGc3WlJIc0xsY01DR19BTElfeEg3aFdIcXM2djhlYXRVQnc3OU5nT3FFcUVpVTNxd3R4cFhqaDZjRERXVzVJYmN3WEU1cU03V2tlOGRtYjVuWF9zbHY3bXc?oc=5",
-          "pubDate": "2026-12-08T02:00:00.000Z",
+          "title": "Alumbrado navideño de Cali ajustará sus horarios para ahorrar energía durante El Niño",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMUxvYWdyQzMtVDdaQ1AwR2sxRGhiaS1tT3BHZEhZMWFKRkNsaEhDSWxoWUVtYzl2b2RaeE9DbFJJS1k4N2NhTzV3VjNWSXhaUTBLeGo1YmtuN3ZXNWNiX3l5NldBNGRLblZUXzNWcTVLT25BZ0p0WEhVRndRbVBhVGo1THFudFRLNnNCMlFDTWF4MFdmY3BkMFNycDI2NnFrWGhsRU9Kb2NYMVFqeUlIT0ZkOE9TWFBJOXdjNXZMMV9Pa0FjdnJmUNIB3AFBVV95cUxOTm94bTNQWUdlNTIxX1ladW14MlpGdWVWMTdLNW9ZWnRnT0xnbWZvd25iMGJ5RjhHazdBa2dpeGpEUFBiOWVYTkU3SThjTmhRdm53RXV0Q0htV0dsR092bnBWak5Hbk9Ga05NMGFnbkk5dnZnM1RPZlduOU1nN0dwdkFobWpjbnR3UXBnTHU5SU5kVzRGX1NnWUxESGlZd056RWFiS24tZnFxc2J6TjdTNU84c1JSZ3NkTTFuREFEZzdYRnBGeGR2SkEwVnItNG1zVTFFMFZIRTJqaWZx?oc=5",
+          "pubDate": "2026-12-08T17:02:46.000Z",
           "snippet": null,
           "_priority": "ALTA"
         }
@@ -81,45 +102,45 @@
       "color": "rose",
       "items": [
         {
-          "title": "Cartagena Cómo Vamos: cayó el turismo y se disparó el desempleo, la Ciudad Heroica registra la segunda tasa de desocupación más alta entre 23 ciudades",
-          "link": "https://www.eltiempo.com/colombia/otras-ciudades/cartagena-como-vamos-la-ciudad-heroica-registra-la-segunda-tasa-de-desempleo-mas-alta-entre-23-ciudades-del-pais-3607735",
-          "pubDate": "2026-12-07T21:26:13.000Z",
-          "snippet": "En el acumulado de los últimos doce meses (noviembre de 2025 – octubre de 2026), la tasa de desempleo de Cartagena se situó en 13,8 %.",
+          "title": "El cabecilla detrás del atentado con carro bomba que la Policía logró frustrar en Jamundí, Valle: es el cerebro de los últimos ataques en la región",
+          "link": "https://www.eltiempo.com/colombia/cali/el-cabecilla-detras-del-atentado-con-carro-bomba-que-la-policia-logro-frustrar-en-jamundi-valle-es-el-cerebro-de-los-ultimos-ataques-en-la-region-3607907",
+          "pubDate": "2026-12-08T21:37:42.000Z",
+          "snippet": "La gobernadora Dilian Francisca Toro destacó la rápida acción de las autoridades. 'Este golpe demuestra la recuperación del control', señaló.",
           "_priority": "ALTA"
         },
         {
-          "title": "Los capturan, los desarticulan y vuelven a aparecer: la historia de los grupos criminales que nunca terminan de erradicarse en el Atlántico",
-          "link": "https://www.eltiempo.com/colombia/barranquilla/los-capturan-los-desarticulan-y-vuelven-a-aparecer-la-historia-de-los-grupos-criminales-que-nunca-terminan-de-erradicarse-en-el-atlantico-3607782",
-          "pubDate": "2026-12-08T03:01:00.000Z",
-          "snippet": "Capturas, extradiciones y allanamientos han sucedido durante años en el Atlántico, sin que eso suponga una reducción significativa del crimen.",
+          "title": "Atacan a tiros el vehículo donde se movilizaba el periodista Organis Cuadrado en Córdoba: ya contaba con medidas de seguridad por amenazas previas",
+          "link": "https://www.eltiempo.com/colombia/otras-ciudades/a-tiros-atacaron-el-vehiculo-donde-se-movilizaba-el-periodista-organis-cuadrado-en-cordoba-ya-contaba-con-medidas-de-seguridad-por-amenazas-previas-3607905",
+          "pubDate": "2026-12-08T20:50:36.000Z",
+          "snippet": "El hecho se registró cuando el director de Organis Noticias se movilizaba por el corregimiento de San Anterito.",
           "_priority": "ALTA"
         },
         {
-          "title": "Acopio masivo y venta al menudeo: las claves de la red ilegal de juegos de azar que le costó $ 15.000 millones a la salud del Valle del Cauca",
-          "link": "https://www.eltiempo.com/colombia/cali/acopio-masivo-y-venta-al-menudeo-las-claves-de-la-red-ilegal-de-juegos-de-azar-que-le-costo-15-000-millones-a-la-salud-del-valle-del-cauca-3607763",
-          "pubDate": "2026-12-07T23:06:09.000Z",
-          "snippet": "En operativos realizados en Candelaria, Jamundí y Dagua, las autoridades incautaron más de 14.000 boletas y bonos clandestinos. Hay 17 capturados.",
+          "title": "¿Quién queda al mando del frente 36? Radiografía del corredor estratégico que está en disputa tras la muerte de alias Chejo",
+          "link": "https://www.eltiempo.com/colombia/medellin/quien-queda-al-mando-del-frente-36-radiografia-del-corredor-estrategico-que-esta-en-disputa-tras-la-muerte-de-alias-chejo-3607858",
+          "pubDate": "2026-12-08T19:07:30.000Z",
+          "snippet": "Tras la neutralización de Óscar Javier Cuadros Zea en Anorí, la estructura de las disidencias de alias Calarcá enfrenta un reacomodo interno.",
           "_priority": "ALTA"
         },
         {
-          "title": "Autoridades atribuyen crimen de policía en Santa Marta a Los Pachencas por no pagarles extorsión: el subintendente era dueño de un puesto de frutas",
-          "link": "https://www.eltiempo.com/colombia/otras-ciudades/autoridades-atribuyen-crimen-de-policia-en-santa-marta-a-los-pachencas-por-no-pagarles-extorsion-el-subintendente-era-dueno-de-un-puesto-de-frutas-3607795",
-          "pubDate": "2026-12-07T23:15:40.000Z",
-          "snippet": "Dos hombres en motocicleta dispararon contra él y otras dos personas. La Alcaldía investiga si el ataque estuvo ligado al cobro de extorsiones.",
+          "title": "Una niña de 4 años y una mujer de 50, entre los ocho quemados de Velitas en Antioquia: hubo 26 capturas y decomisaron más de media tonelada de pólvora",
+          "link": "https://www.eltiempo.com/colombia/medellin/una-nina-de-4-anos-y-una-mujer-de-50-entre-los-ocho-quemados-de-velitas-en-antioquia-hubo-26-capturas-y-decomisaron-mas-de-media-tonelada-de-polvora-3607888",
+          "pubDate": "2026-12-08T18:47:01.000Z",
+          "snippet": "La menor sufrió heridas en una mano con una chispita en La Estrella, mientras Antioquia llega a 20 lesionados en diciembre.",
           "_priority": "ALTA"
         },
         {
-          "title": "La advertencia que hizo el Instituto Nacional de Salud para este 7 de diciembre, Día de las Velitas 2026: entregó reporte de lesionados por pólvora",
-          "link": "https://www.eltiempo.com/colombia/otras-ciudades/la-advertencia-que-dio-el-instituto-nacional-de-salud-para-este-7-de-diciembre-dia-de-las-velitas-2026-entrego-reporte-de-lesionados-por-polvora-3607816",
-          "pubDate": "2026-12-08T01:04:42.000Z",
-          "snippet": "Autoridades sanitarias señalaron que casi la mitad del total afectado solo observaba, y recordaron que hace un año esta misma fiesta dejó 212 heridos.",
+          "title": "Cali suma 16 personas quemadas por pólvora en lo que va de diciembre: la Noche de las Velitas dejó seis lesionados, entre ellos cuatro menores",
+          "link": "https://www.eltiempo.com/colombia/cali/cali-suma-16-personas-quemadas-por-polvora-en-lo-que-va-de-diciembre-la-noche-de-las-velitas-dejo-seis-lesionados-entre-ellos-cuatro-menores-3607882",
+          "pubDate": "2026-12-08T17:56:51.000Z",
+          "snippet": "De acuerdo con la Secretaría de Salud Pública Distrital, seis de los casos ocurrieron durante la noche y madrugada de Velitas.",
           "_priority": "ALTA"
         },
         {
-          "title": "La Alcaldía de Cali y comerciantes informales firman pacto para ordenar la economía popular en el alumbrado navideño",
-          "link": "https://www.eltiempo.com/colombia/cali/la-alcaldia-de-cali-y-comerciantes-informales-firman-pacto-para-ordenar-la-economia-popular-en-el-alumbrado-navideno-3607813",
-          "pubDate": "2026-12-08T02:29:00.000Z",
-          "snippet": "Más de 350 vendedores gastronómicos en el Paseo Bolívar, junto a artesanos y libreros en el Bulevar del Río, contarán con espacios oficiales.",
+          "title": "Barranquilla reporta 13 lesionados por pólvora en el arranque de diciembre y cuatro de las víctimas son menores: extienden llamado a la prevención",
+          "link": "https://www.eltiempo.com/colombia/barranquilla/barranquilla-reporta-13-lesionados-por-polvora-en-el-arranque-de-diciembre-y-cuatro-de-las-victimas-son-menores-extienden-llamado-a-la-prevencion-3607877",
+          "pubDate": "2026-12-08T17:15:00.000Z",
+          "snippet": "El Distrito mantiene la alerta amarilla en la red hospitalaria hasta enero, mientras más municipios del Atlántico han optado por prohibirla.",
           "_priority": "ALTA"
         }
       ]
@@ -129,46 +150,25 @@
       "color": "slate",
       "items": [
         {
-          "title": "Cancillería abre investigación a García-Peña y Julio Roberto Arboleda por presunto uso indebido de bienes de la Embajada en EE. UU. | El Colombiano",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSi1OSmV0X0wwTWM4aHhZMkVrTjhKUXlHYUt3aXRLUS1mRjF3QkxObnZETW9kZmdlN1NoZm94MzlGSGdzbnpfZWxFVkhDVjE3OV9fdl9YQndoLUx4ai1TYVZsMFB5OUJCWWUwTlB4bjZWNVBoendKTDM5djJvUDJna1NiazFfNDhTczJxeXZLbXBFVklkNzFadzFoX1BIRUZuSFNLR1gwNVQwaXFDZ0HSAbMBQVVfeXFMUG1KT2FBVWlyTkNqRmpqQ1UyeEMyQS1ERVlNX1RoZ2ZWVW50X01wMzBDNHQzUS1JQjluX0FYazB4WmVsRldYV0hDUElFbERVcWVVQmt4Z3JsZ3FYeFBvMmlDU1FCbU5KWXc3M1JnOC1XS1daNnVqSTdvT1BqSThLalZtMEEyWUNVWGkyRVBoQmRYaVBUa2dYbk9YY0lwM2JlYVRRNGxoX2c0RURCVFRqRFFjb0U?oc=5",
-          "pubDate": "2026-12-07T23:31:40.000Z",
+          "title": "Así iban a atentar contra la Estación de Policía de Jamundí: incautaron 420 kilos de explosivos | El Colombiano",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTlhvY25OUXdkZk03VkVXRWRIdUY3blFxME9lSW9OWW1vY2lweUhJNXdEOEN5bTFGUG0wT0g2U2V6ZE0yOGZjcjVhb2Q3YjZtMHVXdEMxbVE4WkpVaDlidFFVS2ZDaE9FSWdiZThNU3J1RXFPT1pMbmtZaHRCbWV3a1hPTkNnNk1JUTJKZVJnaDB5MTB2SzlPTTJyOXlsQS00aDVkZmZveDFJUTRnQzJmM3ItMDc0YjBUYlBXbjA1OExVcThXQndNNXRZZXRVZl9YemN2NkpRNk8zcFnSAeABQVVfeXFMUGE4QUlZdUk1aVhFMG1rU1JHVTUxejFBR0IzS0tpa1hEYWt1TDNubXhfcjJhS1BGQTI5by1obDZ0c2c5ZDVNOUkzQ3MzdldlTUhOdDFqSC1LN00xZ1diVkJvUXpJeHVVaTh3UjVmT2Q5dTQ2blI5UkFqUnlOZVJFeWs3WVdCZV8zRVExaHp5cTl1UEZRYWNCUFV0ZEhjWFpXcDU0THhxZEZTQkJwQlNDbUhrY0V0TmttZ2pub2taWUhYMWNtR3BaeG5oQmFKYmV2VzhkMHh4RzVsc1RWZlNBYm0?oc=5",
+          "pubDate": "2026-12-08T16:37:10.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Inflación en Colombia llegó a 6,62% en noviembre; la papa sigue presionando el indicador | El Colombiano",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ0VVbjRmVUcxT2d3VTB6S2NtQ2RJcVVWVXlOZ2lUSmxvVXUyOXJhMUtPOURwcGZCMXNRdElNQmc3UzVDdWhiOVBiaHBJa2dPb1lCajh2WkJycjBsRFZUbFBNZGdTakd2clllWmUyQjB2TF9SWEFzVk1HbVByeWE4N1RhVDJNT0ZXcmxlSVFHQS1WZE5IdEJSMEJ2Mzl4RXdoeDROZkpMTjN5QdIBrwFBVV95cUxOdGRLaWNFanEzUUVsOGVyQTVXZThRTjEzWHJmU1g5ZkNfaGNhSWF2eFRmdWFINFBhTlJFazgzSWp3Y3h6eXhIZXBwQV9kdGVnWW5lSERIVTAyamlVQzNUOWZEYklQeXF2VVM0MHhOb3lwc1hyNURiaHgxbUpMZVlPM2hTcjg2TC03V3p4aUR2d1NOV21XVzhFMlNFemlMcHFEUDA2dWtuZTJveU5jU2M0?oc=5",
-          "pubDate": "2026-12-07T22:55:55.000Z",
+          "title": "De la Paz Total al sometimiento: el reto de recuperar el monopolio estatal",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdUFKd2NCVmJxMGM4LWlvZ2UzS1lNQXd1el9fbklEY0J0Sl9Qbm9qaGtZdURJdzJyX2o2RzJjUjdZOUtkUTZHNFFYNklDSjFLeXFRZE80dUFpbXR3Q04tZDJENEJxdHFXTklSZ3lqZ3lfWkc3MkJDemNuRzJsdTJ4UTVYZTY1YktOZlpxZnpEbmhTZnFJWm53SVpqUVRGV01xd1JwTUdQYXlHN2V4b21vS2RDUWY1cUY1NXdPbEhoRm5PTW1CWmdSMlNiTnFIQQ?oc=5",
+          "pubDate": "2026-12-08T05:07:42.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "¿Cuáles alimentos y productos de la canasta familiar aumentarían más si el diésel sube a $16.000 en 2027? | El Colombiano",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWXc5RjBZenk5LVcyUVFkcEQtUmY2MTg4X2NDUF9hd0RYQ1VGZkh0V2ZhRDBBSXNxWk5RUUdqNHBJcGVmdmRKTGxtZm5idmt2QzluQzJBbE1idXZwWjcwZFU2bU50UGxJX0IxU0JVQUJLcklDV3Bpa1VTSkVueVl1TS1oc3pYVXVmNkkyeFRma3ltSFRLN1V4MXZrem9aOV9ueXdBMC1zVi1ybmlXU1pLb0lYUG95a1XSAbwBQVVfeXFMTkdtNEhOVWxkZk44LXpMUUp5UTh5NWxCWkl3TWdLUzgySVhQQWRUUG9wUEkxeDhMQTIyaWxkLWpKcVhzNkhzY0x3TUlxTy05ZEhkWnJFNV81TGEwWmJlQ1RqQ0tDVzRScG9DNUUwMW1rc0xYbV9RSTZfSzVzc2xWUlg1S19VSDBtVE5BRGtlQXpfVGIzOXBDSUlnTnUtaGNsU3Etc0lqeWxUSmlFenp3aEdUeHlLRWNCU3V4NHo?oc=5",
-          "pubDate": "2026-12-07T22:12:39.000Z",
+          "title": "Sudamérica lleva 14 años sin un campeón mundial: ¿Jhon Arias podrá cambiar la historia con Palmeiras? | El Colombiano",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOTV2MGpHZzlrLXNYYkc5dklNYmszcjhuMnAtX3ljVlAxeVZoSmUyNi1CUnRYWUN6Y0hvR253U0JLVDlpOTQ2Nk5yMDZMQWFpd2hiSHNXcHhmN0FlVEQwUTBxbkd0cHJrbjJWZGtMNG44c1cyNGpXLUdFZ1doMjJxYlpzRDF0M2s2VmtPNktJSzRZTmJYNnBKYVlqd1NMbGpEOHhCeFhCSXRSd1dTcExITGtUalZDUdIBuwFBVV95cUxQMHBYVk9nSzdlYTktZFJpU2lMUjB4YklNMUdkV3hwb0Z1NmFMejRjUmlCY05IbW1CWVlqWVpHNk41QWJoYklKcDA5WlZYTjRFRDF0VVRTa3FZTlV4aGRobW94LVBZRnpOWWdNOExqY1hLMkl3UVJ3UnBuWkNRNGQ4bHd4bTNfbERNdnl3LWxqUll3R1A3SDJ0VVFSanI5S243NUtrUlZCZ1VrOFJ3Q3M0QjJVUW9IZFFtdi0w?oc=5",
+          "pubDate": "2026-12-08T17:10:23.000Z",
           "snippet": null,
-          "_priority": "ALTA"
-        },
-        {
-          "title": "China: IA aplicada a la educación",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY0JyREZFc1doMThsalBqaEFJUXpNZDNLQ3VQdzVVVl9IaWNMZzI2cGdHVzZKcTY0V1ZyY3c4MWxWMHBxcnNaZ01vOVAwY0l0Z1lfTHN3VVhCYVBZd29CVDdUVXJVWFZzdUpMcU40S05ORkxfZ2N2Y1lYYjNQc0xjUVhja09fRmZhcmJGeGRiWjM5UWFORmNV?oc=5",
-          "pubDate": "2026-12-08T05:05:41.000Z",
-          "snippet": null,
-          "_priority": "ALTA"
-        },
-        {
-          "title": "Subteniente que lleva dos años secuestrada reapareció y habla de ilegal “juicio revolucionario” del ELN | El Colombiano",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOa0JfQUIwMEMxSjlWOEdrcmpOVFpNZTdYb3VhTjJmMVg4ZWxPWmNHZ0p5VUVNeFRiTkVJcjNSbVBUQ2pPRFJreTg1ZEZtZWhsSmdMeUt6eWNFbWdBYWd3cnBBajNaTDZtaVF1NDRNTWNNWGRyR1B3Vm1qb1ZtWjQ0ZEZmRHJJd2RYQ29WckhuME9sSDdRY1gwMGRTSUQ1U2s5YnJRSWZpUGtia0xCTmdXeFQ3NEdZS2hHOGhoZ3h6VnFEZVpNa0hZc1drckUwR1Z6WkhYYUJ6QThsQ2JvV3JxWDA4dVnSAeoBQVVfeXFMTWhYbE5QMlN3aVc4ZjY3LVZfUlVBOVZoalNPS1Q4bmxEN05RUVh0MlZISWg0UjdLaUpTYVk1VGd2M1M2TW5haEswcU1uekphWkRCYjN2ZUFhRE52azNQZGZIbTdSVzY0U242b3ZWOGwyby1jS2RqX1RZay04MHNYU25oMThkaktZcGlrbnpKdXFtQzRCcGg5QUd2UTA5X0lRRUtFdHg2UVlRbndfOVlNTGYwX1lZOHhZSjN4RkQyZWgxeWxWN3BQV2NVUUdTR0FFVDlDdzl1bHRYdm1uYkJqQzBfWm54ZWZqRDZB?oc=5",
-          "pubDate": "2026-12-07T23:43:19.000Z",
-          "snippet": null,
-          "_priority": "ALTA"
-        },
-        {
-          "title": "¿Dónde está? Malasia retoma la búsqueda del avión MH370, uno de los mayores misterios de la aviación | El Colombiano",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRVA4cHBBU3ZlY0lxOW9hdFpGOTFiUXh2N1NvNlhIbGhjQl9JejlhVU0yc25raFF4Qlh0Z2pQQ0hoam9mNTF5RjVLYkhKUmRteTJVSDBLUWtUcHNSU0RkbWtSSnd0dzJXbHBlcUxxa083bDFsYndWNFRDYkozYXVhdUk3ZUhDQm9yWTFoUDVadjF5RktvUm9KVG1Sc9IBoAFBVV95cUxNTDl1ZnYxS1JIYVFoeEQ1cmpLZlMzc3RhUnlSZ0Y2ZDlRTUZmdm5TVTVoQUlqSW0zdzJuVXhVSkVUWWlhLU5iYUdyd1dmN1NGbHFGLUpPbDRaZVpKRlFuUzUtUEhoWTBvSmhoaGlhdU0zNldqUTZDWnQ5SE1CY3p6bTkycDBzV2lybXVlRzY4NTdYMjBxQmlERkZLSWFzbFpK?oc=5",
-          "pubDate": "2026-12-07T23:07:37.000Z",
-          "snippet": null,
-          "_priority": "ALTA"
+          "_priority": "DEPORTES"
         }
       ]
     },
@@ -177,16 +177,16 @@
       "color": "cream",
       "items": [
         {
-          "title": "Fiscalía abre indagación contra expresidente Petro tras denuncia por promover un golpe de Estado",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOXRncXhXNHktZDlicHJvTzFtS0tjT0owSXJ0MENvdTRpa3M3by1XbVptYkVlU25tWjdVV0gwYlpSbTUzRW1qTG44TzVpZWVrS1hHNGUzU1FQZWRQQVhiekVVQVpxclc2NVBzMU03SUNPZ3NBX1NqUXh6RFh3SkZrcGIxZTFfbjNaZ0pEbDU5UXY4WXcxY1BUMG9XQUUwTXo3RDFZZnFIb0pvdlZncnU3TEJNVDc0VVVtaXUtbDVJbWxrV2VjdjhsWHlLWm1jd9IB2wFBVV95cUxOM09hTjZZRjFJbDRzOUd1b0JqVXNqWkJlZk5zbFl1T1ZZS3hlTlNZZFZTek54anN6YzZaVVo4c2U0eVBzTU1rdW5QU2dZcE53NXV4OEltc3hXZlBuRlVxRk5hYl9FWnNadmptNzNfUmtvOUVDel8yZ2YxdV9UYXYtVGIyemcwYmRaY3ZOMWtxZmpMQzNFclRpWGFhUnFzRXNNQ2ZqVVBjS3ZkQUpDbVFTUHFwR0JoWFVZcDlqdXZBV3MwaGhmbjRWT0xYWUNpLTh1MjFKclFGQTFfUDg?oc=5",
-          "pubDate": "2026-12-07T17:43:56.000Z",
+          "title": "Murió Gloria Polanco de Lozada, excongresista huilense y sobreviviente del secuestro de las Farc",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPY2RxUlMwY0pJbG5FXy1GWjJ4RFdWYzBvR25xUEhMdjVsbGxfQThfdmk5SmhzblBlQlZYV3c1RXhCd1JUSEZ2YjFzdHV5LXhUN1llZ3NfUVRzdk1KQjVkMl9aRG9tajAzYWRVeWtxQWlickRKLVFtNDBQQzQtWXRwdkkybklHVng2N0NNMXV0WF80OGdlVmc2WFZOUVB2bUQ0UkR1M0s5TlRBWFN1UXdxWGtZYTR0dENhLVZCTVNuMS1mc1dTdEtfLUdGLXXSAdoBQVVfeXFMUGFMQmVIU0VMbXRfOVk5dVFVZVdMdnVBWnpyVzg3UE9UQ2ZZZHVWZHNuSnJJbDlXSlZnNHN3MjFtbWRLV0V5MUl1S0ktd2RzZ1hhenQ0QWthSnpHM1MycXJqTVRlc2N0akNMNGQ3T281ekJOZEwzTXZPRzBZcnR6LVhJMFl5d1pqZThKNXVBUG5fUjJZWXhQM0JYQndOU0t1bEZGYk1UNVlsX1F3Q0lqOGtZM0JqdlNMME04NW0ySGZHbGhJRUY2VWd6NE1xRjdudHpwaE9qaHE5Tnc?oc=5",
+          "pubDate": "2026-12-08T16:20:17.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "La Cancillería abre investigación contra Julio Roberto Arboleda y Daniel García-Peña",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM1ZxR1d6dmxUVHdaY2Mxdl9qU3o3UFBBZmRWaWd3QjBhSVBrdFhyMkNKQmtqYmVSMHV3cDFzQnlWMFdodDFVSVJXamU1aWNMenVKNF9vcWlUNEJ2ZDRLUEhfZTJ1VDlXSDdfTC1jOWFCQWtoeUlTb2VwOEJXSFA0bVR2T1dtbUZZMjlzM0ZCeU84NXBZcXZtQXF6bktld1JQMUV2aDJEdDE4NmxIeW5wQkRySHpURnlIQjNaQWxB0gHLAUFVX3lxTE5KX0hEVzJ5Q3hpMFpabHU5M3lzM3JpaUVyYXc2c3ZtNm5FR05zMTdqMG82TjVEMUZnaWp4Y2hHVVVsZ0NxXzhUQUVBRmVRS2VUVG5ub2xsUTFhLWtpNV9jQy1aSEVZVDJqUjNyYkRiVkpucVpXcUFGaXJWX0xCUWp3MWFGNkJTRl9FMF9Lc0h6Qzl6XzA5SnVWYUIycVV6Qjg0TThDVUJLN05PbjZFa25hNHJKLVh6TlRfblVhYmNyeTJ6TzAtMzVzM1NN?oc=5",
-          "pubDate": "2026-12-07T19:51:18.000Z",
+          "title": "Defensoría pide reforzar protección a periodista Organis Cuadrado tras atentado en su contra",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdlo1NmY0ck1uR2tIeFlhY2dyZnZ4cXNtTUdpQXVoTV9mdXRNcTdMbWNMWURwNTk5OHlNZExEaU1uSm5ZYnBTX25UYXREbGpvbWI1S1hRNlhxLU5Na1BMblI3c2xCUGNoY2V0cnRTRW5LcVFncnN4QmRvNFVVLXdWR3VNQ0VTQ3NJOWxwSFpUaEhuOTIyTjJVT3hFZ0k3Njl6UXVJWlZJODREVURDdTJJenp0aVVfYjlTa3p4T2Y1OWpRci1MaUV0atIB1gFBVV95cUxNTVJ6dlhILTRWMGxGczBJVmFBeVVJVFVYRmtLVE9rYnEtNGxrT0EteERpaXF1TjJMTzJocThUcmZNUWpwTkdfeDRDZ1JrUHhpVEdmdXVPRm52LTZxYmZIdkdHcmt6SVRWYjRGM3hqZFQzMHdsNlcyZHNIOWt5WExHbWliU1o3M2NnLVMyeDJNUk01TG02djFKbzhYVVpMcHpDNmIwdU56eFM1aWVPMUhHc1ZyVWo3S19NMVhaVHlzNXBadmNESjlkZUtSUk1ZY1dwWVpFcU9R?oc=5",
+          "pubDate": "2026-12-08T20:45:01.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
@@ -198,23 +198,23 @@
           "_priority": "ALTA"
         },
         {
-          "title": "“¡Cárcel es cárcel!”: De La Espriella anunció traslado de 1.090 reclusos a distintas cárceles",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcGNrTGd2NHBhNkl0UzFEcU02WkpnR2d5bWlrUXhhSmtGMThpR2dfaE1TR3d2eU9WRlprbnV1M0JNVFBSVmJ1LWZQSmppWVFZVHo4RUtpWWpHV0RhamtWWUFLVUV4aUFON0tpdzhvc0RyVnFWY05tMXlvRDRxZjlzaklPRFdPNUZtREFGWHVwTGFPZ0VhN3RHVkhrNEtkS3Z4aUtrQ3Y5NnBLeUZXejZPVHdIejFNYTJHOS1wUXZmMERDMFXSAdABQVVfeXFMTjJKWElZdzV5UFZDa1VadE0xbGFPdHBoNlRRWEdONEUxVG5YOVlwMUZ4U20xVGFTZWdCd1hvTXJqLVRvS01LZjlnVkNrRzZRd2RheDM4NWloTF9IWHNsb1laakpSVHRpbjVKTS1Md25TZDM5VFJEb1o0S2tidkpjQ0tDZ05DT3h5a1BEQjU5QmFiTXN6X3FRSGR3amphZFdGMGJUdDNYUFVGNWUzQmhlYXcwYjJocWxJQ29WeGxydmNwTzcwX2NEOVJ3eWpVTjlEVA?oc=5",
-          "pubDate": "2026-12-07T17:24:16.000Z",
+          "title": "Comunidades desplazadas en Nariño recibieron ayudas humanitarias por $800 millones",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZkJfTndRTVdqNExoTzVreUJzQk1sY1RfeGNWWmYzbmNOTTYxdGFaSWsxZzQ5TGZJaUZiLXB1OUVGOG42bUx3Z2ZpdGJWb2N1aUFTSEFENXdOYlRQQUg3TDlMZ2ZJbFRSZnpVMDdpTzhSSkxUaUswRGRiWm43S0lvSEl0cTE3Q1ZqNzNGeDktVGdfMHdoZHIyMXhERjdrWEhpYzFqd2RhQWVPSE1Jand6ZG9yZ0FnU3BwTXfSAccBQVVfeXFMTTFtZG1TdzJaQWNpdkNaeTNHaEhjZVFYQXFWR19NUWNpNUhkNGhpU2tjdTk3dGpPZHA0ZWk5M3g2MUhjR1Z5dUFpSU9tY2taVE9ScVh6SDRUZUpsZGlzSzE5OElSeEY5cWFCaHNSUHMtVUw2Tm1zRmlSLVRUMEdhMDZiYzF0cTliY3NtSUZIT0hEZHotRTRRTE80QTFpYWo2aHRnY09rNW1WRjktUW4xeUU4U2FrTVhuZUF1MGhrc1NPZFk5VThubw?oc=5",
+          "pubDate": "2026-12-08T21:28:49.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Gobernadora del Tolima anuncia regreso de la FUDRA y recompensas de $100 millones contra disidencias",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTDMwUDRGd0ZNM0JTdlRIdFgtSHUzUUNEbENYTmNrNEFPWWZjbUhtWFV6bTc1TTBJeFBjSURzYXJZNEczdWdNb0ZNa2ZDR0NXR0dtTG1lZWU0U24zd1VCRE5GQnpPWWpJMWRfWlQ3QThzNExwTVpTODV5ZkVCaWdFTFlxc0QycGpfOHp3eXI4LXFyWFdJVTBBeDE5Q0NSZms2b1diaURka0VOYndtSnBGZWIzQ0JCRUJraDFWNi1qZ00wR1J4TkpaRWxUV0Vsc0NMNmfSAd8BQVVfeXFMTmVqWnFVMG00UnNnODRPamg0U0dKM2dLNTNLYjVUeXQ4bTBBXzJ1eW55eG1WZTB4eGRfYl9fc3RNcHNGMXJXajk5M0F4eFZLSnlobkRfa2M0SkpWaFVjZ2FaQ3hWNGFHNFJ0VGd0dEhQRDBtb3NOaWhDQzYtcWxnaDRVSXJUN2lTYnRuM1R0ZXAyMGktZjNmOENHU1NVRHNXVmNTNXoyWWNvY0NTa2VvRnhJUWY2Zk5BejExYl91QWY0MGFtdUhMUkEtTXpWSXFfV0J1c0xMWmxmRjJWaThWMA?oc=5",
-          "pubDate": "2026-12-07T18:13:14.000Z",
+          "title": "Defensoría emitió alerta temprana por control territorial del Clan del Golfo en Calamar, Bolívar",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYVpGdTFlVlpmNFNDSjRFbDJSQWN2VXhNZTdxTU5hallzaVVCYzk0Ql9HRlV0bDNZcmtaTG0tM1huYjY1eFdNQkNYbGZBQnVXMElWMWhUTTZEMkFhNU1GNi1pSmV5YXV5TWpCcmtoRy04QTlkQUxMcEU3amtFd3hkQ2sybnpNNWVLWDFteHh3S2tFSkRlcm1hMVVjZEdudlVHV0FIendnZjZnN1paSmtmYUVqbVFzaS1vUl9PbTRJY1FxYTJUejA0LXdCWXNUMTItdWJ4UENBZGzSAeYBQVVfeXFMT2dqeTBQQnFYbUdGR2hWNnRqSE13Y2lzdWhXOHNBVGxIMXlrVlo0YTJzYWhVZ2FreUFjZm11TDNNTEpUOVBGSGZuLTVNdFQ0Z3lZejJ2YnZFLWhBWmh4emtlSXVFamI5QnQwNjJER2NnWURTbmVJQWtUZHVwRlQwS09SeTdVUFMtal9qTFVRN0VaTGpmVUR5cHEyMG9OR0xwNDBsWS14OUtZVVFCcUFmY0pVQ3VGU1RPVEtFazFFaFNPWDdZcnY5NlpRMV9NdVJfMGZKYmtORmxlLTg5QWxJbGt3YmZZc2c?oc=5",
+          "pubDate": "2026-12-08T15:15:32.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Destruyen 27 artefactos explosivos que serían usados contra civiles y tropas en Caquetá",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUVQwNUoxMzRXY3liY3FmUEF0c3ZVYS1CQ1RmaC16UFNmMnFUMm10a0F0U3lGVzhwcjlleXJReHNVWG92Zm1iTm4tSHhOQXdEVVdPaFJsZjEyRGNva0xYY0gtU1lNRGZkSnB1QldEQWVITFFBc0RteTU4UHl5bDc2cVRsM1RkdjBrNkJfam9LRkNRUDJCX3gyMElyV1ppcXV3YkRRNEVMS0kwMTU2NF9tXzlOMFJsdDk2b2ZUc1AxVjRJZ9IBzwFBVV95cUxPUWlwaVc3R2RoMDBvMVBkQlVWdWd1UTlQNUpPV05CYzRnbUh1QUtLWHBVWTRkX2QybXpJMl9yTGdhbm1aOUw5U3o3ajh3b0FsOUVodDNUWjZQSWdhNlhINXZ1RGtNcjRIRWR4UnNfT2lneVpQYXVmeFVDOWZ4ckFfMFM2Z1kzaUJWN1hjQm1ocDhHMXBzdGZ0SElCM1hSNEU1LWdzYmdqekM5V0xJUnJQWlpBVGtyVFFMRVdST1FrbnNIY0dKVVFrUGxYTFdndjg?oc=5",
-          "pubDate": "2026-12-07T16:17:32.000Z",
+          "title": "Autoridades refuerzan controles contra el uso de pólvora tras 11 quemados en Atlántico",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM1o3c1dpYVViWWIxZUxDZ0dQWDNJM1BjUWFGZllhb0o0RXRzS0FrVEVIdkdoNUhhXzgxMGkyckNweVc5bmtDcVVSTndiT3ZiUXVveGlEX3pMUG5ES1lEeXFrOXJUdms2c2g2M3lyR1dfNG9FRUJzNWtmdGUxQkJyNHNxbnZPa1diTk1xSlc2bm9rM2Q1Tk43WWdlZUh2aDFtLXBRTzVDeG93SnNaak0zUER2MjduQ1htODlyQWVIc1NVSEpyUW1mT1VSZjfSAdoBQVVfeXFMT0xzTjJNdVdvXzZXOWdOb1RCOXVWQTNUR2FGSDF0OUx0Y2Z3U1ZHdlg0S3pEc1R1d3VzN01TbnZXckJEVkVsOVAzMkZFSHNlNVdiT01aUkhzVjNpWXBMX2hrbUw2U0QxaWwzTk5YOWlOYVBibi1WRlNZRlpvUERTUXdabk9UZUxGSFBSaUNHTjVtLWVsSTNLR3V1Z0p0MTBmTDV6UklrVFBfLUZQN0lGVTBvZU1vMFJGZFNCZGNYNFJrckpldnQ3QjJsQ1VyaG5Lbm9WcDZ3dGVLd3c?oc=5",
+          "pubDate": "2026-12-08T13:26:38.000Z",
           "snippet": null,
           "_priority": "ALTA"
         }
@@ -225,44 +225,44 @@
       "color": "mint",
       "items": [
         {
-          "title": "Concejo de Bogotá aprobó presupuesto de $42,65 billones para 2027",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObERFVlllS1ZyQkpoUGh5cnhWODd6RjNrb0lJSDJrSDMwVGI2M1dCTmN1TVdFZkdFUnBGWG9jLU0ydmMzOEphUEJ0RUhFOG8xZmNaWlAtNXNReWFTMmF4UDV5c0tnNF9Oc0JrOFJKQTZwRVE2VzVRUWRsWkhLb2lScjA0NTI3NTU5NzRzYkhoaEtDREJrMmJTZHdzZ2VONmfSAbMBQVVfeXFMT1czZjVyMDMyN0VhdWhNWEJsRnhkSjVhY0VrcGZRbWs5d1FCMzdISU5CVVgycWxMRjZwTXJ2N2lJdEsyajl0d2FKaVZjM2xBMjkzbDg0d2lpNWMxWFIxM29GNEdYWkpncEVwUXlSckx3eXNNNHZCTWYybFBKaWdWdkNzZjg1c0RJXzctN1NJUnBkTEswTzJJSHNoT1hsQnB2cXV0eDhvV29XbnpRaktPY2ZpYUk?oc=5",
-          "pubDate": "2026-12-07T21:28:13.000Z",
+          "title": "Crisis del Catatumbo será presentada a comisión diplomática",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVnFtWmlZT05tSGdxaXBYS2pRSWMwQzc5ZEhrcXExczBTTGtEUXJGcUFDOEo5TjdXUDEta0l6R3NrWnRDVXp4ekdjNTE1bHBqelhDa25oN2tHY0stMklMNHhGQ3RDZmE3bFdvWGZNZGtrS01jUjJCSG1wZlc1TXJ3YWFGRW1wOUhEdnpuWFJ0a1d6NElhQi1FLWRyTmRCYkVuNEN6MmJaU3BJOEx0MWfSAa4BQVVfeXFMTVZxbVppWU9ObUhncWlwWEtqUUljMEM3OWRIa3FxMXMwU0xrRFFyRnFBQzhKOU43V1AxLWtJekdza1p0Q1V6eHpHYzUxNWxwanpYQ2tuaDdrR2NLLTJJTDR4RkN0Q2ZhN2xXb1hmTWRra0tNY1IyQkhtcGZXNU1yd2FhRkVtcDlIRHZ6blhSdGtXejRJYUItRS1kck5kQmJFbjRDejJiWlNwSThMdDFn?oc=5",
+          "pubDate": "2026-12-08T14:27:06.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Petro anuncia unidad cívica para defender la desalinizadora y el agua potable en Santa Marta",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWE5WXzc0c2dmaHdRVmEwNDJ0LW5rSUlJOURQMG9EMkZ1QmpSbHdZQzVvb1Atd0tWcVpXUWh1WGxlOTJrQTNYSS1HSklTdDlPblNad3hLSTJ6RzNSWFYtQ0VUY2o2MU5GWGQ5b1NrZkhtYTV1SjRvWWNiaXp6Ty1KTXh4N3hZcUtfNWk0bFlmc2R6T2pSeHRPOTlXNkQtT2hMMFMySzRmQ0Q3aHBYR0xuQ05ob0dtSU5lbE9vWGRaWmhPYUdvMkHSAdoBQVVfeXFMTkRzdmp0dk54S081NmFhdEw4bktzUmYwa2xka1hWcmxiWDhIR3A0UDVOU3NpeVpUYUczX0x2eTdQSkdZZzB2bHJNVmFUcUw5eHJfX09EVi15TXNHWHJMY2dNaXpza0FJTnR5eEFzZEtXUGpGaWxJUUUzRU9IeGM4R1NwM25sbFBUYkxTbGtYRzhVWllRNnJaTTFiR0U4QzI0ZU5IS01xQmJMRTV4NmxvNHZCMG54Smw0dW5qcDRZc0NoSk90UDVvamZhLXE2RW5qYWE3T2dmOHI2VUE?oc=5",
-          "pubDate": "2026-12-07T22:07:41.000Z",
+          "title": "Qué nuevos impuestos se implementarán en Colombia en 2027: Esto se sabe sobre cambios tributarios",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOEd4VldwY3ZhQS1CT215OFEyb0tRWExWVF94V2dyYmowc2Q1cE1NcWpjY3pnUHd1LXlZZUFzM2RUTW1aMXllWkZMcW5xLVIzcV9laFNRdEJ5aTJIV1VUbWxNTXdGZjRoUjJGUzF2QTA0SHROT09FVGtHOWpkTkx3LWI1eVMyRnRGdXJ4bjZ6U0JsTENmSGRTWEIybGNxWFVMVGxHOWg3UE5rYlYzV0RRb3diVEpSRWczdnpwM2dWckdudElneFdaaW1VQdIB3wFBVV95cUxOZjVWWWhIRE9DVDRmRkhLX0wxVDl2OE5NOUw3WjVmMFhUcTRnenZFR2Y1YWtvejhYVmNqZ3FBMU82X3J5OVJqYXRPQm9ZQjVhMmVUeHpSQVZiRXZ0VF9DWDJaLTV0U3RFdENTZlVsRUFvS3JfalFXNFQ3RldFOGRtNmVyUWNwcG5sSTRyUmpodTA4cFN5Qmg3T0MtRVdQNnZoLXhDQ05UOG9QNjVwNWh6QkFqNDBxYk1vX3EzUjFlUkVScEgyajVaUjc5Y1BBQ3hOSGVHZWw0enNnOHBKd2dR?oc=5",
+          "pubDate": "2026-12-08T20:51:47.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Fiscalía radicó escrito de acusación contra Miguel Quintero y tres excontratistas del AMVA",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdFJvOHJCT2djTUl0WU1nWlh3YjNnbTFVMU5qbDh4SHF5ZnpWa3UzOGRRS0ZkOWR2TGwxTVlBaWIxN2ZPSjlrM2cxaXJ6SDljQ3FNNUdUNmhlOE9PeElwOU4xWWoyYmRyTFlCNDlPRF8xSHM2d1pEdTdPb2ZEMUJlYnhrTDNGYkdxUGtPUGRveVNHM2ktMDZHWlpQbTlib1J6MVBnWGJUWDkzcFBjOS1IdGRTN1NEcFYzOW1ldUFwd0dMS3PSAdcBQVVfeXFMTUZBelliajkyV3BqZFExelJfT2FMMUVhdXFTZ2pqVUJNVl9vcjNWd21TWUJzNlpKTUdpYzRKWnhueEtwdkxhUlUyOUFZTUhVWnliRlZLdnJlbWJSem8weHRlTzBIRks4Qklod2ZVX3hEUzZBYWdyM0NETjhhRGVIME1NVENZLUM1RU9TRXpraXNwNURxRklLTGVtelhVZ2dXdjZyTWR0cGFXMVltLWtCOEs1Wndjc2Nibk10aTY2WGk5OWgweUZlVExFTW5FYmNFdTJGVGVfajg?oc=5",
-          "pubDate": "2026-12-07T22:08:59.000Z",
+          "title": "Un juez dictó cárcel contra el padrastro señalado de matar a un niño de 3 años en Bogotá",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQzZLNFVwci1rbXB4QzFiQXItdEl2TXRiNVktOXVZSThQTGhQZWZOUjBOMUJNTmYyajdqcEpHc1pHc2dNSXhwWEMyMW9WYUIyVnhDMndkWmhIQzlxZUotOXpYWnAwc0dVVThvck05UHRkaGhUY0lFTGQteEJjVUFUUnVkdEVUMXdjZ1Byel9DZGliMTdtM2Q4N2YtZnRrTHlqWWdaQ18tY3I2WXlyNTRPOTRDaGQ0SGtVZjdlb1FQT3nSAdQBQVVfeXFMUDVVVGV0c0YwUlFIRklpbzdYMVZwZllWSUxBdXIxR1NxSnMzUFNYU200bzFuODk4WE1CZDRydFJvV3RmV0VELTFzemdXMDI1NnJRQU9qdll5UThCZFN4aHVCSW40eW4yUjlUd2hIdWJaMXhiWTUySHhiSXl6Y0lhUHI0bVpYMWxELXdNNzY1WmdOcUxRczNVVjBMQWhIdElzbHJYa1hCdGJrS3FTaHBfU055SzBDVWg5d3hLNE1iUDZtU214T1hmLThNVGxfZWN2cHhUXzk?oc=5",
+          "pubDate": "2026-12-08T13:51:08.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Varias familias se quedaron sin regalo de Navidad por las cuotas extorsivas en Altavista",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWXFqSHZYYno5QXNqUjR1WllDS0lfdFZOUjVQN295ZjFLVkFiTGNGMnN4Xy1ub3FDUGh6dmxVc1JtN2lUSHc1MFA1cHZTNWhuZDJWa29xZjRHcmNyMTNwZWt2TmJoUlA3cjZVQ09ZMjRjWkR0ZGRSVG1lVWtCaHYtRlV0TzZXM1hIaUdmSkJDWjNtZVdRQ2MxbEh0LThUelRMYkR6alIwd0JKbFhHOEVORUd6NmgtSEFMaTByRUxfQUHSAdQBQVVfeXFMTlVqQTVHVGUyNzczYndKem12bmQycF9USUNaQWJYNWN6bU5MM2NSZU9aWmVZQ1ptVGhXbGoyaXFlOWt6TjFra0RTdE8yWWl6Z0RoYlI4MDFEU0FsWXJGRW8zaWhsak02dDZfVXhMVVJNWWhFdlJfWFgyYUpaNmloZUl0Y2NiVWwzTzgyTUVOTXFILVh4WjgwNGdoZnJrSXowekxCQkJMRzFNVGxTS0FsUmxuVWR2RXhRQ1lOQUVDaEc0SHdYLVRVazVCSmFNOGtvQ2xkc0Y?oc=5",
-          "pubDate": "2026-12-08T01:10:21.000Z",
+          "title": "Atlántico reporta 20 lesionados por pólvora durante la temporada decembrina",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMzhSUEx6THlWTEN1S1k5S1hSLU9WY2FoMWxITDBmR1NFQVVidndvNDJUVVBZU1JVb2oyWUQzRjVEOV9KR1ZHejNybEJYZVBsbFdNRWt1MlJWaUo1YldkMkxsVVY4TTdBZnFOdGw4QjFqUXNVZDZLeWRFRF85eGlEaHY5eThhWFQ3UkVmc1p0SzQ4cHJrNFotZXNVSXJsSlk5SkREYlhtczNfYnJ6YWpj0gHDAUFVX3lxTE00RFVQUElUOTBEUEdNX1FtRGRlLUFWemtGZlNaemhOSl9uQ3BmTEljOFFBQUhHTUJxUkY4ZUNsbzZZTnFKNzdBUmVyVG13TnVieEZwU1RMNlFBdmJZVG9QOWh0MkJSNDlaRHVrbGF4b0ZpUDQ0TXAtaVZ1ang5WnFFUmZtYjNBR2JIb1BzdUlDbG50blJmVHFQSGJjTldjSHhwNE1JRDdERUFyMHJ0ODcyQW83d09TcVVvNTZjSzB5aWRZWQ?oc=5",
+          "pubDate": "2026-12-08T17:46:00.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Cuatro capturados tras taquillazo a banco Davivienda en Barranquilla",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYl9iclNzZ1doc0FDUUZRVHIzWFpxeXB1RW5sSTRtcmJidmQwd042M2ZLLWhmY3dsNGJoUFJ3U3lxNnZwUHNEMTh3NGhiNXdaVTJQc0hXY1ItR2U4MnhGOE9KcFhrOFZxVHF0djN0T2xlRXFZN2lMbTdMUnZaUUpseUZvdVBLYWlORVhlMmQwQmtTdFA4bDB4NkpDMHllcUJpTloxRlZB0gG6AUFVX3lxTE4xSkE3ZS0zU2Y3cnJzb1FsdFVEUDNiU3lxZHF0WlhOMHdkZDRjQUlXc05IT09XdC1PTEh0aEg0R21pWThSaXM5Umgxd0JBUnBKbkpaOVNCV0NjREdLYTM4enVyajFzbXlEWFFBd1g0Q05ZTGRwSHdTZVR4LUR0RUVfVkhnNU1sc2lmNklGT21BY3ZLYmx1Wi1uWXRvUmhuTmd2UWVleTNGbzdRRUdFZGViSWEyYTZhQy1IZw?oc=5",
-          "pubDate": "2026-12-07T21:36:41.000Z",
+          "title": "Restricción a los vehículos de carga en las vías de Norte de Santander",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYlJXSjByS2hEYUhSWWp4ZTZsNDFkSU9rYURTWlFoTVM5LWtrelF5ZFBaVGtKUVdLUTduSU82SHlycldyMUxjR2ZlVFdpU0xmbkgyU19zb2ZFRVI0dDBsX3JyU1h4N29QcVNjTFJpMnRyeFRMdmRfOV9XZ01UMHZVU0JpLU5fUVY5MHBfcG9UODNkZlZoY1MtbFNNUEZqR0VRdzg4THFHSmLSAbwBQVVfeXFMTndDS0hMOVp1V20yc1czd295WjZDMHlqWkc2ajI0ajZKT2pRMFl3c1M1RGVwOEppdzZMVHRRZXFjd0JFY1pXbjNidGJTS25BaUE3RDhoSGFfR1FQYWJ6dzU4TVRoOVowTldGVDRNNVZGZmRFSE9KVWtjcDlpamZqT0dLZWtzbFRHZzdkeWlXazF6VnNqZXV0N1BBMFZMd2R2ZnVlNndJc3lhT1BnWlRIdW52cGw1UDF6TlFxd0U?oc=5",
+          "pubDate": "2026-12-08T14:00:38.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Zelenski asegura que Rusia está “en su momento de mayor debilidad” en la guerra",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeHRNLXRhZjVsT1p1cVNfdzQ2YTJRUDNRMktDR2dweGJUdnYzUWtNTG4tUnNLWlUwTHU4bnljWWtHQWtoRm1yRmJoOHVsZG10MHRXb3ZQdjRSb0ZtMTk1LVNsVzdDM2R6cW15SHRvLV9EazVWbThvMkNNSmFiMHdYLWxOT2V4U3RiZzFlbVZpdmFZNS1DYkxjRmhBYlltTFJBdk5hak83aXd3cmFscTRPUmd30gHGAUFVX3lxTE5aVENCMkVGTWM5TG04dnIya0lHMjdGb1dULWM4d2FnTUxMdTEydUlsWWRUMDUwdjBWTFBQMVRvREpVWkpic3NKV0V3S3FwVThHeVVoejNPYU11a28yaTNXNEFLS2t4Zk85UjEyWXFQc2czOTVxVU5WUXFBU3JoemJxSjhweVZzM3ZGc2tCbHVrZ0tYT3RXZ1F5LXlQT3BjTW1vMWplX3hPdUdTWW1jVFFUeWtBM0RRNktvMDE5LS1FRDR1Nm9kdw?oc=5",
-          "pubDate": "2026-12-07T21:49:21.000Z",
+          "title": "¿Quién fue Gloria Polanco? Historia de su secuestro, liberación y lucha",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUDBCb0M3WWpjZ1k2TVdoOXNvYU9UUjlESFJ3dVdYLXNxc2lFeTNCNkNpcExaTmYtdm9objQ0aHY2WF96TmwwSWthMC1fdWFNcUl5TUExZ0ZvN1FrY1hNVXdVWDBZc0themxsR2tLZUdPNlpkWFhabURKQ1E5eXFBR05xNTNGOThjUDFpQ0M1YzVudnpKSEptcFJHOUlDWVMyV053NUJR?oc=5",
+          "pubDate": "2026-12-08T16:03:16.000Z",
           "snippet": null,
           "_priority": "ALTA"
         }
@@ -292,6 +292,27 @@
           "pubDate": "2026-12-07T17:19:31.000Z",
           "snippet": null,
           "_priority": "ALTA"
+        },
+        {
+          "title": "Temblor en Chaparral, Tolima: SGC analiza posible enjambre sísmico tras más de 70 reportes",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcDctTmh0R1llX0NIcFVwaEwzSG4wYXF0UUVUdHJ2ay1meXBrUkNYZ3hqNjBLWm9UMmdBSlByMGdDZ25ucWxpWWNId0RxUnZEcEk3ODZrZWhuakJaQ3JpTkxSRTE1MWNHTnEzVDBOQUpsdkh1RElGVFF1dVRuakZza1BRdk5rVmh5VW9oMW1hMHpwdU5ZRk4xSUV6QnBrUHIzSkpXU0ZhUU04ZXRuTU5OX0ZCeFNkX0ZNTEVhbnktbkdCUm1XcXc?oc=5",
+          "pubDate": "2026-12-05T21:01:11.000Z",
+          "snippet": null,
+          "_priority": "ALTA"
+        },
+        {
+          "title": "Aguinaldo Boyacense 2026: Fechas, artistas y actividades para disfrutar en Tunja",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNTZ0X05KSW5SU3BvNGw1N1RUMVhMdndHUTVld3NKZ2stMmhBNkFCRHU4Rnl4RWZtdm5jU25Va0k2R2JueEIzbDg3bzZybzNhY05FTzVCeVdtcWJOWFJLWlRCSTZvdVV3V1U3YW1pVi0zcmdaLUpaSVN4UXBHajlmeVdVelVRdEpWUGFDZ3JIQVl5cmI3eV9JSkxBd2E2N2hlYy1jclY0T3h0UTcxMUgtZGdVb2UxTWh2?oc=5",
+          "pubDate": "2026-12-08T14:02:20.000Z",
+          "snippet": null,
+          "_priority": "ALTA"
+        },
+        {
+          "title": "Cierres viales en la avenida Suba de Bogotá: fechas y tramo afectado",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTlVCenZjQjNUeFhOTDVpa3BEQ19IOG4tNlFYcmdFRDJUYkhJYXJrTzdDcWFYZUppTlVQMXgwbjY2d0dpUi1CclV2cFBleDB2Q0JyamNMX2hwUmFuSGREMm9MdjU4Y0RzUS1kaTIxbEFrUUZCRmhRRUxqQ2s1aVNFcVVKcDhGTnlYZlFRV2tmc3NqazkwbWk4VnlQbHFFS1llQ3pfVUZDWVpNdw?oc=5",
+          "pubDate": "2026-12-07T17:31:38.000Z",
+          "snippet": null,
+          "_priority": "ALTA"
         }
       ]
     },
@@ -300,44 +321,44 @@
       "color": "yellow",
       "items": [
         {
-          "title": "Aumento del salario mínimo 2027 entra en cuenta regresiva: quedan días para el primer acuerdo",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTS04aG5MdlpxTnVZVzVmcGZQMVNxUndDR1FLSS12R3FfYjBabjdXNldNUGJiQjJSU3VXb0o1TkExVllnTUc3d1d4RnRvQ1E5Y0FxWHFQYTRsX1JHSFdOY3hOa2stUTk0RGt6b0t5Q0R2Mlo3a3ZkQmlOQXMzcFQtOTlYQ1oxdEd5NnFBZXFXNUJNcjhEWHpaeHJlaWVPY191UXBMM0ZtWjJ1RkRTMG5lczNXM2ZOa25NMFpkUGJMN2ZacjBCYkd4b3VYT0c1NGJSU0hna002QjEyLWfSAeABQVVfeXFMT2JXVHh4NnFDaGNJaWpSMEtNU1R3QkgxRXllTHlDSGdQc2lRdjd3ZG1vSzQ2MGl4cnU2X1g4bXAwTFhhSXVUYWpEdnFsXzRxUDk0QjBoMFFEM19udFoyQzNuRXhRRGg4U05iNVFyUXZfYlRmeHd0ZzQ1LW1FbGc1ZDdXNVp6blBuaE1xY3hObEdDMEluWWZBSmNaYmZXR2JRUjZreG1weUI1WERpSnlUdXJMR2hQUmYxdVptV2ZUdG5DUzlKZnBfby1hY3BISGxXWGNTYXpsM3Y0MFhBTEVVZHg?oc=5",
-          "pubDate": "2026-12-07T21:37:30.000Z",
+          "title": "Racionamiento de energía desde ahora: la propuesta para evitar un apagón en Colombia en 2027",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZFdEbWh5ZVc4SzVKZUZRZUUxMnpSckMyZzVQZFlHNkNXYnNxcDZwMjE0bW56NVZOanV6T3ZFSnEzb0xqTlR6bXB5VTdZUWhGSUpOMV9fX2g2MDctSHhiNUJDai1XZ3hVemZEVndRTlQ3NHY0MnM0UUx6dUpfVGdVTmhoVFZoSEtKZ3J6Ni1XcmRfSmNmdkJIUVNZY1NRdXZJWnRIN3Utd0t4Z3dqcUdLS3lVdHREakJablZOYWtKNlpXWk9YYVHSAcsBQVVfeXFMTUgtOGR5WGdWcmdRb1VwNVkyOWZuM0ptN0I0VlBhZzR0a0RoVEpNV2FHNmMxQlFNZHZVZXlReUc3bW5WeGJOR0hXRnQzWXpFaV8wYmJxc3owODlucEZUZ2paVUQ1X3p6c1BaOHFua1M3Tl9ZSVFIOW9TWE1WUEdWV0RjektBQklCYlo2Rmo2cXlFclJHLUFWbEdfYVQ4RWFYR0oxYldNcGd4M0FDSXVLQlRxR1h6c2lSQVJ4SzhOTXo1ZFhpVkxteFdGdUE?oc=5",
+          "pubDate": "2026-12-08T19:27:37.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Subsidio al diésel cuesta hasta $14 billones al año: la cifra que reabre debate sobre su eliminación con tributaria",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMTlURzBRa1gybVEySnVrM01KSF9LX3drZUFDQkdTUm9NUFI1N3JWVXZpSnNQUjlhM25vSXZGYTVwN3JKMmE4MjRCdE5DOF8xY2xIM0prUC1IUlZfTzMzYV8wUUlWNFE0dVExaWJhcXhlUEtDLXJjUEtpZVdWUERTQktlLWJZbmE4T2E0NDBLVG1nYlliTWZ2b1ktNlNpN3hjNTgzZ1BVM2YwN2VaM3RRWDRkOXdnUUdFRFc0b2xRT2dIandRaHpzVEtfcF82WFUzV2tjSGdwcnpuSUVJNWpZOFBUSk1IOVZrXzFZ0gHwAUFVX3lxTE5NQTd0aC0tQ0xnT2Jyejc0cHdpVjJvRkdzRjJNaXBfYkd5N3E0MTcwS290YmVPQXZ5OTBPb1VHdC12YVk0SmttX0lPdi1GbFFMNU1FWkhlMmlpNlZ6emx6RzAyQnJULXVQN012QkdldEYwWUxib3B1Q2thd180RjRlR3lHU19oZl95NUQtRnlXYkJuay0wSmFleDBaRVpqRjhndlUwbzB5ZHJnb211WVdoR1c3M1BUSlNqbHUxcjFoRFE3d1FTZWJ3TTUzNFVkcWRVY3d4VmcwLTFoRU5pMkh0RXptVWMtOTJiN3hvc1Y2aw?oc=5",
-          "pubDate": "2026-12-07T16:51:57.000Z",
+          "title": "La volatilidad del dólar también impacta en la cadena logística y va más allá de las importaciones",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOTh6ZE5sQzM0R25wTS0teVBrcEZ1bVVMVHVIbVVobEZTbTJvbkQzY3Jld1JHSGZVLS00NkVYQ2lwcDJuLWE1SC1FTDhVcFVqY3RNYlF0WDloSTNYX1Z0MXRpc2tSbUJTT2dLd09xbTZiRmhOOFMtRjdfZ1RaN3dOT29sRldLRWJVVWl2OWYwYy0xTFBHU2lIWVZuUzBYSEV4Y3hfTFpialpYaXoyYkMxLXdyVmdQeU1lcDJNZ3A1WEZsTVdVcEhLSy1uOFZJRWNYd0lieEtfWFBzZmEzZW9qZFk2NNIB6AFBVV95cUxQS25fRzNJaDhDNTZTb21UWS1HeDkxeTd4UUFwS1pwN1ZTOS1PQ2FhSm1KUjFSXzdGcWtCX2tLVXVfcy14eXNtTVpxX0I3eTZiVnhPeDNZUWhNWnNNanlLdjdVbmpvYk0yLU9zZ0JhQTdTTEFZdHRXMlFGc0FIU0Z3OVBuZWpNWC1zbG11c1kxOV9uU01VV0xuRmZNMnQ3SnZoZnZOOUNXa3ZxS1gwaFdaakM4OWNjS0ZYOHd3bTRGYjY4ejg3WUo3R3lpejh1eVE4c0ZFLVFsMjJpLUlJcG56dU91YktrTVNE?oc=5",
+          "pubDate": "2026-12-08T20:47:05.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Ataques contra hidroeléctricas encienden las alertas del sector energético: piden mesa urgente de seguridad",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVlBWNHM2S3hZMkdBVUo2OGZ2Vk40TjdPMWVEWDZNRDR2WHdTcnEtNTNEZEVMTlAwYUVoMnVsTUlwV2ktVVdOd1h2MEY1aGczRW5IN2tybFpPQjZpY0diNFBhck9iZmZ3aXpZTlJsQUJGcjUxN1daOG40MktnUVdJNndhM0wzYWpSekpfQkVBdGV1d0lJdTJfaWNCOWM4VUludTNwOUhreFJvSjJtVUNRSHBDMDhOWGkyX1J6aWc2SDA4SF9EVnBPa2pyamdCYUNlZHQtTllseGtRUFU0NHFHcNIB5gFBVV95cUxOSTBHdVlCZWF3NzVsdlFKQ2VqVGNPeEtKRmh6dWM5MTdQUl9zWU9Nd0N4QllxNUtrT0hLTVlVSEF1TEI3TUJKVTNZLXVrRTRicW4wTU1pMEYzWHBrWjgyLTd3aGVMcE95X1JrNTVDNkxHTVNXNFBCMXlTNmNzWDh1OXhZejYtX2k1REo5OWg5WkplSXNCT3pXeXR5THB1MnQ0U1R1NTVpTHBVNzQxc2ROV2RObFprOXRfSlo5ZXRFUVBPZUloVnhFQjhSWk1XOFpDVUZOWWxNcV85NXkwTlpXQ3E4V1RxZw?oc=5",
-          "pubDate": "2026-12-07T16:40:19.000Z",
+          "title": "Estados Unidos destina US$1 millón para estructurar un centro de datos de hiperescala en el Caribe colombiano",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZ0F1Q001R2VzM2NibVNvb1lHLTBxVV9JMjRTV1VsZHpKdC1CaDJPaU1Gb1YzcEJVS0FQOWdnWUZvdmhvdW0yWmwzVFhCNXdieVRQcDRvb0tKQ1E0YWkwbmI4Z0VQN2F5YzhTR0c1NmYyeEg4d3gyTHRka3lNRWtLWEdSR1lhZTJLZWtadEVlRmNHUEJid2gtT0tMbkozRVl1V2NPU1B2a2lfWFZHakNyX1lEUDFLZEc0ZEJ3YmMycUd6eXZwbU9nRGdGZEFmS2VrcDB0VnlyaG5hZlhIc2RCZjBJcW1MNFhpVUd30gHwAUFVX3lxTE5OenNhbTdlSG1TUTBxdjhtaFZFMXhUSlBHeDlqR1ZnVTd0SmZaZ215NjdKVzVHTkFZa1RjWEtVWU5BWWRvY21FZG9heGdpc1ljblotMkpnVmRlMkw0Q0RkanI2U0tRYkpJT2pFaTlnRnpiR0V6MEZNc20tM3ViUFZGMzRjQmpRaE5fUnI1enVNbEZPQnZOSWZMc3ktVmo2SVdldzY2U2l3M3lvQWhsU1F4a2lwZnA3U3lRMFBKUk9oaDFuWmRyazJmYjJRVUt3MVZjQ0JuclBiYVQzVFl1ZG16bTk2V2RsUmpkMFFEYTV5Sg?oc=5",
+          "pubDate": "2026-12-08T19:56:20.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Agricultura pierde 484.000 empleos anuales y lidera el deterioro laboral en medio del fenómeno de El Niño",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOV3dvZnEyUDhHQm5DX0RZQVVEWXBoNjBpWnlLc0RJWmhabmVlUm1tMms0TnU5aFY3UkM1OVktRW5rS2VvR2dFdnBRMzNGWXhqNW5IMUw2RWg2Wm14c0g4Q21iTy02WEF6X1R2dVJVTDU4ejN5c25OVDhFMEZwNGlZdnprVUFnTm9IeTF3N0d2LWc3WUtsY1hLVXhXZVhSRGRRVUdVd2JIZGZjcWVKbm9MX2h3X2xueUhjVUU2M1R5NXM1QXI3NXFDMlZjeFZXNUd6R2xFNG1WXzViWE1RZUZ6c0V6d18teVnSAewBQVVfeXFMUG5ZaHJoVnc0RlcwRzhXYnhQdWlwNnJTbi0zd3VHRTZ0U1FzeTJLOEUtcXhqZ19rZmdBUGRZZTFGdzBUS1ZjX2ZMdDFPZTFVSWU1V1oxZTdvcXhDZm1EVUQyT3Q1QjlwN0h1enkxNmktWV84VWNFYjAwdUFXeXI1ZGtHamlVTWpCRWwwVjh1Q2wybEFPZlZsbl9XRTIwaUlBQUhCUFN5ck1rLXZ1UEQ3d1QzcUNYMEh6SnZvYnYzcUhVNDRob1RKUTFUbFpTRUVRYTUzWElubWduRXRxQ2s4OUdYRHpFOWtDQWNURHE?oc=5",
-          "pubDate": "2026-12-07T22:04:24.000Z",
+          "title": "Vivienda, alimentos y restaurantes, los grupos de gasto que más pesaron en la inflación a noviembre",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUkx0blBvOEJVajRHc0xWQTRSTnhLYnJyLVVqZEtJRjRROERPVnRKVk9ZejloMjMxSXgtaXF2aC1nSGRqeEllenY0YkxjM21SU3pHSmYzY2tIQzlib1lDc3VVRnRSaVl2VFNzbEFESDN2Q0ZHUGhCNzdDWlVDajNvU0FqVUFiOHM1RC1zVXUzeDFnb3lRNWJXRzhmMFNYOVJVMmJQV1hfRl9idWJMLUZQOHZ3VVN6WGJDcFJudGZ6dTh1eWRpaWRLcmJmbkJxX3lQWWVidkNuWml5SGh4b1poXzNJTzE2UdIB6wFBVV95cUxPbnBWMjY2UTVKbVBmRDd6dS1EV1dnTDRsZ092QnpiYmpRQ19Hd2NTal90NjY1RUpvRXE3RjdlX0dxZ3BNOHh2dkNaaGUxT1VtYXlvV0l1MGluelJLdFhJSWYwc1N3VTczVl92NWxNeE04UkhGSER5M2Y0RkEtX0E0c2ljN2pQZHhDNG92UE5WbW1IOUROU1VqX0haQkkzbGo5dHZlSkVhSmVYbU9zOFpEdUhFVTVxdDVrbGNtT0Niel8tZnpCc1I1WjMxUF9PVm5Cb2RVSEZFZDFqbXRNRXdfSjRnXzQweEcwemw4?oc=5",
+          "pubDate": "2026-12-08T16:41:04.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Negocios digitales e IA impulsan creación de empresas colombianas en EE. UU. al cierre de 2026",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRUthNDlEOHA4U1psdV91QWxZMDN2d0hLakhZLUFSa1M0bTUwYWR0TDlfMzRqZGlRdU5nLVA0Tlh2T3Rhc2lyUGVScnhacVFBMEVyUHVnY3BhMExGclZtS2FST012ZDV0Z2FtMjRwX1VYLVBnWllDRzA5ZHBBa2lBWnA0Mk50QVk1NzVZeERwT2JmYkZ3dkNVcGQwN0RPUGdPbUFUc1h0eFNSSmhCWXotZDNXS2U4MnhsY1ktOWVjcGdBUTMyWkJMTnFxM1Z1enVwQ25XMdIB2gFBVV95cUxNQUFWeG5PMzFVYzQxTmpHZm1vbTNKM3piOWxPbzVKVEdaZk5zQ2tsdTBiUkV2YVNOWjh3TUtKa3d1Nk51eFYxcUhWUzg3UmNLd0J1eGF0V0NzeHg1NkRWS2VLbkhQWVdSQkp6cGlhVjM2V2FyTkJjNWliZEJYXzQxV3ZHZHN3bkNBby1rVTFTZHlaaUl3LTBILWUtUUNLV01mZUd3Sm91RENUZ0hxRHVqMmJ2cF9veVlhRV8wdDRheUlXSmR3c0wyRk1RUkVDRTREMzRuX3JQUm9JQQ?oc=5",
-          "pubDate": "2026-12-07T19:58:25.000Z",
+          "title": "Bogotá reduce 50% los recursos para infraestructura escolar y aumenta 65% la inversión para fortalecer la Policía",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTUFmc252SDlUNWtSS0syNmZVTFNRQzVzTmFpSjYyMWUzVk8zWlNKMmhSQTRzV3hraGZEM1Itb1BEa2E4bDNBd3I1azR3aHN5WkVKOGtKT3g3T20wYXdQNGNxREJNUkhLdFNjTXFnU3ZmNTBFUDJJRXY0c2tLR3NlVXRzZzNSVmFNZVhkWUN0cUZWVlBDVnFRZnJvNE9TY0RzLTFFZ2xsVWE0R2h4Rzkzb1AwUDhEc0VnbHJzdEQ5NFBobjFZV3ZXcFJmcmUzVVlhNWpfZGxiQ1VTa2VuMW5ici1FNXdQTlA2XzBiVXE5V19UVThj0gH6AUFVX3lxTE5wSlRnQ3FxX3pLOEtBN2d1bmFkN3NBSV96TnMyVUs0dzVKSklFalpIR1hrcUVoV2tvaVpleFFaVmR3dmV5alhrazEwamlLSVh4bGJFMlE5NTRQYzh3VzNBaEx0cVdZX05JVHR4ak9PZXhlREtFX0JXY3p4QnNLazRneFY4dGFvSGVWYWJUVDdvWU03QmFrTFlmcENuQWlfc0xuUmsxbzNEWnFhNWFWWWtDdHk5SEl3VTBNSEZYYUYtTGcyVklEMFBTSmk2UWVacXg5ZGR5czEzcEtlU3o2WGUxWklqR3BFUTNVbTNRLXU0amlFRkNXc3lubmc?oc=5",
+          "pubDate": "2026-12-08T16:04:08.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Colombia ocupa el cuarto lugar de América Latina en el nuevo índice de Coursera que cruza IA y habilidades humanas",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeG9jSVpYRjdKN05JZllFelBJLXNkQVRmYklYcWR0ZVZ1MlZVSDRheFhLMVItWVNueGZZbGtBbmljSF9aN0JGRmlleE95cEFyZ2t2UEtTUW9JT3BUSjROVDRGUWIyQzZ3MHBUVWZZMlVPQ2FaTUtsM0tXOEJpRkp2T1NfWEdQZklvdXo3T0lCcE91TjV5N2xHLUpVbG9aSjFWWXh0U1NGS3Q2VUFZY01od1AtckxzMjRhRUl0X05vMEljTjN3VFRYRUV3ME1OLXZQVDVJQW40dnpkbzNlbERHWXhlMVBVLWozQm9TcNIB8gFBVV95cUxQYlFpXzZtVVQ5N203U0FWOXlCTVdRZVNMNHk2OGJfVDMtZEtKSV9qQzBRUkx2XzJ1ZkQ5eUlDVmEwdmVjSzNnV2tkak9tdG5GM18wcmItelhMS2g3RWJpM2w2QVRNUEtuNHVRcnozWEM0djFVQVdoek1JY0dkMWFtdHI1MVJOQ0drX3VjeE9uOVhsVnRoZlhQcHp3Q3dmSDJKVUZYcWJYYTVnUjhRb01RWmNZZ0czbE95bkg1N2k2LW1TNjh1aXdxUm5jQ0VjT2ozYkdqSjdzZmlKUHdnV3pKd1BGRDlGeUkzalFuWEdUQnVhZw?oc=5",
-          "pubDate": "2026-12-07T16:30:00.000Z",
+          "title": "La IA enciende las alarmas en EE. UU. por riesgos para la seguridad de internet",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQajJGVktpUk9aNHJJTlZMcGloOF9QZ3Q4YUYzanZlLUFXYmlKb25NSGFfbkRyVTlVTFBrYXFqTUtsdVRENHJ4WTdUOVVESG5IM05uSHpvVVpQT2VMczdhX2NpSkNveTdnUU9qNUUyaV82SXJYc2E5MkpLSURNOG4wbFQ3ako1SmlwMFN4Ti01b3d5cVZPSThvZi1uRzJmLWRJQ1RreDVsUTVPU0tSY1kySjIzcTc0ZmhyX3p0R0lR0gHDAUFVX3lxTE1TY3M4Sl9WYXRjV21uUjBWNzZ2bHhNU2JiRG1pc1I2cVB0VjdvYUx5dVN5bWxFT21yRlhNUTlHWXBhYVBDc29MU2h2RkVnOC1QemZiS3lQWWFyaXQ4clIyZDhfV3BCR0RSZHZ2Tlo2MUg3N1V4bkVUQUxmZ0lJTGlDa21nYXVZSlpJNFptUlp5eTlTUURaYkU4SWt4dnFFZXNObW9pYkFRRllDQ21QRE90X3NNQjdGNWJCZTA2SEY2TWlEWQ?oc=5",
+          "pubDate": "2026-12-08T19:27:29.000Z",
           "snippet": null,
           "_priority": "ALTA"
         }
