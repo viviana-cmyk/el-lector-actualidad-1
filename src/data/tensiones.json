@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-12-07T23:39:39.980Z",
+  "generatedAt": "2026-12-10T00:43:15.390Z",
   "tensiones": [
     {
       "rank": 1,
-      "titulo": "Crisis de Ucrania y cambio de política estadounidense",
-      "titulo_en": "Ukraine Crisis and US Policy Shift",
-      "region": "Europa Oriental",
+      "titulo": "Escalada de violencia entre Pakistán y Afganistán",
+      "titulo_en": "Pakistan-Afghanistan Military Escalation",
+      "region": "Asia Meridional",
       "noticia": {
-        "titulo": "Trump amenaza con retirar las tropas de Europa y reducir la ayuda a Ucrania si los demócratas fuerzan el cierre del Gobierno",
-        "link": "https://elpais.com/us/2026-12-07/trump-amenaza-con-retirar-las-tropas-de-europa-y-reducir-la-ayuda-a-ucrania-si-los-democratas-fuerzan-el-cierre-del-gobierno.html",
-        "fuente": "El País"
+        "titulo": "Pakistan and Afghanistan Trade Strikes After Attack on Mining Project",
+        "link": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
+        "fuente": "The New York Times"
       },
-      "analisis": "Trump condiciona la continuidad del apoyo militar y presencia estadounidense en Europa a negociaciones domésticas sobre presupuestos, lo que señala una posible reconfiguración del compromiso de seguridad occidental con Ucrania. Esta amenaza coincide con solicitudes de Zelensky para aumentar la presión sobre Rusia, generando una divergencia crítica entre las prioridades de Estados Unidos y las necesidades inmediatas de Kyiv mientras continúan los ataques rusos sobre infraestructura civil.",
-      "analisis_en": "Trump conditions the continuation of military support and US presence in Europe to domestic budget negotiations, signaling a potential reconfiguration of Western security commitment to Ukraine. This threat coincides with Zelensky's requests to increase pressure on Russia, creating a critical divergence between US priorities and Kyiv's immediate needs as Russian attacks on civilian infrastructure continue."
+      "analisis": "El intercambio de ataques entre Pakistán y Afganistán tras un incidente en un proyecto minero refleja la fragilidad de la frontera compartida y el vacío de gobernanza en la región fronteriza de Durand. Este ciclo de represalias podría deteriorar la estabilidad regional y atraer intervención de potencias externas con intereses estratégicos en Asia Meridional.",
+      "analisis_en": "The exchange of strikes between Pakistan and Afghanistan following a mining project incident reflects the fragility of their shared border and governance vacuum in the Durand Line frontier region. This cycle of reprisals could deteriorate regional stability and invite intervention by external powers with strategic interests in South Asia."
     },
     {
       "rank": 2,
-      "titulo": "Reorganización del gobierno israelí y cambio de poder político",
-      "titulo_en": "Israeli Government Reorganization and Political Power Shift",
-      "region": "Oriente Medio",
+      "titulo": "Atentado contra el presidente de Colombia y crisis de seguridad democrática",
+      "titulo_en": "Colombia Presidential Drone Attack and Democratic Security Crisis",
+      "region": "América Latina - Región Andina",
       "noticia": {
-        "titulo": "Israel's Eisenkot Faces Battle in Vote to Unseat Netanyahu",
-        "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+        "titulo": "Colombia's President Says He Was Targeted in a Drone Attack",
+        "link": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
         "fuente": "The New York Times"
       },
-      "analisis": "El intento de Eisenkot por destituir a Netanyahu representa una fractura significativa en la coalición gobernante israelí después de años de conflicto en Gaza, con implicaciones para la estrategia de seguridad regional y las negociaciones diplomáticas futuras. La incertidumbre política interna debilita la capacidad de toma de decisiones en momentos críticos de tensión con Irán y otros actores regionales.",
-      "analisis_en": "Eisenkot's attempt to unseat Netanyahu represents a significant fracture in Israel's governing coalition after years of Gaza conflict, with implications for regional security strategy and future diplomatic negotiations. Internal political uncertainty weakens decision-making capacity at critical moments of tension with Iran and other regional actors."
+      "analisis": "El atentado con dron contra el helicóptero presidencial demuestra la capacidad operativa de grupos criminales para atacar la máxima autoridad estatal, señalando una ruptura en los protocolos de seguridad presidencial y una escalada sin precedentes en la violencia política. Esta vulnerabilidad institucional podría debilitar la legitimidad del gobierno y crear condiciones para una crisis constitucional o intervención militar interna.",
+      "analisis_en": "The drone attack on the presidential helicopter demonstrates criminal groups' operational capacity to target state's highest authority, signaling a breakdown in presidential security protocols and an unprecedented escalation in political violence. This institutional vulnerability could weaken government legitimacy and create conditions for constitutional crisis or internal military intervention."
     },
     {
       "rank": 3,
-      "titulo": "Ascenso de la extrema derecha en Europa Central y fragmentación democrática",
-      "titulo_en": "Far-Right Rise in Central Europe and Democratic Fragmentation",
+      "titulo": "Ascenso de la extrema derecha en Alemania y reconfiguración del orden europeo",
+      "titulo_en": "Far-Right AfD's Rise in Germany and European Order Reconfiguration",
       "region": "Europa Central",
       "noticia": {
-        "titulo": "La extrema derecha de Alemania aspira a formar su primer Gobierno frente a un cordón sanitario roto",
-        "link": "https://elpais.com/internacional/2026-12-07/la-extrema-derecha-de-alemania-aspira-a-formar-su-primer-gobierno-frente-a-un-cordon-sanitario-roto.html",
-        "fuente": "El País"
+        "titulo": "The Far Right AfD's Win in Germany Rattles Europe",
+        "link": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
+        "fuente": "The New York Times"
       },
-      "analisis": "El debilitamiento del cordón sanitario alemán permite a la extrema derecha aspirar por primera vez a participación gubernamental directa, erosionando el consenso democrático postguerra e indicando una reconfiguración fundamental del eje político europeo. Esta ruptura se suma a dinámicas similares en otros países europeos y afecta la cohesión de la UE en materia de política exterior, especialmente respecto a Rusia y Ucrania.",
-      "analisis_en": "The weakening of Germany's cordon sanitaire allows the far-right to aspire to direct governmental participation for the first time, eroding the postwar democratic consensus and indicating a fundamental reconfiguration of Europe's political axis. This breach aligns with similar dynamics in other European countries and affects EU cohesion on foreign policy, particularly regarding Russia and Ukraine."
+      "analisis": "La victoria electoral de la AfD en Sajonia-Anhalt representa un quiebre en el consenso político post-1945 alemán y amplifica las tensiones sobre soberanía nacional versus integración europea. Este giro político podría fragmentar la cohesión de la UE en temas de política exterior, defensa y control de inmigración, con efectos cascada en la OTAN y la relación transatlántica.",
+      "analisis_en": "The AfD's electoral victory in Saxony-Anhalt represents a break in post-1945 German political consensus and amplifies tensions between national sovereignty and European integration. This political turn could fragment EU cohesion on foreign policy, defense, and immigration control, with cascading effects on NATO and transatlantic relations."
     }
   ]
 }
