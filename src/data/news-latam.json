@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:39:25.193Z",
+  "generatedAt": "2026-12-10T10:01:58.645Z",
   "outlets": [
     {
       "name": "G1 (Brasil)",
@@ -9,7 +9,28 @@
     {
       "name": "La Nación (Argentina)",
       "color": "sky",
-      "items": []
+      "items": [
+        {
+          "title": "La controversia por la medición de la pobreza",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd1BFYzZMS1JENzhJTWE1dFh5aW0tS25SSTdYOEhmRjhPd29JcDM4a004b3FjTndvMXBiS2RacXV3VGZHeVBUb2Y3ZXR6ZXBLbU4wNkhwY0c3ZGp0ZExVemJEWVBKZzB1SE9RTUdtVzhrd1l3MHUwTTJnUFlYSGpFRGR1R2tYVl9zdDdHWERZVWRaY1pMLWE2cEs1YTVtWW8?oc=5",
+          "pubDate": "2026-12-10T03:10:00.000Z",
+          "snippet": null,
+          "_priority": "ALTA"
+        },
+        {
+          "title": "Bajo presión: el trigo cayó a un mínimo de casi diez meses y sugieren una estrategia para esperar a vender la cosecha",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWnRONWR2bGZoVXB3blI2d21YSzFFclhFanFsT3FYalgteTV4cmZRMWV0RllhZHpNZUpoUVhveDF1aDFvN1g2VVQwbGNYOGtfa3FpcW82VGdFeGIyTkh2dW5YVy1sZTBIdkdYX0t4MUdRMWVheTFFTGU5RVNCWklRWHk2TW4tQ0FwNWtnSndRUUU4SWNLNk9CYk03RTVLU3VJUHkzOVVGdlJxMngwdjFMbzk2cl9MWXF6bEVVT3AtRWltaVlDNkdOaHk5ZmpZeDNnMVF0bWthMV9yUUhsdUZ5TjlROWtwa1lQMkE?oc=5",
+          "pubDate": "2026-12-09T23:21:00.000Z",
+          "snippet": null,
+          "_priority": "ALTA"
+        },
+        {
+          "title": "Vuelven los alacranes: qué recomiendan los expertos ante la aparición de uno en el hogar",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVjh3WjZ5bXAtb1NkY3J0ZDRCdTdFVUdteGh2SGI0VU5va0ZzOURGT2JzUVBUZDVWakdCaWF0WTZtcUlNQ2VPTkdWbHRsS0xmS0R1Nnc0dHlxOGhhN1F0TEFydExaLUhkajYwblA5SENEdHBoZVpFdW9DVHBEdWQ4NzVCeVp2bnpQQmI0ZjNINUdHVjF5V1dpZzlHZ3FyMjY3U0ZwLWhRODRSRHBnRFhKU3pHamZwMVQxQm1qYzd2b0owdU5GTEMtZW0wZUduaEVSQWNJZQ?oc=5",
+          "pubDate": "2026-12-10T09:16:00.000Z",
+          "snippet": null
+        }
+      ]
     },
     {
       "name": "El Universal (México)",
@@ -43,23 +64,23 @@
       "color": "peach",
       "items": [
         {
-          "title": "Delcy Rodríguez cambia su discurso sobre la captura de Maduro: “Si no se cuadra con Trump, no sobrevive”",
-          "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPb0lNYWhQc3B3X1ZkcGhhT0hfUlc0VE9pRVdDUDZWekFRMlBBQ2VFODVVYjJSNUZBTXJfLW1NRzdOaUk0YUI5Nm9IUlZ6d1p5OWg3VzNIZkxGZUdiemdvTFYwcTBJVGRuR19qUENFZW52OTVFMUd4SXhGSU1meko4NzVfOVROcUliWGd2SXEwNWx1Y3RNQVBTVThqdXoydEhJQkNjZ2NwZGgtVlVySjYzc282Tk1QR2xGMWhwWXY4dDBBWkF1SlVoQWhILW1TTl9CRkRISXp0eG93cjFZOGtyd3VDeWNWbHJVUnVldlJXTW0tNExMRG83dXQwWDVmWHY4R0tmbHpiVDBOVlVvY1VWSnBycHYwWVptQkVMLWdReF90OVdtZ3JoSlY1dlhUQlhQcWZTYzFySmx1OEx2NG9faFJubW5CSTRYbXU0TWdQUTJDNXFJSkl3d0pwMVY?oc=5",
-          "pubDate": "2026-12-09T23:29:33.000Z",
+          "title": "Marco Rubio espera “un reajuste de las relaciones” con el nuevo Gobierno de España",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOV0pmODVHYktjM1pjQmF4bmw5Q0N1Y2hRbFpmVmFJUzlJbGxlRUFNWGtOLTBGQmx1WDdodFItdFQ5RU5tNU9Qek82c2VzbjVnODNyNUhVTW9NQ0VERGNiZ1p4SVpRVHZLeUxEdEdGVzI0NGhlajVoalhpeENiTEJMRGRZZW5pOUZhY2JEZmZ0N3JfOGFIYVlXVURZenVpTjQ5a3hMU0NfdUhaN1BsQURETW9SRkg4Tk9VLU1MUGJQM1cwODV5OGw4MnJlZlhZNlAzZmdGd251bEFHZzJrVVViRlA5V0dKVTF4SzlrWXViTThyRXIzcG0zajBXcXdkVEFnLW1aQkdpbGVnZXZpcmJF0gGjAkFVX3lxTE92NEdUMnFnWVRzRFM5RGpZR3BkdVEwbjJyQ2c1MWZQaGZfMXBoNzhSbzJfWVRabFZ4bzBXb3dNcWVXaXNVa0NNRF9KSTIzSnZnVUdIMmpxTmhHTUthZkFLUDcwcHRNU2ROZ0NiM1FPUzlKMTVGb3VyRXJoUEFEbXo5aE1mejM4cmZYanR5d0hhbU9ManItZHNNT2JlaHR5STNfeF9NQUR3UlRZaE9QdmpDYk51SzBSMnVIcHpYbGJSREQ0RXU0YmVlMUtEaGRYWVlTSTlHVGpTZ3dIUHhQUzFMUFZsa0xhWjBmV0hBcXM4Nm42RkY5cjJuQXRWWFF1ZFdhVXNWUVpsT2NoRHoyVHAxUzEyRFcyWGpkcHFCdlp1dWZwaw?oc=5",
+          "pubDate": "2026-12-09T22:17:24.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Ley MAPE pasa a manos de comisión del Senado controlada por Renovación Popular: los entretelones de esta decisión",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdm5SNFV4eGVNY1lQNk9EX0k0dGVvWFhESmJDMzFGbUdRMERuRHFOb1hJc0JDRm94ckZQNENxMkJ5SGd1c1M3UFROOVNuTktjc2hLWS04S0ZUc2tNd3QzcWVMM0xJQWhhZjRDaWZaRGJUMk9hNlBhWENHZ2lEai1nQnoxY2RGSlFkQ0d2Zko0bW5YYndxOU9UMEN0eXU3THFMZmY5Rkd5Y1B1RzZ3T2l5Z01XTzMtS293dmhSc3gtMW9QTkJPX01zT214bnFWaFhKcEoxRDk0S2RoOHhQcFFEZ1BxNjNiSzNyeHRB0gH_AUFVX3lxTE9sQTV6M1MwbDQwRElXZ0UtdVFCc3RXRXFhaEVBSjRnTEMxWEJPc1A0VUQzTEphTFBtSGRpd0RIV21jRUxQaUNNY2xOYzVudWZSOGNoUWhmR0dYWG00NEJyeDBrZngteE5NRXVsdVp1RkY2SzF4VEx4ak4tSENzbi1aVlptRExSMlZRZWdQRnhET2ExX2RRVzV0eDBRQ2daa3hKQlBaZDN0WEVPaDY5OEN6NmxhMDJWTEZNZWQ1VDFmcno5MUczSmliTGkyODVxMlo3c0pvcTB2MzdUTHd5V1dJZ2NTVS0yNEh4RzZiS056Z2tac19CZ2xybV93cnJUdw?oc=5",
-          "pubDate": "2026-12-09T19:36:00.000Z",
+          "title": "Perú supera a Chile en la competencia por atraer aerolíneas del mundo: estas son las razones",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSUw1Vk1kTTVNd2NBcWpVWWthdDFDNjd3Z0JWOThibFZrZDFMZmV2eWlBSXFDclFPbDg4SGpod3dLQkpNOVRFMWt2bEdwcmp0WTZmMjU1bDVHTC16QkVzT3p2b2h1bFlOVXllQ1pBa244bk1jTnBVS2IyLXgwdGJrak9xQk8ybDhZd3lGc2ZscFdLZW1BaUlIdloyRjREZklFdGphZldFcjkzLWZIT3FPYWwtOEFHUGpJZEFoN2QyalN0UQ?oc=5",
+          "pubDate": "2026-12-09T21:49:59.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Fenómeno El Niño: 2.7 millones de peruanos están en riesgo de inseguridad alimentaria",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUFE2OEJIUlE1OC1LcmlvMzZYQWxyXzk0emctX1F3alRteW1hNkp3YldYUm04TVBtZ05IM0pMS1RUWEdXd09vbHZWUVppdTJmNXFNSFIyaDZxNy16ZjlQZlhSYTRyM0xiRFJJdTZwYXI1TFBKNEgyWkxha1I1RDJwZnpMNWRmZHZPaFM3SVdFZ0NQVWFJNUtlZnVXeXVmeHhvN0g4dGE2dnlpQ2dPLXliXzRPTmZBQUlqTWJibGt5ZkFBTjdjNGpYVm5PZWp3b0lNenk4Q9IB6AFBVV95cUxPZlhWWW5URGxFN2pldVBLRm1CMGFnMDBLRjlfMXJ5bXpwNmc5VTNVeG9KNF9YX0Q4RGdOMHpxRENZUDZCeGVKNmUxdVpiVFRsVTZQR1FYdGlJTXdPM19DRU1WZzNqU0lEZ0ZobjBsS0dnSjdhZlRrRFR6T19DUW5ycEdqVXJnVTFmclg0U0JkYU5aZXRvLUF2VjlyZjJtNnBXUmFhVGc5c3hhbktjWWk1SkhTQzJKblgxTWJHN21fNlVHUVp5UXFwQlFWZ0ZocXJfRnpnWDdrazRpZ3dmTEZ0Rlp4R3B2WnN4?oc=5",
-          "pubDate": "2026-12-09T17:49:43.000Z",
+          "title": "El canal que busca salvar al Bajo Piura: ¿cómo funcionará la obra para reducir el riesgo de inundaciones?",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdkVyVnlXOHNyMzV6ZG4yeHgzZndZdFdlWEJRTVJmbHVuc1UyMS1taDdPM2ZqT3lSSU5rS3pJSXh4elpaVlJveVBxSFdzdmNibmZPY0FYcWZUOW9tTy1GU0VldFdzVFh6cjdFWUs1eGI2c0VhMUtWQnd0U1JpM2oxa08zY1RBREFiMUZlTTgtQlkzcm9MT01hTHItUGtWanpFQU9FS1llNjRoRnprMzh2RmY5SVh0SzZockRVb1R2WXdVUVJuTlJMM3ZMU0F3QmRHTWQyYV9felZrRU0t?oc=5",
+          "pubDate": "2026-12-10T05:01:00.000Z",
           "snippet": null,
           "_priority": "ALTA"
         }
@@ -70,9 +91,9 @@
       "color": "blue",
       "items": [
         {
-          "title": "Tras cuatro años sin sesionar: gobierno reactiva Comité Interministerial de la Política Nacional de la Lectura",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZDVHTjhFQ28wRWJRalc3Y212RTN2NmFwTXc5U1R4REZ3Y3p6TWhNSlZtU0dJcDBJNVJwVEpHczRDVGgtekJqaXk3eDZQQ09LVnZ0MDVBWDNvWHgzLUY5ZTFUNXhmZTloOGhtWlA4YThBNmtYRHE0dkRhNHp3bFdVeUdtQkZGcjBxLWEwdHJjNVEwd05HWGFYQmp0aDdudXg4NUxtMGMwNWFwZm9IYXY3cTA3eEZQUVA2Z3ZXd2hEbXZ1RUNBbTJ5YjhsLWIzdGhMdTBuS1d1SU96Q1FYUlNZT19nQkp6TFh40gGKAkFVX3lxTFBLblE3T0xXbW50OWNlSGhaaXVMMk95X1d1RW5DaEZNWUN3X1BfNG15UHVKaEJoMENsejlGYVVEVDFFbnpoeTVobkRFOUVxWWRUT25nSGNHT0x1RS1LNFZVU2wxVUQ0U0pHWFljWldzWGEtWkdqVTl1RGptLTJ4dS02b1VjRnJUMHFWb2U3Tl9RNXVocHdhZTJuX1hIVGhXell0M1FFTEd4SFNNNnVxeXA2OHBkNEcyRW5XLTZHS3EtWUg2LUh6QkJ0SjVMUDZnRWd6VEtBREMxMTlTcW5rbDdtX3VJX0REbVloVkRvM0VpZVlWd1g0a1dhOEpBcEN4QjV1dWU2V0xEOF9B?oc=5",
-          "pubDate": "2026-12-09T20:17:40.000Z",
+          "title": "Gobierno instalará un punto de control fronterizo en Campos de Hielo Sur tras ingresos turísticos irregulares desde Argentina",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVTF1bVdMZTJlSkNWTTNyNGFwWGJJaEFLRTdaVVhsWDI4ZEQzcVgtMWQ1Y283eGNDMThXaEMxTEZ0Nm5aS2NSX3hvNnVfNnZFN0VXN0xFb0JkeHY4b2NTa2FtUF9MdlEtNG05TzBqaTBxVVFIdi03R1VaLUpwbTVEc1FsZTNUcW9vb0diUkZBSWYyLXNIaWZDMUVvWmRIQ2RUYXNES2xLZlRYenZFN2tIWWRmTmJKVEFJbng5UmlrS3hhdFkxaWNpU242dW5WTVFIWWZUZmZ1WldHa05qSGZSX2dSaTd1TWdwdXJibmNlY9IBkAJBVV95cUxPZkJTakJZeHp3NTBVVXBuME5LMVdFZFJDTjZvQmc4UXdudGxNajJaUmZOQXFkT1l0VUpMUF9EU0UtNlh2WnpLQmZRd2JHaVd4Rk5jWDRXSnhZT056UTBDQy1zbm8xRU1tUXBkT3hLOFNzMXY5Sk8xM3plQ3pzS3c5WldaczBOTEFtVUg1YXY5dWNtczRyVjF6aVpGeXFBSjBHMm12ZERQbjBhQ0dLejBpTFB1RjFtMi1xVGhaZEFXdGt6eWg1OHFZQnhzbTFaRnFQc044VTBGRTlEOXR0LU5LX2FYVHRZS216RHpseGsyOVJZR285bk91U3BleFlpbGMtNzZDQTRpeGZyRnMzZzdrWQ?oc=5",
+          "pubDate": "2026-12-09T19:00:00.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
@@ -84,9 +105,9 @@
           "_priority": "ALTA"
         },
         {
-          "title": "Gobierno instalará un punto de control fronterizo en Campos de Hielo Sur tras ingresos turísticos irregulares desde Argentina",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVTF1bVdMZTJlSkNWTTNyNGFwWGJJaEFLRTdaVVhsWDI4ZEQzcVgtMWQ1Y283eGNDMThXaEMxTEZ0Nm5aS2NSX3hvNnVfNnZFN0VXN0xFb0JkeHY4b2NTa2FtUF9MdlEtNG05TzBqaTBxVVFIdi03R1VaLUpwbTVEc1FsZTNUcW9vb0diUkZBSWYyLXNIaWZDMUVvWmRIQ2RUYXNES2xLZlRYenZFN2tIWWRmTmJKVEFJbng5UmlrS3hhdFkxaWNpU242dW5WTVFIWWZUZmZ1WldHa05qSGZSX2dSaTd1TWdwdXJibmNlY9IBkAJBVV95cUxPZkJTakJZeHp3NTBVVXBuME5LMVdFZFJDTjZvQmc4UXdudGxNajJaUmZOQXFkT1l0VUpMUF9EU0UtNlh2WnpLQmZRd2JHaVd4Rk5jWDRXSnhZT056UTBDQy1zbm8xRU1tUXBkT3hLOFNzMXY5Sk8xM3plQ3pzS3c5WldaczBOTEFtVUg1YXY5dWNtczRyVjF6aVpGeXFBSjBHMm12ZERQbjBhQ0dLejBpTFB1RjFtMi1xVGhaZEFXdGt6eWg1OHFZQnhzbTFaRnFQc044VTBGRTlEOXR0LU5LX2FYVHRZS216RHpseGsyOVJZR285bk91U3BleFlpbGMtNzZDQTRpeGZyRnMzZzdrWQ?oc=5",
-          "pubDate": "2026-12-09T19:00:00.000Z",
+          "title": "Tras cuatro años sin sesionar: gobierno reactiva Comité Interministerial de la Política Nacional de la Lectura",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZDVHTjhFQ28wRWJRalc3Y212RTN2NmFwTXc5U1R4REZ3Y3p6TWhNSlZtU0dJcDBJNVJwVEpHczRDVGgtekJqaXk3eDZQQ09LVnZ0MDVBWDNvWHgzLUY5ZTFUNXhmZTloOGhtWlA4YThBNmtYRHE0dkRhNHp3bFdVeUdtQkZGcjBxLWEwdHJjNVEwd05HWGFYQmp0aDdudXg4NUxtMGMwNWFwZm9IYXY3cTA3eEZQUVA2Z3ZXd2hEbXZ1RUNBbTJ5YjhsLWIzdGhMdTBuS1d1SU96Q1FYUlNZT19nQkp6TFh40gGKAkFVX3lxTFBLblE3T0xXbW50OWNlSGhaaXVMMk95X1d1RW5DaEZNWUN3X1BfNG15UHVKaEJoMENsejlGYVVEVDFFbnpoeTVobkRFOUVxWWRUT25nSGNHT0x1RS1LNFZVU2wxVUQ0U0pHWFljWldzWGEtWkdqVTl1RGptLTJ4dS02b1VjRnJUMHFWb2U3Tl9RNXVocHdhZTJuX1hIVGhXell0M1FFTEd4SFNNNnVxeXA2OHBkNEcyRW5XLTZHS3EtWUg2LUh6QkJ0SjVMUDZnRWd6VEtBREMxMTlTcW5rbDdtX3VJX0REbVloVkRvM0VpZVlWd1g0a1dhOEpBcEN4QjV1dWU2V0xEOF9B?oc=5",
+          "pubDate": "2026-12-09T20:17:40.000Z",
           "snippet": null,
           "_priority": "ALTA"
         }
@@ -97,13 +118,6 @@
       "color": "yellow",
       "items": [
         {
-          "title": "Alias Willy, presunto integrante de Los Águilas, cayó en operativo militar en Milagro",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeWtrYjgzenFwTzJ2b0liVDZaekF2eVRnRmZRQllnT2kwWC1qTURGcFRkR3RxWGRBTExTVFdIa1FFaEZiVGVHeUxwRHZHLW9zQkQxU19acGpjUk9aTzhaMXc2eUhMekV4ZFlNSjdUdVk3MG5Dd3JwRzdOeksxOVJ6aGhTVWF5cEU1aWNyZlJJSE5XdW9UM1lNX1FZME1XSktLYXVZZ0VId1U3UFRYX29Ha2FnaENNV0VYRnRoUlllSmpZMEM3SWdVcmxZdno?oc=5",
-          "pubDate": "2026-12-09T23:01:30.000Z",
-          "snippet": null,
-          "_priority": "ALTA"
-        },
-        {
           "title": "Abelardo de la Espriella denuncia intento de atentado con un dron en Pasto",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPczFwNkxNOEdYa0JYV19ReXZKcS1LOURkbFo2SWlXaHAyUHZtdkVmal9aeHU3MDZuMzFyS2VmNGU3LVdQenA0bUFXTkVWNmZBTHVDejdwd284OGptdDgyVVZZNW5OWi1GZFRRTy1ZMjVlb2NVVG9tVjVUc0loREt3eG1jQUpjenItTXkybkpwX24wTV9XMXQxVE5aeXFjWE1BN3lqVlh3LVctdw?oc=5",
           "pubDate": "2026-12-09T21:24:03.000Z",
@@ -111,9 +125,16 @@
           "_priority": "ALTA"
         },
         {
-          "title": "Tres niños mueren tras el derrumbe de una vivienda por las lluvias en Guayaquil",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQXzBubXR3T2pXMVpJM1djX2JvODBjR1VKU0s0UTRnZEkwTk4xUF9pME84NTQwWkpsLThhcGdJZjlrb2ZPT0dOX3Z1WlJ6MDFOclRWbmlSU0JpU2RlaVBlY0F0WU1NQkdyNWpGQXZGNk1yMmotYUFuaUdQWndMWEt2U3VQYThPNFlURmx5MU14OVR1V0lvckZXX2s5bjdDQnZtSE9peA?oc=5",
-          "pubDate": "2026-12-09T17:53:19.000Z",
+          "title": "Alias Willy, presunto integrante de Los Águilas, cayó en operativo militar en Milagro",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeWtrYjgzenFwTzJ2b0liVDZaekF2eVRnRmZRQllnT2kwWC1qTURGcFRkR3RxWGRBTExTVFdIa1FFaEZiVGVHeUxwRHZHLW9zQkQxU19acGpjUk9aTzhaMXc2eUhMekV4ZFlNSjdUdVk3MG5Dd3JwRzdOeksxOVJ6aGhTVWF5cEU1aWNyZlJJSE5XdW9UM1lNX1FZME1XSktLYXVZZ0VId1U3UFRYX29Ha2FnaENNV0VYRnRoUlllSmpZMEM3SWdVcmxZdno?oc=5",
+          "pubDate": "2026-12-09T23:01:30.000Z",
+          "snippet": null,
+          "_priority": "ALTA"
+        },
+        {
+          "title": "Xavier Jordán y José Serrano ya tienen fecha de juicio por el asesinato de Fernando Villavicencio",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdDRSUVlzamlIcy12S3lkTVlDaVVqdW1HbEZadThGU0lqdGZVeHNSeW1KTmwzYmF5eTRDWTZnREV3TFNfTFg0M2xucHlYYUNla1hjcG1yZ0Fhbm84cDhiY3BMV3l3dUQwU2tuanNzUmI5MGhnOU10Y1c3XzBxcnVady1BVlVEMnRpQlkzdFdINk5BR1Q4bFdCWE9NUktWV2hQNmFFcjBwM3lZYWhZQ3VlaG1lQVNZSlN5RHhzcWhn?oc=5",
+          "pubDate": "2026-12-09T16:47:26.000Z",
           "snippet": null,
           "_priority": "ALTA"
         }
@@ -124,23 +145,23 @@
       "color": "mint",
       "items": [
         {
-          "title": "AUDIO: “Central fue el más golpeado pero Villa Elisa fue la más aplastada”, dice gobernador de Central sobre temporal",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZ2RUYllHYzZLSVl1WHVRZlN5TllfZE9TWWFwaWpBOWNWM3FlYjFqV3JoU1d6d0htQlhuaVNiS1dWZlBPTlNpUjJSdDdfXzRaTDMxbWtTaS1PTEJpdFF4Y3hLMEJGSWZYSGNUSzdGNlJLWkFzVmR2YWtocDlJSXJLX2hUNExQTWY0SUxXRWc5RTdPb0pSWTh2SV9tTWpFTEZlOWxDNDhMUmJoYXBXTFRpVndrbi1ZSXUtazJ6NnZ2NkN1M2syLW1TWlZvZG4tbVc2dWhRTzBOdDJCN3pIdUxTOGt4dVFCTGs3bmVoZGxoQjZERVdpYjkwcjZXWUkwQ1dVcWc?oc=5",
-          "pubDate": "2026-12-09T09:40:00.000Z",
+          "title": "Senado da luz verde a Hugo Zárate como director de Itaipú, entre duros cuestionamientos",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQks4NjF5SmVXSEJmX3JoU1FhaUVDYV9NbmJ2eUh6M0xRX3ppUXgxbUJxT0gtbmNkcUxUSUNnRTh5cXMwaTlRT1hLT3lDcHJTaXBrUGhKcmk1ZDZjU0NPR3RlTnhpQjdyQl9VUXNtN2dkNGdvbnMtdG8za3VzUnljMkpiNmhrNFpTdUhNRkZiOEJIMWl5RXRISTNJaDNGVW16SUd1RHpvU2gxZHV2NWJVRGgzdUttX29TdlNxc19Ca250Nm1IdEtHbDlB?oc=5",
+          "pubDate": "2026-12-09T23:34:00.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "AUDIO: Temporal: 80% del servicio de energía eléctrica afectado y esperan reponer el 50% para hoy, según la ANDE",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdldSNkpJa043ZkItU1B5Z0hFQVpwZzZiZ3JJaWhrc0JmS2lJVFdweFVQUkZJUGVFX1AwLUdBeTBvaFFFUXk5ZnlxUVZXak9fc3R4b056bFhFTUJvZy16aE9lVXE0R2lmZDJPTFVJUzV6OUtjUE1iZ2x1cTQ2Y1RUSmFtd1N4LVBmTkE0ejhHX202U2VEZ0t1TDdNcmRxQ0pObUU3ZnFqZ2dITHlLc1R5dEEwVWF2dm5kZXFFcVZwejhhdjZUNVBlbDlpczRnZlJiMW1qRWJ5ZkNaVktLT29hV3B3SzRWWXA5bVJYelluM3JhNzlReGg5bmx3?oc=5",
-          "pubDate": "2026-12-09T09:37:00.000Z",
+          "title": "Johanna Ortega plantea alertas tempranas por celular para evitar tragedias ante temporales - Política",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZTBxYUpmdjFvemZ2VEptLUhxS0FwSXlFNE9lempwbXhzUFhHV0Vxc3g3ZEJUYzkzdnJGTmQySkFSb0RTbWp5TERiUmhlVU5GdkROdUlmRXZHLXIwMUNTcFk1bTM3QzZjSTRLdEpEbVFEcER6TjRDeHJBWDRiMWZwSFV6TXBOcnd3M3NqTjBCWWF1VzFMcXVoN1ZrR0pNanpieE1ISUZ5ZUFyWDhLaDdFQi1MVG5VY0k3TGNPM1dSTkZyTUIzM0IwOERlQ3puWUk?oc=5",
+          "pubDate": "2026-12-09T22:52:00.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "ANDE activa código rojo y reporta 74 líneas de media tensión fuera de servicio tras temporal - Nacionales",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUnBtOUY2X2oyY0pGRGxqUTBXZThnelBEd1RsN09aeWZwWWozbGs3QmJyNzNKVndPNUhwbG13NXM3ZjFrenZUdmpWaExfdXFkLVZKSEw3bDBHWjZ5UjZheHlBTG9Ed2docmhXV2JzRTFGTlB3cUVtdTRtT1NjU040MFZJTXJ4d1ZIZXVmeUZUM0YweWNKSWtfWjlLRHkzUU81Uk4yTkpMMXJsMi1ORDdqS2hHeTNVQlpEU0NTenVIbzliOUVVSjJZNEU1cDZTakRoYmF5cQ?oc=5",
-          "pubDate": "2026-12-09T04:59:00.000Z",
+          "title": "Temporal: Senado da “premio consuelo” a intendencias y libera royalties e impuestos - Política",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcXJ4cnB2VDV4dU1TUVVicmJoVVZVcEtURnNEVXktMmRqUnZFVWJUNU1McTdLMWRuMFUtckpaazhMbGhpY1VZclFrTV95NDB5MVlaeUoxRHJFSXg1UGRVd2pTbE43bTBpVXc4VUNaNXRaUUpLWGttSGd3Wm5DdEpHLVRXOENMRWE2ZU54b0RvODRyOXV3VW5mUE9USVE2eDZ6Nl9UclNGblJpTUVvblRkTVk1QWt5VGo5UWl6d1dFUmpwQQ?oc=5",
+          "pubDate": "2026-12-09T22:34:00.000Z",
           "snippet": null,
           "_priority": "ALTA"
         }
@@ -183,13 +204,6 @@
       "color": "grey",
       "items": [
         {
-          "title": "Congreso de EE UU rechaza que el Departamento de Defensa se llame de Guerra como decidió Trump",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaDVmY0dEQVZjM0RNOF8zRjFfT2RpalAtOVZoOWd2czctaUxxSnRYaWNJdWRtTExXazhYZ29PYTlrQlZkRUtpRmVJNnpCZHFpTFprc0FpTEh2WmVyVUtrd0FaV0RnakJPbzJzRkIwWVNzUnhaVW1Ydjl1LUJlZ2V6WDE2SXJpb3FNTUpxSmV1ZG1oWGdxS1VlcnN4Y3ZMWFhLVHBUTHFTSmJ2UElweGVOcEtCV1ZUdk1jT3FXNDlocVd3UG9JUkJvVjB3?oc=5",
-          "pubDate": "2026-12-09T18:51:05.000Z",
-          "snippet": null,
-          "_priority": "ALTA"
-        },
-        {
           "title": "Alto comisionado de DD HH: Todavía hay cientos de detenidos arbitrariamente en Venezuela",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMGFqM09JUlNvQ1J1V1VpbWpFV2VyQWsxWG80TzZXU1ZtV0g5czB2WTNDSmpnZVUzakROcHlIQ25PVmIxclN5YjFXeDI2dHRsemZqZEZ3cXZXcENQcGVBQlFjdEdIQzM2VVVkZUZ0VldQWll0UGRORUVRU1ludWFKdkhBZS1QcDlWeEtMRVNQRU9NQVN2ODFfejRUMkhPRThZNU9sZDd5aVRsb3ZQWXFleVNBaVVQWFo2NXg1UjZyQmQ?oc=5",
           "pubDate": "2026-12-09T12:42:38.000Z",
@@ -202,6 +216,13 @@
           "pubDate": "2026-12-09T01:56:39.000Z",
           "snippet": null,
           "_priority": "ALTA"
+        },
+        {
+          "title": "Congreso de EE UU rechaza que el Departamento de Defensa se llame de Guerra como decidió Trump",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaDVmY0dEQVZjM0RNOF8zRjFfT2RpalAtOVZoOWd2czctaUxxSnRYaWNJdWRtTExXazhYZ29PYTlrQlZkRUtpRmVJNnpCZHFpTFprc0FpTEh2WmVyVUtrd0FaV0RnakJPbzJzRkIwWVNzUnhaVW1Ydjl1LUJlZ2V6WDE2SXJpb3FNTUpxSmV1ZG1oWGdxS1VlcnN4Y3ZMWFhLVHBUTHFTSmJ2UElweGVOcEtCV1ZUdk1jT3FXNDlocVd3UG9JUkJvVjB3?oc=5",
+          "pubDate": "2026-12-09T18:51:05.000Z",
+          "snippet": null,
+          "_priority": "ALTA"
         }
       ]
     },
@@ -210,23 +231,23 @@
       "color": "teal",
       "items": [
         {
-          "title": "Encapuchados agreden a personal de instituciones durante operativo en el volcán Acatenango",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQm5yRWtnT2g2MWlkZV9lX1dOVjlGaFpUZXhIVFNZOGNsQnRGOFFMUVhwX1ptRHNONXQ4R2ZWd1pJT2VEeWQybVhXa0FkZWRScXN2aDc0RWM0T0JkbnR3Yl9CZVhBcXFfdlRseG0zaXRmN1VnQTI3SWo1U0QwdXRReHd3ek9CdEFsWkQ3Xy15ZXNDOFpScXB4eW84NFF1S204ZnhwR3gwcjVfN3ZvSTJfaWNQNDhNS084YmM0V0lIaTRwN2hsWlgtMVFUTmtZdkVEeUlyYzFPcGFSaUFRWlFqVA?oc=5",
-          "pubDate": "2026-12-09T22:33:00.000Z",
+          "title": "Reserva Federal de EE. UU. sube las tasas de interés: por qué lo hace y qué se espera para el 2027",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZHY1c0NjQlJZbHF3LTNfVGJoZklmVERPOWRacmZrQXFQNzJPMkdCSkZuejZ2cFdFNTFtaGdJNlZ5SUNKWE5BTjFZOVBMZmZzRlp3dlpjbnVwR1VDV2k0WXVYYUp1eTQwTlJhamhQXzVQaTQ0VEJvVkY0TkFjQWxZUUQ1ZC1YNzh4MHBiV2hwaUFMQk94WUMxclN5RW5pbTBzcFNHUUhJck1YUXJqdEQxX0lkSGt2WjR3aG42ZThtWXhqUnlRd21xb002eG5fUQ?oc=5",
+          "pubDate": "2026-12-10T06:10:00.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "CSJ otorga amparo para garantizar la entrega de los fondos asignados a los Codedes en el 2026",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWjFZaDNBUHlxNDNjNGhraGFsdUswcU9Hc1Z5LV9nNnZwcUtOR1VqR1lIX2FSS3RNUGs4SjAxeGZZVG5IWTBOUW1ZV3JkOUZESC1yTHZFQ2Q4TldPQmJ4UVJRMkh6QWZXYlZJUC16RkFUQVZJWVh1WEl4T2xUZUM5b1JuNVlKVjhfYmRvMjRMdklwaGhDdWFFclk1d2ctTXRLS1Q3eTdaSG43TUphQk9wTTJoR3FaU2NYam0tYmdQS2pNdXVYOGRzSFdzeC1Pc3lmRk8tVWdNNGFrc0JNdFFEUQ?oc=5",
-          "pubDate": "2026-12-09T21:28:27.000Z",
+          "title": "España se sitúa entre los 20 países con más patentes de inteligencia artificial aplicada a la medicina",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVzVYUktOaWVLdHlXUmVtcThZNUU2NW1MbFU4LUVyejJJOXlJNk41MVphaWVjSkg0ckJQVXhBNmNUNjBaVU1TWGcxYkhjWGw3ZkxQQTFKV01fdTRNTDVQS1pLdDhWNS1kX3ZlVWpiYXJWM3JsSmdXempNMTl0UFBGTmVFZjd0ZkJxWGNpbG1SNXpWUzJIVFp6dnl3RVJFaVJ6YWtzVlhaam94Vm5oYkVfWEZ4V3dJZEtTNlZtNnZpbFFNdWRtUzV2LUdNNnA0VFRXUkF1RmtxMXZmdXM2T2tQR2tJOUJUQQ?oc=5",
+          "pubDate": "2026-12-10T01:55:00.000Z",
           "snippet": null,
           "_priority": "ALTA"
         },
         {
-          "title": "Capturan a tres hombres por portación ilegal de arma de fuego, estafa y retención indebida en distintos departamentos",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUUI5VXllYnRMc1R4V1E1QzVRNTFOOXdWZkVJdXhkVWo4N2RYclNUM1Nvd0VmenhEWXJ1NXlWQjFTcGRBQUg5OXJ1QU96V2JKeXVXcDIyNi1hX0VVSFVTb3dPeTBmQ2E5RWRLWjA5MHUtMEtUcVB5NVJ0dnlPdW9VY3NUeDRCeWF4YzZESXEtSVpPN3lJMk1CVmdrR3VWTFF0b2RPdGtRekhnWXZ4ZXRBVU5wa2JST01pUDNBNHYzeFFtNjFoMWpPVnVqTmJBQnRrM0l1a2dwaHJRN0o3ZGFadEpfOFlXcUpHU2tmek5vUGgxalBOSVdhMFhpeFdoQQ?oc=5",
-          "pubDate": "2026-12-09T20:39:00.000Z",
+          "title": "GuateÍntegra: los retos empresariales ante la nueva ley antilavado y las elecciones generales del 2027",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMW1pSDhDSG1YSS1haUtEcFkxYlhKUUlfeGd4ZHlrSVdJNVhOeDRmU3dfYlBfR2J3T21UNC1LNGlPU25ZaEtQSzlpRTRmUk42bGswV1RvRF9BaFRSMThTbHNQYlNpa2g0Mm5YUWlrZXZhWi0tVkxmQUtnS1BQR2Y3R2FhMGsyQlFqNlJYZHBjOGxhWkZHaDRqOVFvMUpWbkc0QjB2V0hGMUR6aEZyLWd6RFlsR3E4U3VsNkN1c1UxQ0RIT2JMLUdQczNaeXJoX0pnWTlna3Rn?oc=5",
+          "pubDate": "2026-12-10T01:00:00.000Z",
           "snippet": null,
           "_priority": "ALTA"
         }
