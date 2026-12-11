@@ -1,10 +1,16 @@
 {
-  "generatedAt": "2026-12-10T10:01:58.645Z",
+  "generatedAt": "2026-12-11T03:05:24.651Z",
   "outlets": [
     {
       "name": "InSight Crime",
       "color": "grey",
       "items": [
+        {
+          "title": "The InSight Take | GameChangers: las historias que redefinieron el crimen organizado en 2026",
+          "link": "https://insightcrime.org/es/noticias/insight-take-gamechangers-el-crimen-organizado-en-2026/",
+          "pubDate": "2026-12-10T19:55:11.000Z",
+          "snippet": "The InSight Take | GameChangers: las historias que redefinieron el crimen organizado en 2026 La agenda de seguridad de Washington marcó la lucha contra el crimen organizado en 2026, con la captura de Maduro y los ataques a embarcaciones sospechosas de narcotráfico. The post The I…"
+        },
         {
           "title": "Así fluye la cocaína colombiana hacia Europa a través de Centroamérica",
           "link": "https://insightcrime.org/es/noticias/fluye-cocaina-colombiana-hacia-europa-traves-centroamerica/",
@@ -34,12 +40,6 @@
           "link": "https://insightcrime.org/es/noticias/costa-rica-pide-a-reino-unido-extradicion-esposa-lider-cartel-caribe/",
           "pubDate": "2026-11-25T20:20:31.000Z",
           "snippet": "Costa Rica pide a Reino Unido la extradición de la esposa del líder del Cartel del Caribe Costa Rica pidió a Reino Unido la extradición de Estefanía McDonald Rodríguez, investigada por tráfico de drogas y lavado de dinero. Su esposo, alias “Shock”, presunto líder del Cartel Carib…"
-        },
-        {
-          "title": "William Joffre Alcívar Bautista, alias ‘Willy’",
-          "link": "https://insightcrime.org/es/noticias-crimen-organizado-ecuador/william-joffre-alcivar-bautista-alias-willy/",
-          "pubDate": "2026-11-24T22:12:10.000Z",
-          "snippet": "William Joffre Alcívar Bautista, alias ‘Willy’ William Joffre Alcívar Bautista, alias “El Negro Willy” o simplemente “Willy”, pasó de ser un guardia penitenciario a convertirse en el fundador de la banda criminal ecuatoriana Los Tiguerones. The post William Joffre Alcívar Bautist…"
         }
       ]
     },
@@ -90,39 +90,39 @@
       "color": "yellow",
       "items": [
         {
-          "title": "Lecciones valiosas de Japón sobre IA y una fuerza laboral envejecida | World Economic Forum",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcjRBWTkyNlVvTVlWWVpxU3ZueS1RbFVnSVZPZkxqMEdkWXVUX3NFdC1lVFlleGUwNDNRUXhaQlhsV0xaRkZPNGc5b2JQaFZBOHpYSGJXdE5DVGl0ZGZuWWlCZTlOM1RoR1VKNzNaSnk3NkI1VWJkS1FWRkZBaU10R3ZzRkItX3otNks1RVZiT0J0Z3piS1ByNTlMNjh3ZFR0OHMtQ0dQZkFjWDJtb2Rz?oc=5",
-          "pubDate": "2026-12-10T05:09:52.000Z",
+          "title": "Climate Solutions: Al Gore's Vision for Environmental Action | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mWWFxTFJMQUo2VGlZUEdHclcxX24wUG5PeVk2dXVzYWh6bFhjUmlJZnlYbDZnTC15ZTg3VG1aajFnLTNtZzJKeUlVNFRPS0YzREhFSjNfQ2ttSms2Ni1DSlVNT01PT2FpQURj?oc=5",
+          "pubDate": "2026-12-10T23:00:00.000Z",
           "snippet": null
         },
         {
-          "title": "Alfabetización financiera y tendencias de inversión: Generación Z, impacto de la IA | World Economic Forum",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeEtNRVB1TU1qVjYzUWpTdl93MU9HR1M4cnlNNGRmREt3c1FNSXZwbm8za2RXY3A2TWFmUklmOVpuRGd1YVF4aXhEM0x0Zk5qVVpEa1pNTWZ4WmtqSVNDQm9adFNHWFJtSFZhSkE1N1BGWU9mWUZZbkgzS1lheTBJTzlDS2t3cmZYUWNOdTBRdGJZSUtq?oc=5",
-          "pubDate": "2026-12-10T00:12:09.000Z",
+          "title": "Electric Energy CEO: Future Leadership in Power Industry | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PZlNfa2ZzVzBJVEtPeVBhRFp3VzdsTDlQaG5UU0x1b0xpN0k2YnVHZzl1N21MQUxrRTNuYlM0SFVoSE5mWWtOYkhfWWpvempwTkZqUjA2am9QQl9MdFpQOHdNRWRvQkk?oc=5",
+          "pubDate": "2026-12-10T22:38:22.000Z",
           "snippet": null
         },
         {
-          "title": "Liderazgo empresarial: Por qué el propósito es importante para las empresas. | World Economic Forum",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdzA3VzhBYWVaRy1EdFl3akRGTTV1dUlVRVhWb3JNUFFvd0ZKdm9JSnJKc1A5TWZwTHBvcWpKZXlxbDRnTWJxdWM2NnZYM25sQjZyYU5lS050S0I5d0w1SGktV2dTdmFYSnJTRXFZRVQtVlJrVk11SElLNHRXNnkya1N3?oc=5",
-          "pubDate": "2026-12-09T22:57:28.000Z",
+          "title": "Principales noticias financieras de 2026: IA, guerra y el costo del dinero. | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZnRKdjZ2Rk5XU2VGWWxoWndmdWNnWWxWOUVmY1paTF9TSjJCZnI1aGxkS2RTZkRpdk01bmtuR2RMd0wwRUp0eEU2djhJTkZ4S19lemdaTDhtdDF0c2V4VHR2RUxEemxSeU9maER6MFlTcWRLRFN4a09xOF9STFlNaUNRQjl6MzlIQmxKRlVTMDRoMWlKNFJJdUVfQTl2MC1MS3c?oc=5",
+          "pubDate": "2026-12-10T21:30:02.000Z",
           "snippet": null
         },
         {
-          "title": "This is the surprising impact of starting school in the afternoon",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblJIUnUzYW5LS2xuTW13LXhpYnZxVGs5QXk3eFZVZnJDVmRfY2xRVEZDN3h4QlRrMmlDM2oxVnpUTDRHdnBTZW5kc0V3QWoyN2lXYjNmYzBnUkNxVmpXYWh2aGIxUmI3dTJSMEE2YWU4blpyMzNGWWRXajdoQzN6WGdoN1dNRy14RGNHbDR0SzdCUnVVSHJSQ09jdDJuUzhKZUs3MGFxYTluV2ctMWxwUF9LZmxabE9TbDRqdklIWDY0Zw?oc=5",
-          "pubDate": "2026-12-09T22:57:24.000Z",
+          "title": "La IA podría dejar obsoleto el cifrado actual. ¿Qué vendrá después? | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOU2RiMm4xcVRZeDNpdk1pSVFER0E3ZWg1RDAtZjBDMVgtNFIxaTFoUUM3ZUVpQl9COVo4cktzRDNUMmJIOHdCdDlKNEFpNHN5bkFCZGNVaFhXU0J3QUd3MWVJcWdFaHM0NmtUQ0NsUFluQ0YtMEZNUmlIQnIzNGVfc1pVY2Fidw?oc=5",
+          "pubDate": "2026-12-10T18:20:45.000Z",
           "snippet": null
         },
         {
-          "title": "Reforma de la supervisión bancaria: EE. UU. y la UE lideran una nueva era de supervisión. | World Economic Forum",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQkJwT2FBNFJJYXA4YkZrVWlwdENFRjdWaVZ4M0NiRDc0NXg2WVkxWml4c0NMWGsyNEJoamtWM1AtREVxdzkzOWstdkJLemczb1dWUHVWdllVczZsNVhURnFBQzBLOEw2QkYzN21hZ3JMaWZsWDhVRUJWWEVEampOMDNOdEJQejZpc01TWTRQckNsUjh2UWI3ZmdmUl9xM3Vs?oc=5",
-          "pubDate": "2026-12-09T21:31:52.000Z",
+          "title": "La brecha digital en África: 3 prioridades para la conectividad en 2027 | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcFhrbjZvQkFwM0pmYmptbFdobGo2SDdPTGFNLVlqTGJEQS0xR21ycFVIOUZocFhYem04d00xanlUeS04U3RmZW9HZENUWlpXbV90ZFRSN2NxaXk0bDk2Y2V1aHRFN1NqOFFVVjFLQ1dzbzk0NEdXQmZsU1ZKRDBiYVU2UUNWMHY0WldGUkxmdTVJckRlOGhtUG00U1F6aWFQdnc?oc=5",
+          "pubDate": "2026-12-10T16:40:38.000Z",
           "snippet": null
         },
         {
-          "title": "Integridad competitiva: 5 maneras de generar confianza y gobernanza | World Economic Forum",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeUdkQnZrRzFzdVU5RUlYNEh5MXp4aXgwMkpVR0VKaWNNLTJtMTFRaTY5TzhROUg4YkVYYVNmRmF3LURGWHZnTU1GQjR1NFRUaEJfQ3Q4RjJfTDlLQ2YzMF9YaWs2Yl9pWWVNSHNjUTB4NkttekxFZE9CMlFSMkdEUmdFckNHT0p0eE4xay1iRnZsOTA?oc=5",
-          "pubDate": "2026-12-09T20:38:08.000Z",
+          "title": "Davos 2027: Las cinco preguntas clave que definirán la Reunión Anual.",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYTdRbnJ1Y2MzbURiZl9KMzlLc1BBZjZxSG80Tk9Ub19NMG53MnVTSW9nN2VicFJleURxUFBxVGlOWkFiU0R0RjViQURrSm81LURxM1NBdGt0T2lkTUNPN1d6MGlFTFJ2Ym8yWTVtOW1LMUpEUEdINm1ZeUN2eXNjU3RCM1JwMUhQbDd5Z2J1V3RVWWhVdlhoWXNKUQ?oc=5",
+          "pubDate": "2026-12-10T16:30:45.000Z",
           "snippet": null
         }
       ]
