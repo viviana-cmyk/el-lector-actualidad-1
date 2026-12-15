@@ -1,31 +1,38 @@
 {
-  "generatedAt": "2026-12-14T10:00:38.359Z",
+  "generatedAt": "2026-12-15T07:23:06.811Z",
   "outlets": [
     {
       "name": "G1 (Brasil)",
       "color": "green",
-      "items": []
+      "items": [
+        {
+          "title": "Bombeiros localizam corpo próximo à praia, em Ubatuba; IML vai confirmar se vítima é mulher que desapareceu em temporal",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORjhzRWxEMnVsUmY1MGw1aDVaNWNFUVFIX01NNTJQX2F2TjVKOXpIdU9iaUN1ZzF4d291R1NyWS05NjhOVkVjX1dnTzhDbFRqMjlzMzBMUlpQVGF4bDl5V2xWT05OS09ZVzM1VGt1WnRoT1NfWTdnTVdycnR4Z0VkX0hONE1kRzR5aUkwLUhUVDdoRTF1ODdRTE5wb1JFbV81ZkVleV9hT2RuQTFON25PTm1MQUxCaE9QUUxReHVnMHMzd9IB0AFBVV95cUxPRjJXU1ZQbmpKY1YwanJXNDNOSnM1R1pSc2xBUkhWMlBjZXoyR3B1dG9XNTZoUC04d0RfZHZ6VTVCbkZUdXNOc1ZMS29QN3pDSE94WUhxbzZTeEtIT0h0UVliRlgyaVd1eEQ2MERiOWNQUG42cVRjLXl3UkhQM3JISW8xNTdZeFN4UEdKSlhNSFN3aTNzQ2w3cUNOQnJzbkFtVURBN0xvZnhvUmRsbmhIY2JHMW4yZnppMWtzN25RaTBlYnV2dXA2amhfR1VmX19I?oc=5",
+          "pubDate": "2026-12-14T10:35:52.000Z",
+          "snippet": null
+        }
+      ]
     },
     {
       "name": "La Nación (Argentina)",
       "color": "sky",
       "items": [
         {
-          "title": "Luciano Nakis, nuevo presidente de Independiente en una elección histórica",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUWVVQzZ4T0t5SVZRZmVVMkY1c2ljTW1kaVJ3enZyQktzVlU4eXFsUHdHNDZXaDNtMm9sV1FFSkd1QVhza0RjajhDOHdTOVhaR3oxaDVEYjFCMHZJbmNsUGdJejVpNHhfV2oxU29Tcmk1Z2Z2ZkxmNU4tYlAzOU1kODd3UGhnVGhwcUoyZDE0Vk44Z3BidDFndk1rTkY0NmJPcXVQS1FZcHJhRG1kd1RtUVFqNVNhcW5Pb09zU1U1MC1LNXgwMnJXbkxCb2JTdw?oc=5",
-          "pubDate": "2026-12-14T01:50:00.000Z",
+          "title": "Una cocina se renovó y todo el proyecto se pensó a partir de los pisos vintage",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTmd0RVM0Ymt5ak82Z0Y5RzdhdDRueGQyeTRkTEtGOTBQV2FlNzBHWnVJMzU1VG8wNmxHaVF2ZHJacEcwVDFBUW82Vk5sdTVnVW42SGZwZElqZlVHazhXZzZ5SUVic0t6SHYyVXJra1Z3SmdDbVJMY1ZUODlqR2tOSEJaamNNWXd4Tk0zRC16aDhocXBwU1diUHBra09OQkZsbmRvUHRoUWgtTDFZXy1kbmI5eVFDVXRJbEV0THNVV0tvU0VrOVhKMUJ3UzQ5RUk?oc=5",
+          "pubDate": "2026-12-15T03:00:00.000Z",
           "snippet": null
         },
         {
-          "title": "“Te pueden matar y nadie sabe nada”, denuncia Jazmín Nicolini Álvarez, una de las deportadas desde Estados Unidos",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONGprakcxLTNpSDNtaGpQeGJZTWNYMEJnRndfUUdjakh5SDJNVVVMcVExdnNsVEZPWkF2ZGlNellfb0Q1TGUwSlpBUEJwVW0yWTJtTGk1MUZpcFpScXJKTEh4X0dlNHBBeHRRX3UtLU9INlRoM09wNFdXT1o2ZjN1WE93N202WDlBRnk0Nk1SaV8zNWhZZG9vOXExT3k2dk8zT1pEQ1REdklYQ25hSU5BNENEeWxMOEYwUnVJZm5sM2lkSE9XX0dPc0NsWFVpc09fQjBfQ1pGWHdoeHBF?oc=5",
-          "pubDate": "2026-12-13T23:29:00.000Z",
+          "title": "En el día de su debut, una unidad del trambús se prendió fuego en Caballito",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ0J6LWdvUFBlcENENFpUYkkyaFlYdV9sYTBqM2dmSTJyZmJZdV8zVi1UZHl3akJTVkt0QjZJZUxRTmI4RnJIOE5WNnRpaEp3aDBtbVJNUFV3NUZHUFkyZTBvRENzMFB6YUNYVjBXcTJ4SGF0OGFJc1pKZjc0OFZ2QzVjdGtpdnRoR3NpdTFtOFBHR1YtNzFHODU0enl0VGFTaDZlbFB2cTRLbVAtLUc1X2NOSkowUklHeHFrSER6OUlLUQ?oc=5",
+          "pubDate": "2026-12-15T00:25:00.000Z",
           "snippet": null
         },
         {
-          "title": "Se frenó una fuente clave de dólares y el BCRA apuesta a la cosecha fina",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOUg1OFVpa3hSWEZxQW9iYkc4MHJNRFNoRjVkckR3Vjc1TkdVeXJQdi1UR29zWm1MX2VySlFfMGFjTjRXZFlJd21qM3Z4QlJDSnVlTXF5dlVYMzEyZWF3Sm1fdEZudEt2dmt3cWQyMUVlNUFvZ3BnUFRvakk3QkZ4dGtXbnQyNlJ2alI4RldzNGppTWYxdFViLXlyQm5waFdITVJfRXc1WWR1N20tekNWc3VLMFJGc0FJZnMxdWg2bw?oc=5",
-          "pubDate": "2026-12-13T20:51:00.000Z",
+          "title": "Advierten que en un municipio bonaerense hay un solo patrullero operativo para vigilar 475.000 hectáreas",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdHNEVm5sazJvdWpFaUxyejhVblVJbzVwOXhkZFlkUnFNaHBvT1J3bWJKUXAtYlg0NDdVOE5RQWpxMnlhbTZhN0U4SHZvcUIwNTVveFJrQU9TV2FZOTNBSzJHZ1paNVpXVVcxQ0NkZU5iWFhFZVE2dUJhQXQ5c1N0Q180OGpfcFM5am84Y0xnenpQUXFnTVJXS2xyaXNqTVViejQ5amRsOVpvdXhPallhWEVkNXJZNTJSNVFnNG96TFhZRXhJYnB0eVlNUm1aU0hqYTktVGNnVk16R1psS1dkTnBDVQ?oc=5",
+          "pubDate": "2026-12-14T23:59:00.000Z",
           "snippet": null
         }
       ]
@@ -35,21 +42,21 @@
       "color": "rose",
       "items": [
         {
-          "title": "Condenan a cuatro personas por tráfico de 16 migrantes vietnamitas en Chiapas; reciben hasta 12 años de prisión",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPd215Q0V1Z1ZqRWZuTWg0ZjBkNm95dWU1Y2tRYWIwRFdRNWhud2dJdG51R0NMVXVVbFlkdTd5NkZBV0kwaHNsQWtHTU56ZnBNeHFoeDlSRzRPRUxSRE5SY213b1JZVXpiYjFvSGllRWlkc3dmWHZ2UHd4WFdIcWI3eXB5blpkVThMd3FaMHJaMGNlVHVycVE4ekRld1k2VEFza2VtcklSQ3Vya1ppdzFEdFlIdzIwNnhvZW9EaVZHV0pzeHA2aGJMWUVBbnNGb1R6TUtYRXRqRGxpMm43M3B4RDZrYw?oc=5",
-          "pubDate": "2026-12-14T02:12:34.000Z",
+          "title": "Jaguars apalean a los Steelers; se fortalecen rumbo a los Playoffs",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEZzd2d4TDQ1UEhOM2NtQTJXNEpWblV0c0ZJeHo3UWpRazRwQmg1eF9sYTVsMml0dEhDTGVDYmVyRU1ZV0QtWTk4Yi1tR3RfN1diQ2V6eWFXQlZid0pUc3h5b0N6WDJSNnYtYzVaam5tR0pkdzhZeXJZaG1NOHY1RkdQeEtVVmlXblJfUHdhZU9sTFRVZXNZdEpIa2c0LWxFV01QOGdZNU0zcngwY3hINVlMZ0FadmROTUQ4ZdIB0AFBVV95cUxNR1dsWnBjeUtTN3lIWFZmZ2dtenRkZXVTbnFDR0VleDVGZVhyY0JiTFY5ejc3TEo2Q3dBdnMzRTd2T2lZOERxekV6SnQwOGo0SHlfMl9HVE0zemRsRGJiSVJ4VEVSVkFWYThyb2t2Y2NKRmlfNEN0aFNQNlpvNmlmZHNVRmsxclJmc3RNYmNkaU5DSlhyNUVBVGtacHBRQ2gzY3VxZFo1alh1aVJSVk5vdE5SWmhOX21TbDJzZmNSTklUeWRsTkNmLUpMUXN6OTJm?oc=5",
+          "pubDate": "2026-12-15T04:40:10.000Z",
           "snippet": null
         },
         {
-          "title": "CCE advierte sobre nuevo arancel de EU a México; \"pondrá en riesgo empleos y subirán precios\"",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRHRCSTdjU0VWV0hlcG1IVzB1bmlOdWJ4MkR4b1dpUTdnRGF3UEgxUXctUC02ZVZtWHlCQ0FiTzQ5ajByNFV4WGphR1dHenlhRnVUVUFLQ0YwVC1Yb0RnLVpKeko2d040MlpndzJCRHdtS2NNN0oxTlU0aGRvNVRqUEFHSkpsUGZnQVNvZlVTRnpaT3V2SzE2Z1ZPbHN1dGh1aElmTWtNUlBxcFUyZ3RHNnFqSVJjWlU3WlRoeE1OWk16bmF1VUsxNmZB?oc=5",
-          "pubDate": "2026-12-14T01:14:43.000Z",
+          "title": "Educación de Chiapas emite extrañamiento a dos escuelas por acercamiento de organización israelí",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdW1ndXg2UkVyaWVVZWdQOEZNNnlDQ2hxTUNqbHJ2LTJjeHl2RFhQNmxWNlAtSHhrN0h1bXNPbDNhbUhoTzRFMjZyUTZ0ZmhxYm4wTjBNRnhhSDZVVnpld0NjZTFhb0UxWGJVUWtZZUxwTzJnMVhGVTRjRzRobHAtbkV3QUJnS19BNU14eW5DTkZya1dhejFld0lVUVRHangzemR6Y0d0OF9la2F6R2x1Nm1qS2dWOEo2VFA5N25OLVFMOHRTbDBvVlZJOWpBUFBEelpkaEkzTHNlT2NlVnVrLXBQTVZHenA0OElTVHlLNVnSAYQCQVVfeXFMTWxrRlNzSHBoNUlORmEwSmFFTFlPR2VDdURObkw3M2dLSFI5UXJMbFdLREJjaGhJN25iLV9OZWdDSFFFM1NmTFliX2FMLUVrMlZBWFZMeHZublB2TkU3OE9XZFliUHJzdVBLbG1SeTF6VFJidkNlbm1tS0xjTEU1dnduRmdxR3FyUmM4REFWTzBDd09obGR2bm1IaGNNWm1oVUFmNndQQkFLazlHU3Y2Qmc2dG5yNm9SZEhWMlBWT2hXTGZyMHNIQktsTVdGYkVTQVR2RjdrbjhMTGZIVzFCaW1iSDYyblRrUWJMeUlkWjYtNEZfcjA2R01FVGtsWV9JdEJ5WVc?oc=5",
+          "pubDate": "2026-12-15T03:54:50.000Z",
           "snippet": null
         },
         {
-          "title": "Sheinbaum asegura que siguen las conversaciones con EU sobre acuerdo comercial; descarta estancamiento",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeWZEYlFQTFNMNUZGdnp1N0hVempta2dzdzRfeDNtSE8tX2ZmWUVleUppZnNabFluY05wQW44SnhqMVduWGx5UzVuS01ydGFiYzFsdjg0eFh6bE1JTlhVVFlSVnR0TC1MelZlTk1uYlZkRkkzS3ZTSFU4bXc4dnRJNEQ4V3NYanZJejhPblZTMHdmZUtuMF8tMGI2cnRkdlN6Qk9OX0ZvZ0VTNi11Q3QxZldub2N3R2RoZ2JRNWtORXR3UTFFQ2Z1MFpVVzNUOGJRVlN4Rnpacw?oc=5",
-          "pubDate": "2026-12-14T00:19:13.000Z",
+          "title": "Tribunal de Justicia Administrativa de CDMX presenta plataforma para juicios digitales",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTmpWSlBuYU9INlRELVF1Vm9fNkZOWWhPRDg2X2p3VjFZZ2xlNXpCSFl4SkpmX2NPQ0h1NkE5ZTVDT3V3aUZwM3djaGJ2YUw2SGxRNmtmaXJ5MWVuamFFaWlINnRSNW0zQlFOVzRTdUw5ZGprd3pkMmpObnh2bzJfVjdtWVA4bW9NSG1CRDhTWWVjS1c5Y0dMZDRVdHhKSXAtU3VFYWw0TGVDLXBGR1NzZUZlUGtpVUlvWU5QWENrSk56Szlaa0lCTE1hNmROZ2lybkdrRngzTnQtRWxaYWJVMlM0QWdwM0ZXNm93ZlVHNWhKSGvSAYcCQVVfeXFMTktGQ25jR05fcGxVLVNQd0VEbEw5V2t5LVVBSms0SU5xd3ZsX2xuX2t6Zm5kRHgwekdDaE1Lb01vcUNxR2huUkdKbmM5dGU1MFAxRmhNUmFhaTA3dzR0UVFpc200TDd0U21UOEkycTh2ZXBCOXpjQjg4MFNYZXk0ZDVobHVfMUNvblpKN3hOWVVNNDQ3SGdKUUlIRksydzlJeHFvcTlkdm1RVW0zRXRVZHhfSkI2LWhCZFdrZlgzZU1renJieGxhbkVtX0ZoYUR3RnYzM3BVbl9ZWDBmeVpQcFU5NkY2Z2JQRWhudG1UemVVenBVcjRxdUZmVmxnUTg4RVJMQVJ3Qms?oc=5",
+          "pubDate": "2026-12-15T03:14:15.000Z",
           "snippet": null
         }
       ]
@@ -59,21 +66,21 @@
       "color": "peach",
       "items": [
         {
-          "title": "El Comercio por dentro: así es recorrer uno de los edificios más emblemáticos de Lima",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOWZOSFUyelVJYTVwRXkwVEJmRjg4NzZJNV9uSmZteUVaMDlMVHQwSzZJeUZpYlNoeU1YMFRPOEVQamJ1Z2hpVmZvd2pMMmlTcHpDSDd4NW5CSHg2Ni0zcnNPUHhBMmpjTjRwdXd0SEhVeC1ScHBqelVCX3EtcnVKZl9FVklGWTJVcWJFLXNBdXJFRklXYmNVSy1EMDZkYUFMRDNOMEV1Q0FpRGJoa29ia3B5bVJNM0RjeUEyQmd3SjZKNzhIM1ln0gHbAUFVX3lxTE5uSC1ZdzdGaG1VdXFjTkdJdmlsdG1wQ3U0OVB2UFNXc0FJWHJXR01QbkZQV0FwMlViMWdVNzZNODRtNzdESElSdC1oSEZYdVZUTjBKYVM4UlJYbC1YSjBHbWhOcTVkeExHOWFfeU5RbWNZQ092ZlU4YkZUb3pVcXVjMDRtYUZ3Q2dWVEhWRERzek5XaThnRE5kSlBuNVB1c05NUzhMaHpBNVBKVnIycUIyX210b3FHcXZ0d0w4b2NTd0hlSzVFUS15UDJVdDJMamNjT0R6ckxEa2RIWQ?oc=5",
-          "pubDate": "2026-12-14T05:39:20.000Z",
+          "title": "Observatorio de precios de alimentos: consulta cuánto cuesta hoy la canasta básica en Lima",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTndEcGFWUDNpbWh2SXNRb2ZRY3lNVFg1RVp1R2phUnFzUms0TWc1ZTB5bmktMUh2NDVtRzI4OGR2RlZYZko5eFNOd1diT2swZW9aYmFiemFYajE0ajBrQ29DUW55LUkwdlNoRDFxbU1VeVgyeHBZcWktRzkxRFdyS0JranFfMW1SNVplelJBVlBkWXB6bmRLZHhXRkhvVHRjZDM2VGNmUW5LTXNGX2xNODVPaVVYZmVvSmpFd1lrWGlxY3dPU21Kc2RCTktialU?oc=5",
+          "pubDate": "2026-12-15T05:23:00.000Z",
           "snippet": null
         },
         {
-          "title": "Una caricatura falaz de Vargas Llosa: nuestra reseña de la esperada biografía del nobel escrita por Gerald Martin",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQlJwTThtVDM1LVVpakk0T0l6MW9JOHNReUUwVmhVMC1oTHBHcUpzSXBsWDNNRHpqbkVJWmdtQ0lWMzBGRGEyVWFBazl3aHpuZ0pVVUFYQnNPa2hFOGRBdjY3djhZdXRObmVKQUswejJOVndTVXZHVnA0dnh1eXQzMjM4Y1Bzenh5cGgzeU1aMlR1Sjhicnl4eENYeGYyd3l3S2p1UFJaS1NlbkVBdV9nREZ5MG5JUW1TSFVNOVcydjdITzdsSDYzMGc4aDF1VlV2dnVCd2NUSWlSZVh2N2R5UnJHV05icGQz0gH8AUFVX3lxTE5XM2lIX1hmLVFhZFB2QmNWUU5xWTJzU1I4MTJpUkw1aklWNkk2eUdIdEZ2dkJoXzBEUmxjR0ZvWWdGbWhLaHJtTWFjX0RkZmlGNHBkTHM1SGpxVm1rY0MydXZwdEtCeXVITEdya2RmY3VudnpaSm1hdFk0UEs3R2NjaGVmMlhhSmZGZnJuc2tXRmNWZGw0WmowdTJ6M3NIRTZIQW1nZmx5WDJHajhBRUI4Wlh6RzF6Z25Ndnk3QUNUTGFMWldSRW1uajY0aVNoS2w0Sk5Jc056WDJmbjBFY2ZBRjZsM1lZZjZvSlBELVpycUkzRDlDVHdQbXF0Tw?oc=5",
-          "pubDate": "2026-12-13T23:25:00.000Z",
+          "title": "Navidad responsable: Serfor exhorta a evitar el musgo silvestre en los nacimientos para cuidar los bosques",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPY0ZsWmVBOUFwcTJ6aGY4c1p2SVNDNHdrNmFMaVF5VG90d2dGS1hGRl9raTZaNC1TTjFFMm5yZnE0UFgyWjkyODB3cDgzNnFIVUJHOFd5LU1Ec2pta19HMzc0S0RjMmpiSllwLTMxN0tab2JpSGYxOFVSbXN6bXVFclBvRkhYSlZ4MFZGQjh6bUhBaDJxTEJZQnR1ZHd3a0JEOTRqZG9CRi04ZmhSbklCWXB0aFBkNWJiSlR4amtlTXg0VENnUzBQSFgzLTF2QWFwZGQ5ZHZaSFFjSzRMOVlqTmVpRWZ5R2dkdUEyU0RwWdIBgwJBVV95cUxOYzBnX2Y4dktBNGh0S1Z3eVc5eTJ1ck15NTBibVNlWEdod1lLdVlLS0JGVHd1WjBLMGw3bWpfa3FBZEFOdUs0bW5BQkw3U0JUWEZRUjZoWHZlMUZRWklhbFE1OTBiY3llVkZiV0V6ZjNhckF6SkFtQ1JacEIyc09CS240dGJ3TWVSLUg5NXJ0VmlKM2gweE9IMzA2d2dRSmQ2UEp0cmp6LVlSUmFxSThiQ1kyeHUwc3VJTWlsVVBVTlYxOUVmdmRMSWxZYm9Val9qbU03TkF4LUlxLWdLdzdFVzJuNFRaakxucVY2TlNmakZkazFSMVZkZ0FmU0k3TnItOXVj?oc=5",
+          "pubDate": "2026-12-15T05:02:19.000Z",
           "snippet": null
         },
         {
-          "title": "¿Era roja? Cabezazo de Castillo a Calcaterra terminó solo en llamado de atención para los dos | VIDEO",
-          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOY2w2dU5qU0tHOC1IRl94VjVWeE82U08yOEhFSFM3RkNHUFZFTEtFWG9OamZ4VjFzVkpLNkFvbHAxY1hXRmllbDlNeFVvS25qUjhQS0FBdWxFc1JwZTVYei1kN3V0NEd6TmEzX0hlS3JQSVZPTlVmbWxlaVFTa0VBZm94VzNvR2cyall0RkY3ank5STF3TkRqNDVEZG5YNXJ6S1RkNzV4NTJISUY2ZVBmM0MwQUJtdE5UQUpwUWNqcEZWNVdsa0VWLTR6Rk5HWUtOUjh2Yzd3aVhBcUYtakkzVmZEZlRQQk1wenBuZnFvcFJtVVZkLTI5TGZWMC1CbTJJbm8zMlRDb1RxMEg0RmRGX3BsSk1GeHdRanhKWWVzUVNZQVR0azNV0gG7AkFVX3lxTE1BTDdVSlpBc0NBVjZNT2Z0aE5DUXBwYXV3MDRaeDloZlk5bWRfMXpSN0Z2eGVkYTQxTU5pVy1xZ182dUpHY3BpOW9VcWlVRk5jLXVSREFyRm9zSnJDSWVzbjJoSTF6clQ5T0hrMHBsLURMYkE0M0Zsd29UUEtMQ3BRNjJJRFBNMjNla0RQOWpQSkZrSWdpc2U5b0hEc1dYZ3BjdWw5b3BjdGZvQTlTWjRvNTNkQmZ6TXlGZk1tRTZhOEIxZU1PUkNMaXRodHJBVFBqRnpqcXNIOXJ3U2hNSXkyMllCRWpkbml2OWx1Y29YdktjTjZCbHRPdkxhYXVNcWF6X2ktcUkwSUUtQ0Z6LXJfcG9mQ1FubjlHT2RrNUJ6QU54YmFlV3VOcDRjYXc0SUZHRWFNVldCZGpmbw?oc=5",
-          "pubDate": "2026-12-13T23:00:31.000Z",
+          "title": "Efemérides del 15 de diciembre: ¿Qué pasó en el mundo un día como hoy?",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQTHpWck1RTUtmdnljS2ZuOGFoWjh2bUdIZXZ3Y3JUSDFlbVZVREJicGRUSmcxV1VISzFkVndKZWRpUE1ZWnV4RG1OMmVTbmhNMUFZMWk3YzZpLVp4QzBvX0JwMVR1Z3BTZ0oyWk8tWnpMRWowZFU4YmpKaHZnY292MlJhXzRsRnE2MWRCM2RUdGdERm14V3lmQmZaa1ZQcFFPdnlzc2M1OU5PbDhNTFVpdHZLOGJ0ODlzZUpLY0g1Q291WUtLM3JTSmlsVlo4Skh1Xzl4QkRQQTZRWUo4bElFdkNoSTl3N1AwWUZncENGbGhXYXN1djFQS08zcmgxa2120gGUAkFVX3lxTFBPQWllekN2SlB5Z1JSTk90S2twSzN0QjNWWTF0WWQ4RTlnQ2lITU1PYWhGSVRDR3M1S05vc1IwaW45aEwxNHdfT3RPOUpkT2pYdHJIdjlPUHNPWHloeDNzM21saXRGai01NGVXa09zOE1YdWNianNIcTBEV2xIYVpDY05pdkppZktMZ21DektpTnZVaU1vZW5YRW5za2FqMENRLWluZDJVdGNyUnlXbW1yUWFub01iaF9yVHFLTlFsc3dyTENIVDYzU1AwcC05cTVfZ2gtc2tLQkNkTGtEZmYwV21DV2wzbTd0TXNiemwtRmZ6VFJ5eWxFWnh3ZnNjbVRTLWNVTTAwTVBLcUNubk94VWZISQ?oc=5",
+          "pubDate": "2026-12-15T04:33:36.000Z",
           "snippet": null
         }
       ]
@@ -83,21 +90,21 @@
       "color": "blue",
       "items": [
         {
-          "title": "Kuwait activa sus defensas aéreas ante amenazas de drones y atribuye explosiones a interceptaciones",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN0Zwd2FSZkRCSDJINmhSQTBEWmphTVpDQl9rWW9BRkk1NEI0VklNYXU0VnpQS2dhSjBucFZsU2RjeVNmcmlPNmdPWi14aFJ4RVZPSDV6TzBsZU9HYm1xdEVJNHFiWV9wcGszT3h4TWJ2ZHl3N01wSHIzcUFRRzlnb0xMWFVkMlFXT3ozT3pOY29ucmFEWXQ3MXhoZVJXN1dYMXRFREcwb3FLT1I2dGJkX3l0RktwYl9pX0ZnZFVQWDRvTjlkZzFnNWNwTnJNb1BLQjJOemVCZ9IB-AFBVV95cUxNSTE4cjFSYXRWbUFjOFVrSGVmUGdjYVFZYkxUTmdSRTkxOEJ6cU9lQ0VWZmdseTVxQVNpczRhaGJIRVFpRmdRSVhfVFFnb1ozMG1hY0JheXVkN2lTbHVjU29vcTZPZkU1ZkpsZ09SNGk5SFJmMkljbW1jd0ZoejNpY0lwNFBRSUVOWXdmNUpCRVZiOERxcjQ4V3AzZmpJT2ljMnItMGxsTmFDM1NTTHBMNl9qbXNic2RtVVowaHRqMWY4ZHNWNkV2NGdPWjJJNHBVRkM0NFRXQWNkSTdtR2xZOEhKdFJxV2RLbThjUzhhS1JxR3R3UTVPaA?oc=5",
-          "pubDate": "2026-12-14T03:32:53.000Z",
+          "title": "Bochorno en el final: la cuestionada actitud de Asta-Buruaga y su escandalosa pelea con los hinchas",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOc2x3S096R3Z3bWJRcUNXVDhoVmJLT0djV0ZhcUY5dWQ2OGp2U1I4Q21NblFCbGtId1N0VjVnLW5IUGRNcTI3by1UWDFHbjlCaWJXbjlPQVdEczlfWjlTbmxVOG1wNlJmUFNQb3VsV1NzN2VpdldNVnhFaHZ6eUhuX2l4RUE0RVFNOEZKUjl5M0ZIV0xwZWtTeEdiak9wU1Zkc0tNSGtxX196emxVMUZzMVVMZ091MXNLR29FMjF1TzQ4MDBVRUMzaDhuMDhBQjVmTWJsS3huM2pOUFlweWFN0gGAAkFVX3lxTE1Md3hYR0RvQWJma0paT0tMbVg4a0NlMUZWOWVmUjRoei1BREFVV25hcHlpSnd4cEJHRGlyZ0R6VnFhV2lkZ3lTcldSQU1oVFFIU2JKSGlOYzkxcWllZ2lLZHZCUGd2Ynh6cnpncVhnSlpRcWVZNmZUSWJ0WG42M1FHWlZHV0xVRGw4NWNrdmg4Vmo3YkM1MjVzV2ZBaHNVMHNJTHotT19SR0dndVpzLXM5eXM0NVRJaTNQcnRZYWxtb0NXTHFLUUYtaERGOHdLaUlRY3hiWnVQekNjYmdiSDZibTJyVV9LQk0wS2pIMF9RRnlCcllKSEdmMEplcWJxNkg?oc=5",
+          "pubDate": "2026-12-15T02:43:00.000Z",
           "snippet": null
         },
         {
-          "title": "Caso Maximiliano Rosas: abogada de la familia solicitará presidio perpetuo calificado para los tres imputados",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRkZESEdBeDhPY09XUFhDMEZPSDJ4QVhtbFRIWHdTYjd2cnloazJxdjQ4T0Ruazk1SGdneWZ6aV9BLXBKSmVsN0xUM1IxOEc3SmxpX21uWTUyRVV4M1pZOXAzTWxOSDZMbERKeWNUMVFvY3c3d1hzcGt6cHNlNnR3ajVndmItbEpWZjhzTUFrVGZTM2cxR3UzcUNJSEVkSkFxUHl0ZkFlRkIza1ZvcWNidW9BVnBQZGVRWmJhaEdVb1cyMm9IV0p2eGIwb3RSd002N2VTT0RHMUJyVTY2SDNqTy1JVWhIWnfSAYgCQVVfeXFMT2wxOXpQQ3F6N0c5ZGhGWG1sU0tKMElMQ09pYmdtckxPeEcwZDJ6VHdicUNRVjJORGpNUnVZNWVOeTltc2s0Z1oybUV4Zlh4UHg4X3htWktfM214QlgwSUJDNmY4V0cwNkMzYWVHVFNnd0RjeHpIYjNwWXd6Q2JSWEZheHZOSGtVdXpnNU51OTV2bWRHMjRQMi02Ty1Ic1VPQ3YxVU56WFk4d2MyMlE4X3hCNnQwd0ZWaHNVTUhsZTY2Q1h2TlJ2azFYNVNQcjdiNWtBQmFjS2xTVkFQUHdmc1RSbGFja0JqdFIwdWpGb2tvN25qZDZNbmhnRjNiZVU2d0pZSFF4bWJG?oc=5",
-          "pubDate": "2026-12-13T21:17:23.000Z",
+          "title": "Caso Firmas: Juan Luis Castro renuncia a la jefatura del comité de senadores del PS-PPD-PL",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTGZkVXFlR0VGNExZamV4T0JqWG9Cbi1vTjEtNy00Skw1bGNUb2xFeGFPTmh3bmRFZ1BTQWpCdjROaUF0Q01uU3JoVk1FWHJHU0o4R1hZRHBQQjhxcFpZUUkxZnlWc056MElhYnk2Yl9fMXdpNEJrcF9hREd1bVlERy1yTGZXemJMV3JPcUkzWGVTaXFiQ3NWQktHVG9YWXAtRlY3U3N6VGRzaFBNWEU0QmdZTTB3dFUtay14czQzLW8xWWxuMUtnYVdsekVkd9IB7wFBVV95cUxORTRycnZpQjR2UHZORGoxbkphMWJyTWtZSmhicGc1c09tWXMtZlhrTUFMTXdvc3IzRHBTS0Yxa2FqN25xeXFxdUhnR1Z1eFdnWW13R3lfYWdBd0plSHhOZFhFR1lmNERHWkdJbkEzYXdEYWdBTXZqQU1vMkNiOHZXOHZJV0lFbUV4eDFfZGcxRUlzWW1QN0xmV2tyTVdpNnRZRmxYSVJERERxOEFXcm9ldVlaRWhWNnFhaVRfN0JDN242ZzNuY0lxM0hSTzhPOXNKS0lTZ0tKdVZJeVp0c0tRZVA3M3V6Y3VRUDZFSENtWQ?oc=5",
+          "pubDate": "2026-12-15T01:12:04.000Z",
           "snippet": null
         },
         {
-          "title": "Qué reveló el examen de ADN que le hicieron a la Sábana Santa de Turín",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcWFwUzVLd3hERzBNUzhuNTNwcFhfaTFmbkNzaXU4LUZoTXlXSjY2cEpBQlFKV0Z0ZWt5d2NOTGdaaEdackdfSUlHTm5EMU9tMHMwRVZfNWQ4X3JaTk4tSmxXSm5mam9ERlVHbFhOU0lfUHBjOGVNUF9yVWZGQ2RyWFpJaEZpdWVJQVRoRmtuRmphV1lNSU1JeS1GMks2MGZrOUZsbEVCdHdkVzIyQUgtanNhem01ODTSAdgBQVVfeXFMTTV1ZVVtTUlYS1ljZzNiaklZYVBFY0gwN3M0ZklmQUtWMmNwNzh5V0pXeXc3Z1d2Z2VtVmdsTkVyWVVxN0ROU01Od3Jub3RNb2FoQ0JmMG5ibGdLTm1teXRheHdTcTdYa2xTbHBOcGVaQXpfcUU0bnNnRjZzTTB6NkZVeXd0T3UwbHgydFJMOEJnYjlEQ2s3bEVSRV9zV1NEQWZ5dHhRNHVEbGxNcldBbkRYUVZ6X2xKTFNiVE96aDhGNmZOTlQwUFllODV5cXpITjgtXzBrT3ZQ?oc=5",
-          "pubDate": "2026-12-13T12:01:00.000Z",
+          "title": "SMA alista resolución de pesquisa contra Anglo American y alcaldes sondean a un exministro para tomar acciones legales",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQUZ5MVpMMWVFRnB1LXlIQ0ZZcE5XeWwtT1BZTHNIRDFqcmQxMlY2WkdJMDBIOWs5X1pSb3htckYyYXRDb1ZaTWtVRURzbXRjRUEzZUt6LVZTVkxQYWpQbUhCTU9TZ0E5YkRkaDJlcGRfMDl6bVRQWnpYOWdBZk1PODYtSkx1MnpWQ1VfSTMwaUV5MUpZeU1wc05DZ1FGUU9wR2YwMy1aNFJTeDhqQi0tZzJCVzFmTXlMUDBMU0h6RmdqTWdtc1Y4cFVHaHFFd19naERTYTRxRVRnWWE1b29tY19qVUtoS01RbUdFT1RzR2JPNWRs0gGWAkFVX3lxTE50cWtwdG1zZk11QmtvSHpUNTM0WEVVdGowUEZxVFRFZ1ZFSWNBQk9fUmlHUnJkR2xLUjdrdnFQc1BtaUN3ME1xTGdXd3lMZ3IyRVBCM0VFV3R6dEwtVTQwQUVfWENrTlpqcHpudU5teDRUNHgyM3FmeFpmTkQ0U1dtUzZXTG1IQVg0ZUh0a2xTcFgtU2NqOTM4a0JWREkyaWlaay0weXAtbmloRUhxTU5uRTNNeHd3UDZDWE5fMW9rUEpDQ2NQdzNpT1Z2MEtaX0VJU3pvTmpxem9RWExwUzVQOGxqWUNpQ1pmeXcyd3BydHdTTTNBTDJYWHFfcEQ3TlAyakxDc3lVSmJfWDU5TS0xTjdmdzFn?oc=5",
+          "pubDate": "2026-12-14T23:52:33.000Z",
           "snippet": null
         }
       ]
@@ -107,21 +114,21 @@
       "color": "yellow",
       "items": [
         {
-          "title": "Las clases en la Costa terminarán el 8 de enero y no el 24 de febrero de 2027",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcmwzTzNFTjBNM1JXSmxBb3A5cTYya2x1dXppcmdTWjFoSHlsWm9ibHhjQlRXLVZ6WTJ1blAwV2s4cFUyV1BkYnpoWDlpV3A4X0FneTdGazhYRkhoR1VVYlZCYXRKU2pmRlJyRGo5bTBaYk9Hb3R3WndoZndjVldoRlJST28wUEJHX3RZOTVYSDhZdHJTelE?oc=5",
-          "pubDate": "2026-12-14T03:20:05.000Z",
+          "title": "47% de la distribución del agua potable se restableció en Quito, dice el Municipio",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdFh4bnZZcHNSNXZJOVc3MDNKcVpiOUhDcVJwVVFTMENWN0NBa19MYS1iWlFjOFhXMWQ4QzNaM0g5VFhRWTU5ZlNYWmxmakJPVHFFWlVTTHFoQlhRLVJERzRiSDY1RjhpdTVtd0k0Q2FrQXBtMXpZUmRaM2tXanEyTUpvT3I4Z2FRU2tGSnJnS3ZpMDNpUVdWUUlIRUJFYWx0blZJa2MwMGdNdw?oc=5",
+          "pubDate": "2026-12-15T02:17:43.000Z",
           "snippet": null
         },
         {
-          "title": "Real Madrid golea con Mbappé y Mourinho supera a Guardiola",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQODllRHJfUkZFNm9wdXpfdUVKRGFJd2RCUmg4NEUwLWJiR1lidTljcXFhOFZMSC1MYS02cVpsMXZFWkZLN1owTTVKcHBTUHA0R0JITVVWQm93MUFmWmpvaE4tZ2wyMHl3WGpEdWE3SWJSaXJiR09mS1NTZ3VQY25oMlh2LWRQRkN5b21Xa0FJUQ?oc=5",
-          "pubDate": "2026-12-14T00:40:41.000Z",
+          "title": "Richard Carapaz lanza invitación y el Tour Colombia le da la bienvenida",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3JkYkxsVWlvN2ZFdVlWMF9yT1FSWG00TWlXXzhnLTV5Vl9DYWdLaG4yNm1zbjJJMWwySExDYW5JaGNyU1R2OTluQ3pHbFNYdVl3Tk82ZUxraGxNQUp2VFFqMnlfS1B2V0JNZXFqM3htQkkyOWtEU0pyTDBPc2xHcUJEbEZpbGw1eVRnRFVyUWlpWHM5d2NDb3g3UQ?oc=5",
+          "pubDate": "2026-12-15T01:57:25.000Z",
           "snippet": null
         },
         {
-          "title": "Cortes de agua en Quito agotan los botellones en supermercados tras tres días",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd21Ianl6dHpHeXJXOWZvTG1QQXhTRzFuSy1lNnhySV9URkh2bTRCMkJDYXlvTDFOQnVXTGdHeXVlaDBzNFp6RklPSllzTXpOOXRGRWs5bldaNG1YSk1TRnR6Z2tUSFdiOXNfa3pxWG03UUtSTGxQWWtXbXQ1OWRfNkNRRzNDeUR2VmRETWlkUkFmc0hzTnJkemxpZDg2UnFzb2NuUDJSZmpVQlA3dUROWlJLTWFLQQ?oc=5",
-          "pubDate": "2026-12-13T15:12:23.000Z",
+          "title": "Inamhi pronostica lluvias en 24 provincias de Ecuador para este martes 15 de diciembre",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR28wSUo3SG9QbER4R1prX3ZaOEJqd0FxOFY4bDRzVHM3dU1uWC1uUDFnaGh5dUw2d2NNbDlsRGdtRGtCSE5wT1BxUmZjMW02bTlEVEgzTnU3cjZlN3RNMW9SZ05neDdvYlhFWVFUcDA3S2ZwYmN4Tk1tT0JSdTlvNGJTNFA5YkxqdU9kR1lNdWhuaVEyTDduSnE1elJ3ZjNaYzQ1VUhaWkgtU3I5Ykh0Y3pZdTI?oc=5",
+          "pubDate": "2026-12-15T01:30:31.000Z",
           "snippet": null
         }
       ]
@@ -131,21 +138,21 @@
       "color": "mint",
       "items": [
         {
-          "title": "Impacto del temporal: Economista cuestiona la ausencia de política fiscal para financiar desastres",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZGtNd01EV2lrRnBIZ0VVV2N4LXZ0aEMzcUVOT2VkSFczUnJ6VDV4Sy1Gb3FKM2dUTWwycUFCRlRmNHBxQlpCenROdE9ERVFRWFZyZkdUNXR1VnZjUzdPeGNIWDVpTEEwejRZRjNpN2FyallpT0xjbGdraXVMbFJ0dTNnMFJQRXR6SnIzTkRLSngtLWhMNnFsN1NRcEZRbHRSNWUyWmhxVVpENVNlbXFMZWUyVEZwbjNyeng0cUFuSEdHZW5JMHVlZkJTZjY1QkxlbWVmNFUtd08?oc=5",
-          "pubDate": "2026-12-14T09:00:00.000Z",
+          "title": "Muestra en Museo de la Emigración Japonesa al Exterior de JICA - Sociales",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNXdjWVoxSFE0UGduRmE4WjFBbnBxYXRfTTBGTlNJMjZjS01BaFZxWDBIdk5QU0htM2F6Y3F1VFFZekM5RzRacXRvWHgxTzBHR2l2eE9Td3JGaEN0V3RPeG9UeVhhMDV3SFBNRWZOcU5PRkdCTU95VnpMckdfaWFwUGVlbHV6TnE2OHlCcG14RDJSaTFnU1JwQV9DZmZMWnlZNHlvWm5pWlBmUQ?oc=5",
+          "pubDate": "2026-12-15T04:00:00.000Z",
           "snippet": null
         },
         {
-          "title": "Paraguay 2027: sepa qué factor podría más que triplicar el riesgo de una contracción económica",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRFF4M1BSNmJYUTRZczk0Nkp1U0hLM3U5QmFWY1RnMDVEOGJhLWNzbS01M3BaOTVxV2g2dFFWMk92YlhfRFFMaUY1QnVjb0I0OFl5ZkI4NzFOOFRsT1VmVVE4VENXRHlCNk81NXk4YkViLUh2SUtNMUdEWHVySERHSi11S0N3LWRMNTBUbnhMWlhNLVFyZWdOVUxweE90V0FHWFEzMW5aTUxqajkwdTlJZnlacVFIenRObl9LUzlNVEVhSW8xR1RkclZFeldzNm1BVkVZ?oc=5",
-          "pubDate": "2026-12-14T09:00:00.000Z",
+          "title": "La plataforma Spotify y las diferencias de su tarifa, según el poder adquisitivo - Economía",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSHhEQnpUc3A5Zkxyd3djcnhGZDJGMmZJWUNvTVlFb1pfU1RhdTRvWmVjZllkZ2diWGRzb1lJaGJNdlBpVE51eVpsdE5Wc0JDRm9NZVZ2bWppbjU1UDlrbzBYNlhnekNvWEhjaXdiSllpbVA2UTAyS2ZBZy1fb043cUlBRF9pU1d0NFFZejBjWTlhaURXeWp4a084UDJpd1lkZXdkeWp4OE53aWJhSVNRNGZVNzZaMFZSNlBBY1hfQ1k?oc=5",
+          "pubDate": "2026-12-15T04:00:00.000Z",
           "snippet": null
         },
         {
-          "title": "La oscuridad que no depende de un interruptor - Editorial",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVXZORkFod1dIX2hFZnpVZ2RyN2ZVMTFKVkNtdXhjRXdFU3hhSjFJbDA3Mm9hdFY5WTZhbVNyclVPYVFpQTBrdGFTTGllOHlCeVVpdGxTRnBlTGhsc19xekp2RUlCVVZiM282bk82MmtGSWZqcVBWZjVjLTBsN0lIbmkxMnMyYWtkNUJvLXFkM0tXZWk1cG55anBfYWZmZDNDZjd6bDNZTUNBdw?oc=5",
-          "pubDate": "2026-12-14T04:00:00.000Z",
+          "title": "AUDIO: Fenómeno “El Niño” presente en toda la región - Ancho Perfil",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX25kM1dIUkFaOVlwUDdVcWhDbWxLMjhfdzFMNWczZTFWNGJtcXduLUlxMGdGek9NNHFLaGVyMzgyMG1yQnpsVmZ3dGJBOTIxSTd5eXl3V1N0YjdpV2VUSnNmY1NLNnBBMHZBQUZHMWE2S1RVYTM3ZEhxTXhqY3JRTTNCRnEyc0FNMktFNHZidWNxLThXd01leXllYTNVdUZaazlmanhn?oc=5",
+          "pubDate": "2026-12-15T00:56:00.000Z",
           "snippet": null
         }
       ]
@@ -155,21 +162,21 @@
       "color": "slate",
       "items": [
         {
-          "title": "El Atlético Bucaramanga de Peirano le ganó 2-0 al Independiente Santa Fe de Repetto en la primera final colombiana",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdnMyMDBVUDU2N0NPdjNiSzJyNXhXcmxrSEhOWnQ4SThNeFR2dVIzWi10OUtmQTYzV1pSLTVhd3lXTDVCdWJ0X1JLM2k0YVYtOHB3TWItTHJkRl9SUEJxM0hHdU16SkxkRk01amh6SXllSDl0cW45cy1DNWpNOW8wLXd3S2cxTEg0bkVtQVotR29qaUwxVnExc3REQVFPVUkzdEVEUmp4Ulo1TmhhOEZSeWJfMHBURVNCN0ptZXlIX0U4U1lGWWNIRlUyOEdfbUEwREhqZXF0UkRYaFY1anpqeFNPbVRXdGZXQ2Fr?oc=5",
-          "pubDate": "2026-12-14T01:52:35.000Z",
+          "title": "Juicio a Cendoya: Aramendía defendió denuncia; defensa cuestionó filtraciones y posibles móviles políticos",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNXy1CTzdRUDBHUVVMUGFZdUZlWUxOVm5GYTBYU1dtMXg4bWpqU0tfalI4U3Uxa3A2b3IwcVo0UjRlS0lublBFSzJlNzBNal9jRUo1UDJpeVRXMGNnQ1JpbW1FN1FjOWo4LU1DMzJaWlVibWFkRDFJV0J3RjVlLWhWLWVqZUNzX21VTk5HajlkRDdQU3djY2VRQTUwMUNNNzMwZnZSUzhQYzRFVklXdXM4TzBKV29kU3U4S1Uwa2RwUHoyMjhRUHFQYzJLX1Z0dW9JMUt3blc0QklQQU5XRFBJYk43YlNUWS1k?oc=5",
+          "pubDate": "2026-12-15T00:40:28.000Z",
           "snippet": null
         },
         {
-          "title": "Agenda Deportiva del 14 de diciembre de 2026",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWm16dWZyWEp0TDlOY0ZiT3VSLVBFWlRpdUdqaTk5QTRNME96MWszbWNoTUV4MEc3Y2Y4RWgwN0ZWcW1oZlZqRDZUeFRMNEFOM1cxeGNyQUFjd2lBV3hiQ0I4VktMSzRoM2VrbWNKRWxyRDRxNDZaVUJfd20tbDJVM1RIcktHeE9LM0xjbmhR?oc=5",
-          "pubDate": "2026-12-13T23:48:10.000Z",
+          "title": "Delcy Rodríguez anunció el indulto \"más grande de la historia\" en Venezuela: beneficiará a más de 1.000 personas",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYTZpLUVVQkRvZ1VfWjNzdjlnS1duaHMyazY5N08tb0dBaElmcUtKb1BIUjU1Tk1mN3JrOG1tVVQtSFFUUHlVOFZ2SGtNVVBWRk0wR0QxRmp1czNPNElQMWJMcXpwYnB5YmlRTjhtZ3gzRVJqTDY4dkctV0tkUFl2VnRfb19uSV9EWVViUTZwOUdyakN4czY3NVAwb3NiWWkxT0tsaUVlNEFma1Jad3F2NlhONjFweE5aUEh3NnAxWDViQ3BqWTFKRFlEZnFubGM2dXVMTkZrUWw?oc=5",
+          "pubDate": "2026-12-14T23:47:41.000Z",
           "snippet": null
         },
         {
-          "title": "\"Los vamos a agarrar a todos\": comando policial se reunió tras el doble homicidio en Joaquín Suárez",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWi1TbFpmQlB3anBBb0E4Z3l2ZU9QeTVLa2RZTEFsT05DVEtmaTJMaXlVVUo4bkdPQkJqUnBUaEtKM0hwS19JaU5GZ3NyZHh1YmRaakpOSGd5dEF1blh0TkdvUHNTNE1Qdm9DUVdLTmM2WHZuSnhuV1VLemxRVHFHRUdOTlN5S3FPMnZHMmZVQTdkam1jYUNCQW5UN01XZk1SQUpkVXFMd2JBTnV2ajFCZWVOWnUxMFp1NFowWVVPUUd2ajR2RGlfanpXcDRsTUxuUVB5MTBLT1pNazQ?oc=5",
-          "pubDate": "2026-12-13T22:24:40.000Z",
+          "title": "Elecciones en Peñarol: mayoría de votos observados fueron para Evaristo, pero se confirmó victoria de Solomita",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVWhTU2RuUXdLWVZzUEFETjN6a3lDZTRsTnhlWFJlSnJ6OHNIdWdRMlNTaFdoRFRzWkQ0aGNqUzkyWGNmc0F4eFhKLXhqSXdVMzNCdUpKVmszTnJ4VlNUeV9mM0JUSHh4MXhXdnBRTTdzU18xbjQtSUg1LXNaM3hUbFY5MXEyQWkyeVJpV0dkVXhta0RaRFVveTNHdzZnSW5FV0Z3MVVuNnJFM0lHcmJxdkN5S0Ntc3RiVzNiUG93bW81SVRORVhjdjlWR0RWWUhjdndRSDJrVmUwemQwdGdZWXlQYw?oc=5",
+          "pubDate": "2026-12-14T23:26:43.000Z",
           "snippet": null
         }
       ]
@@ -184,21 +191,21 @@
       "color": "grey",
       "items": [
         {
-          "title": "Las remesas llegan a dos tercios de los hogares, pero cubren solo lo básico",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLW5tSy0tMmc2bTJKMVBmMFdSdDZGR3RKVm5nZ3Fld3Y3Yl8wWjFrSHFDMmRSaVFwS3hvdE45ODFQQTlsVkV4R09mTjE1WVlMTGFoY3FKdEN3bG9MM2V2NFlsOXluQWU2eE9SdWo0TzNFWjdvOHc0UDREUVVYZy1RTlIxSmhwZ1Fxa29HYVpTVTZnT2NlX2tPRm9mbjZpVW52SF95ekhtOExyN1hhWnU0?oc=5",
-          "pubDate": "2026-12-14T05:02:15.000Z",
+          "title": "Excarcelados de Ramo Verde llegan a la plaza Bolívar de Los Teques tras anuncio de indultos",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORlVxZjRpMHpHdHdVLUMzS0hhU002ZUhxUFVRVVRLRlFKWUZ2Xy1Ed05pTlVuaHZaRTRYU0d2NXUtZjcxMGpxRlpzN3FPWFJyWDA5bnM5VnBXRU9yVGpwSExnMmp3ZjdWamtfaG42V3dfaUNreFAxbzc5em5JQ211YW9aREw1SmtEREJoYmgwN041NFJYSk1wYlBMbzRqM2x0RC1tcVlyVQ?oc=5",
+          "pubDate": "2026-12-15T03:12:03.000Z",
           "snippet": null
         },
         {
-          "title": "\"No soy el mismo\": Luis López intenta reconstruir su vida después de estar en prisión",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVTZEZGZNYVg1MUM3eVE3QUZUSTJiVmdERkdXeDVTSlZRcHRKaWVXY2ZVejZpWkp0eTEyZlgwa0RvMlRrQzVEU1JPM1FjNEZ3d21aNnVEdHRobUJzcTNSUmppVm5VVmk1T09KVFZVUnVmajN2eWxucXNCRDRoMTFtdUg1R2dnTlJOMElCdmwzYi01c2FsSWp4OWFYQ3YzdzEzcE5STnoyQzBocmE3alV3Q3JxMDYzMjQ1SFE?oc=5",
-          "pubDate": "2026-12-13T23:07:31.000Z",
+          "title": "Delcy Rodríguez decreta indulto presidencial para más de 1.000 personas vinculadas al conflicto político",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM0tGbmJvY09sRzVqMTFJelNjMDVZbWp5Q1ZoYnFmR2dVZ3ViWVBrRE9WTFVPeDFCVDV3Y28yQzlUWWFEak5Oc1BZQkViSC03X1FNb1JKTXRrVjdrNkZpSWdpSmJXV3E1ZC1NQnFxWUdzVTR3OHpOTG1oYXdpSVNsbUt5RzFwRWJLcE5NbzNWalFvZzJ0NWVlYWRHeU83bGxPd0V6NG8wanh4dHM?oc=5",
+          "pubDate": "2026-12-15T01:03:23.000Z",
           "snippet": null
         },
         {
-          "title": "La ultraderecha en Alemania y España. Los Golden Globes. Kast nombra ministros",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbExXV2RmVzdpdG9RRVJadGV1N1Y3T2Q4RVM4YktiWlJGZkUxZGg1RTNFYVM5cTRueG1uem80dkJWSW9SWmNiWXRlZFphQkNUZkE0OGtVam0tMks0X2N5ZXBpUHZvWVlzdUpxUWFsa0dHZXlBYnl5ZVR3aHdCd0gwZ2ZkMXB4Sm53anNuOThkRFB2UUduNFZJYVNEcGl2d1dtRDVxTzI3MlVLeDMwcDIzX3BmS0VRYjNmcU0wTUZ6UEN2Qm1OaDRvMVNYRnFXcG8?oc=5",
-          "pubDate": "2026-12-13T21:31:46.000Z",
+          "title": "Dinorah Figuera atribuye anuncio de excarcelaciones al diálogo y la presión de familiares y ONG",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbXFKa1pYRGE4WkJLVkEteUQydTUzd1ZJMGNrVlM0X1ZtRVJkTlBBVU5ELXIzZ1lTbzkwNW0ySWtkRVhTOWN1WDRuVlZxZmU3LW1fTWFHWGZFU0FVUEd1Y3BxdVJHT2ZiZm5RSUtjeU51VGI5OXBDTEExVHliRzFsNl9CeVY0TU4ycUNxYldLeHFLTHR0YjBYMFJaVGhFamtVS0FmNEs0bFE3OUEzXzNXR19IYkNxV1ItT1JXeFpFellScVdiNzhCV1dXMA?oc=5",
+          "pubDate": "2026-12-15T00:55:52.000Z",
           "snippet": null
         }
       ]
@@ -208,21 +215,21 @@
       "color": "teal",
       "items": [
         {
-          "title": "Economía de Centroamérica: cuánto crecerá en el 2026 y cuáles son los tres riesgos para el 2027",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ2pwMlFIbUNIQkdpbHlsQUQ1bEN1YUx2RlVRNEU4ZnFsZUt2UDluRXhMR2NqOERRWUptWmhlejZrWkZFOWVBVjExaEFfd2VDWFFqMXhtY3FaZWdVWUFhMWpRR1MxWklRbFlpMTNZUENxLVAtU1BUVkI3UHNTSUJuQmNPUFBqYkVrbGd2ZWZ6b19FZUJudS1iSkdXMGRTcW9ocUtFWV9OT2FiU1lxNTVkY0tYZ0o0QWNTN3BRZi1EeWxwTTRZUWZFd2Ztcmc?oc=5",
-          "pubDate": "2026-12-14T06:10:00.000Z",
+          "title": "Bajan los casos de desnutrición aguda infantil, suben las muertes y Salud prevé más casos en 2027",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRWtnN1VydWRQUVA4S1BGNjNfTF9obUdJcTNHVlRaeS1CUk9XWUhZaW9zUmFPTEFqZk5Md2czYlBYMWhqejhWc2JobFBLQkpSU0RFMEtXV0ppS2YwTGtXUXhJSmRTcWVwS1NreHRmSE9CRm02akJJZmNENDF2WTlJOE02NEVwU0JzTWdQcGdrMmdTb09OQ3dNQ1BOQVhNeHNscmx6clVENHBDUDFkQjBRQ2ZwTTdWSU1aQ1RGNDUyWEpKNFRtdWFMOGpNVk9IbGprYXh2U2R2Y1hqSjM0ZThBVw?oc=5",
+          "pubDate": "2026-12-15T06:12:00.000Z",
           "snippet": null
         },
         {
-          "title": "El Centro Kennedy ofreció a donantes acceso al Gobierno de Trump, según documentos",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX1Npa0hqaGJHMXlLVXYyTEhEeXV6ZFBYRmd2eEpEQURZQWV3VjBrU3BMSUp1SXFWakdxQVNVbDdtdGRBaGZSLVBtZEJsZ21FVFBjMERxdmlKSDR0OHBReENWa0dNZE00NHNVZ3lBN0ZBcDdRWk9Sc3dQbDVWeUtWVVB3YWtkc2psbWNoVDFPOFRnS3Vua18zQ015d25XOHBOMmZ6SmxmOWRZenItc3dHaktHX1p0cGhPSTFiRC1CWldyQQ?oc=5",
-          "pubDate": "2026-12-14T06:05:00.000Z",
+          "title": "Caso Bantrab: queda firme la extinción de dominio de activos de DHK Finance por Q366 millones y US$2.3 millones",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNejZNY0dob19rVXN1RDhGNWRsdmZaVVJWRFFIYW5pb0dJbmJtTllTWmE4b1M0V3poaUlSSFhVMFozMENBRk5UUkNqWjl5djltY0xpYkRHcFNOUDNRaDhhcllIa0J5aXRlQks2aWd4NmlmY3YwNVZVR1pKZGcwdHhmNmM0TmlEbkR2U05QX2NJUGkyUUQtS0k3Z2FXQVFJUGV5NTdBN1FLam8yT2VHWl9hdHc0VGhjREQ4WGRncnV4cVpLRDlmd25fSjl3TGpWWWd2X3AxRFF1eklHYTlZMmtpRg?oc=5",
+          "pubDate": "2026-12-15T06:10:00.000Z",
           "snippet": null
         },
         {
-          "title": "Xelajú y Municipal definen el título del Apertura 2026: fechas, horarios y estadios de la final",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORUc1OVNDbF9KMkhrZTlpMmE0SHR2eHo4LTVCdTRBRmIyTHVHZVRIdG9jX09lNTVaYTduTDdweFFWVEJhLXhrOE5YWWwxeUxDTWRuc2NvT2NpTk0zajNOcjFxd0FWTFR6V1EtUFhVbUlMbDVTWGkxdzJlYk9fNzBYV09oMHZSOHJtamN5QXBwMy1KN3NSd1ZPV21iYVprUGQyMXd2dnBkRlFEcVptWnpmeFlUc0RwTkRDX3pWX0Y2akowV2pvaVBVT2xfZVJ6ZTBxanUyNTlnaGg0VW1iNVJYOXAtaXctc1NsNDZwMw?oc=5",
-          "pubDate": "2026-12-14T03:20:07.000Z",
+          "title": "American Pie y la cultura",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTlowYjVqdnczQS1GQlEyNTFSbWY3cFo0QVZhWmZqUGVxQlVObWo3NHFYSzlsN3Bjd1JIcUY1U1JOeHdFMXIzWUVwZG9XdmdMVTg3Z1I2RHQzR1hmRGpMMVBUclVCTmtXM2VUVUJkM2kwS3B6NnBQeDdrQXE2UTNqVERlOUY?oc=5",
+          "pubDate": "2026-12-15T06:01:00.000Z",
           "snippet": null
         }
       ]
