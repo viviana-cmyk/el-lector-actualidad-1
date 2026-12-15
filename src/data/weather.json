@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-15T07:23:06.811Z",
+  "generatedAt": "2026-12-15T10:00:35.010Z",
   "colombia": [
     {
       "city": "Bogotá",
       "city_en": "Bogotá",
-      "temp": 12,
-      "description": "Parcialmente nublado",
-      "description_en": "Partly cloudy",
-      "icon": "⛅"
+      "temp": 10,
+      "description": "Niebla",
+      "description_en": "Foggy",
+      "icon": "🌫️"
     },
     {
       "city": "Medellín",
       "city_en": "Medellín",
-      "temp": 17,
+      "temp": 16,
       "description": "Niebla",
       "description_en": "Foggy",
       "icon": "🌫️"
@@ -21,25 +21,25 @@
       "city": "Cali",
       "city_en": "Cali",
       "temp": 22,
-      "description": "Llovizna ligera",
-      "description_en": "Light drizzle",
-      "icon": "🌦️"
-    },
-    {
-      "city": "Cartagena",
-      "city_en": "Cartagena",
-      "temp": 27,
       "description": "Mayormente despejado",
       "description_en": "Mostly clear",
       "icon": "🌤️"
     },
     {
+      "city": "Cartagena",
+      "city_en": "Cartagena",
+      "temp": 27,
+      "description": "Nublado",
+      "description_en": "Overcast",
+      "icon": "☁️"
+    },
+    {
       "city": "Barranquilla",
       "city_en": "Barranquilla",
       "temp": 27,
-      "description": "Parcialmente nublado",
-      "description_en": "Partly cloudy",
-      "icon": "⛅"
+      "description": "Mayormente despejado",
+      "description_en": "Mostly clear",
+      "icon": "🌤️"
     }
   ],
   "mundo": [
@@ -62,7 +62,7 @@
     {
       "city": "Madrid",
       "city_en": "Madrid",
-      "temp": -2,
+      "temp": 2,
       "description": "Despejado",
       "description_en": "Clear sky",
       "icon": "☀️"
@@ -70,7 +70,7 @@
     {
       "city": "Tokio",
       "city_en": "Tokyo",
-      "temp": 8,
+      "temp": 7,
       "description": "Mayormente despejado",
       "description_en": "Mostly clear",
       "icon": "🌤️"
@@ -78,10 +78,10 @@
     {
       "city": "Ciudad de México",
       "city_en": "Mexico City",
-      "temp": 15,
-      "description": "Nublado",
-      "description_en": "Overcast",
-      "icon": "☁️"
+      "temp": 13,
+      "description": "Parcialmente nublado",
+      "description_en": "Partly cloudy",
+      "icon": "⛅"
     }
   ]
 }
