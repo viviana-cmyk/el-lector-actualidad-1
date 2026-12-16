@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-16T04:39:55.069Z",
+  "updatedAt": "2026-12-16T10:00:39.348Z",
   "trm": 3505.18,
-  "trmTrend": "up",
+  "trmTrend": "flat",
   "dolar": 3520.785716,
-  "dolarTrend": "up",
+  "dolarTrend": "flat",
   "euro": 3786.8579277172707,
-  "euroTrend": "up",
-  "brent": 82.56,
+  "euroTrend": "flat",
+  "brent": 82.2,
   "brentTrend": "down",
-  "cafe": 2.708,
-  "cafeTrend": "down"
+  "cafe": 2.7944999999999998,
+  "cafeTrend": "up"
 }
