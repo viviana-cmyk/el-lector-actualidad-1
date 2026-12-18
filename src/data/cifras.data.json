@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generatedAt": "2026-11-18T18:32:39.846Z",
-    "corte_policia": "2026-10-31",
-    "label_periodo": "ene-oct",
-    "meses_disponibles": 10,
-    "factor_proyeccion": 1.2,
+    "generatedAt": "2026-12-18T16:00:37.282Z",
+    "corte_policia": "2026-11-30",
+    "label_periodo": "ene-nov",
+    "meses_disponibles": 11,
+    "factor_proyeccion": 1.09,
     "fuentes": {
       "homicidio": "https://www.datos.gov.co/resource/m8fd-ahd9.json",
       "hurto_personas": "https://www.datos.gov.co/resource/4rxi-8m8d.json",
@@ -15,10 +15,10 @@
       "poblacion": "DANE — Proyecciones Municipales 2018-2042 (CNPV 2018)"
     },
     "advertencias": [
-      "Cifras Policía Nacional: sujetas a variación posterior. Corte: 2026-10-31.",
+      "Cifras Policía Nacional: sujetas a variación posterior. Corte: 2026-11-30.",
       "Series comparables desde 2019; quiebre SIEDCO-SPOA en 2016-2018.",
       "Variación % suprimida cuando base < 20 casos (campo base_pequena: true).",
-      "Tasa proyectada = casos ene-oct × 1.2; ETIQUETADA como proyección anual.",
+      "Tasa proyectada = casos ene-nov × 1.09; ETIQUETADA como proyección anual.",
       "tasa_2025_ene_abr = casos_2025_ene_abr / poblacion_2025 × 100.000; misma ventana que 2026 para comparación homogénea.",
       "Rankings y mapa: siempre por tasa x100k, nunca por absoluto.",
       "Hurto automotores: dataset csb4-y6v2 filtrado por tipo_delito=ARTICULO 239. HURTO AUTOMOTORES."
@@ -40,69 +40,69 @@
       "poblacion_2026": 7945996,
       "homicidio": {
         "casos_2025_completo": 1186,
-        "casos_2025_ene_abr": 982,
-        "casos_2026_ene_abr": 900,
-        "variacion_pct_ene_abr": -8.4,
+        "casos_2025_ene_abr": 1079,
+        "casos_2026_ene_abr": 1001,
+        "variacion_pct_ene_abr": -7.2,
         "base_pequena": false,
         "tasa_2025": 14.9,
-        "tasa_2025_ene_abr": 12.4,
-        "tasa_2026_ene_abr": 11.3,
-        "tasa_2026_proyectada": 13.6
+        "tasa_2025_ene_abr": 13.6,
+        "tasa_2026_ene_abr": 12.6,
+        "tasa_2026_proyectada": 13.7
       },
       "hurto_personas": {
         "casos_2025_completo": 123017,
-        "casos_2025_ene_abr": 111901,
-        "casos_2026_ene_abr": 92061,
-        "variacion_pct_ene_abr": -17.7,
+        "casos_2025_ene_abr": 117317,
+        "casos_2026_ene_abr": 97598,
+        "variacion_pct_ene_abr": -16.8,
         "base_pequena": false,
         "tasa_2025": 1548.8,
-        "tasa_2025_ene_abr": 1408.8,
-        "tasa_2026_ene_abr": 1158.6,
-        "tasa_2026_proyectada": 1390.3
+        "tasa_2025_ene_abr": 1477,
+        "tasa_2026_ene_abr": 1228.3,
+        "tasa_2026_proyectada": 1338.8
       },
       "extorsion": {
         "casos_2025_completo": 2228,
-        "casos_2025_ene_abr": 1863,
-        "casos_2026_ene_abr": 1846,
-        "variacion_pct_ene_abr": -0.9,
+        "casos_2025_ene_abr": 2072,
+        "casos_2026_ene_abr": 2041,
+        "variacion_pct_ene_abr": -1.5,
         "base_pequena": false,
         "tasa_2025": 28.1,
-        "tasa_2025_ene_abr": 23.5,
-        "tasa_2026_ene_abr": 23.2,
-        "tasa_2026_proyectada": 27.9
+        "tasa_2025_ene_abr": 26.1,
+        "tasa_2026_ene_abr": 25.7,
+        "tasa_2026_proyectada": 28
       },
       "hurto_residencias": {
         "casos_2025_completo": 6073,
-        "casos_2025_ene_abr": 5323,
-        "casos_2026_ene_abr": 5021,
-        "variacion_pct_ene_abr": -5.7,
+        "casos_2025_ene_abr": 5677,
+        "casos_2026_ene_abr": 5859,
+        "variacion_pct_ene_abr": 3.2,
         "base_pequena": false,
         "tasa_2025": 76.5,
-        "tasa_2025_ene_abr": 67,
-        "tasa_2026_ene_abr": 63.2,
-        "tasa_2026_proyectada": 75.8
+        "tasa_2025_ene_abr": 71.5,
+        "tasa_2026_ene_abr": 73.7,
+        "tasa_2026_proyectada": 80.4
       },
       "violencia_intra": {
         "casos_2025_completo": 47359,
-        "casos_2025_ene_abr": 41804,
-        "casos_2026_ene_abr": 44311,
-        "variacion_pct_ene_abr": 6,
+        "casos_2025_ene_abr": 45758,
+        "casos_2026_ene_abr": 51448,
+        "variacion_pct_ene_abr": 12.4,
         "base_pequena": false,
         "tasa_2025": 596.2,
-        "tasa_2025_ene_abr": 526.3,
-        "tasa_2026_ene_abr": 557.7,
-        "tasa_2026_proyectada": 669.2
+        "tasa_2025_ene_abr": 576.1,
+        "tasa_2026_ene_abr": 647.5,
+        "tasa_2026_proyectada": 705.7
       },
       "hurto_automotores": {
         "casos_2025_completo": 3318,
-        "casos_2025_ene_abr": 2757,
-        "casos_2026_ene_abr": 2586,
-        "variacion_pct_ene_abr": -6.2,
+        "casos_2025_ene_abr": 3073,
+        "casos_2026_ene_abr": 2892,
+        "variacion_pct_ene_abr": -5.9,
         "base_pequena": false,
         "tasa_2025": 41.8,
-        "tasa_2025_ene_abr": 34.7,
-        "tasa_2026_ene_abr": 32.5,
-        "tasa_2026_proyectada": 39.1
+        "tasa_2025_ene_abr": 38.7,
+        "tasa_2026_ene_abr": 36.4,
+        "tasa_2026_proyectada": 39.7
       }
     },
     {
@@ -112,69 +112,69 @@
       "poblacion_2026": 2526795,
       "homicidio": {
         "casos_2025_completo": 333,
-        "casos_2025_ene_abr": 273,
-        "casos_2026_ene_abr": 200,
-        "variacion_pct_ene_abr": -26.7,
+        "casos_2025_ene_abr": 296,
+        "casos_2026_ene_abr": 223,
+        "variacion_pct_ene_abr": -24.7,
         "base_pequena": false,
         "tasa_2025": 13.2,
-        "tasa_2025_ene_abr": 10.8,
-        "tasa_2026_ene_abr": 7.9,
-        "tasa_2026_proyectada": 9.5
+        "tasa_2025_ene_abr": 11.7,
+        "tasa_2026_ene_abr": 8.8,
+        "tasa_2026_proyectada": 9.6
       },
       "hurto_personas": {
         "casos_2025_completo": 24924,
-        "casos_2025_ene_abr": 20017,
-        "casos_2026_ene_abr": 20749,
-        "variacion_pct_ene_abr": 3.7,
+        "casos_2025_ene_abr": 22592,
+        "casos_2026_ene_abr": 21942,
+        "variacion_pct_ene_abr": -2.9,
         "base_pequena": false,
         "tasa_2025": 985.8,
-        "tasa_2025_ene_abr": 791.7,
-        "tasa_2026_ene_abr": 821.2,
-        "tasa_2026_proyectada": 985.4
+        "tasa_2025_ene_abr": 893.5,
+        "tasa_2026_ene_abr": 868.4,
+        "tasa_2026_proyectada": 946.5
       },
       "extorsion": {
         "casos_2025_completo": 972,
-        "casos_2025_ene_abr": 800,
-        "casos_2026_ene_abr": 890,
-        "variacion_pct_ene_abr": 11.3,
+        "casos_2025_ene_abr": 901,
+        "casos_2026_ene_abr": 992,
+        "variacion_pct_ene_abr": 10.1,
         "base_pequena": false,
         "tasa_2025": 38.4,
-        "tasa_2025_ene_abr": 31.6,
-        "tasa_2026_ene_abr": 35.2,
-        "tasa_2026_proyectada": 42.3
+        "tasa_2025_ene_abr": 35.6,
+        "tasa_2026_ene_abr": 39.3,
+        "tasa_2026_proyectada": 42.8
       },
       "hurto_residencias": {
         "casos_2025_completo": 1534,
-        "casos_2025_ene_abr": 1331,
-        "casos_2026_ene_abr": 1082,
-        "variacion_pct_ene_abr": -18.7,
+        "casos_2025_ene_abr": 1438,
+        "casos_2026_ene_abr": 1255,
+        "variacion_pct_ene_abr": -12.7,
         "base_pequena": false,
         "tasa_2025": 60.7,
-        "tasa_2025_ene_abr": 52.6,
-        "tasa_2026_ene_abr": 42.8,
-        "tasa_2026_proyectada": 51.4
+        "tasa_2025_ene_abr": 56.9,
+        "tasa_2026_ene_abr": 49.7,
+        "tasa_2026_proyectada": 54.1
       },
       "violencia_intra": {
         "casos_2025_completo": 10638,
-        "casos_2025_ene_abr": 9318,
-        "casos_2026_ene_abr": 9657,
-        "variacion_pct_ene_abr": 3.6,
+        "casos_2025_ene_abr": 10198,
+        "casos_2026_ene_abr": 10431,
+        "variacion_pct_ene_abr": 2.3,
         "base_pequena": false,
         "tasa_2025": 420.7,
-        "tasa_2025_ene_abr": 368.5,
-        "tasa_2026_ene_abr": 382.2,
-        "tasa_2026_proyectada": 458.6
+        "tasa_2025_ene_abr": 403.3,
+        "tasa_2026_ene_abr": 412.8,
+        "tasa_2026_proyectada": 450
       },
       "hurto_automotores": {
         "casos_2025_completo": 926,
-        "casos_2025_ene_abr": 798,
-        "casos_2026_ene_abr": 685,
-        "variacion_pct_ene_abr": -14.2,
+        "casos_2025_ene_abr": 874,
+        "casos_2026_ene_abr": 717,
+        "variacion_pct_ene_abr": -18,
         "base_pequena": false,
         "tasa_2025": 36.6,
-        "tasa_2025_ene_abr": 31.6,
-        "tasa_2026_ene_abr": 27.1,
-        "tasa_2026_proyectada": 32.5
+        "tasa_2025_ene_abr": 34.6,
+        "tasa_2026_ene_abr": 28.4,
+        "tasa_2026_proyectada": 30.9
       }
     },
     {
@@ -184,69 +184,69 @@
       "poblacion_2026": 2269983,
       "homicidio": {
         "casos_2025_completo": 1068,
-        "casos_2025_ene_abr": 845,
-        "casos_2026_ene_abr": 932,
-        "variacion_pct_ene_abr": 10.3,
+        "casos_2025_ene_abr": 961,
+        "casos_2026_ene_abr": 1018,
+        "variacion_pct_ene_abr": 5.9,
         "base_pequena": false,
         "tasa_2025": 46.9,
-        "tasa_2025_ene_abr": 37.1,
-        "tasa_2026_ene_abr": 41.1,
-        "tasa_2026_proyectada": 49.3
+        "tasa_2025_ene_abr": 42.2,
+        "tasa_2026_ene_abr": 44.8,
+        "tasa_2026_proyectada": 48.9
       },
       "hurto_personas": {
         "casos_2025_completo": 17985,
-        "casos_2025_ene_abr": 14590,
-        "casos_2026_ene_abr": 11769,
-        "variacion_pct_ene_abr": -19.3,
+        "casos_2025_ene_abr": 16207,
+        "casos_2026_ene_abr": 12487,
+        "variacion_pct_ene_abr": -23,
         "base_pequena": false,
         "tasa_2025": 789.8,
-        "tasa_2025_ene_abr": 640.7,
-        "tasa_2026_ene_abr": 518.5,
-        "tasa_2026_proyectada": 622.2
+        "tasa_2025_ene_abr": 711.7,
+        "tasa_2026_ene_abr": 550.1,
+        "tasa_2026_proyectada": 599.6
       },
       "extorsion": {
         "casos_2025_completo": 435,
-        "casos_2025_ene_abr": 324,
-        "casos_2026_ene_abr": 406,
-        "variacion_pct_ene_abr": 25.3,
+        "casos_2025_ene_abr": 389,
+        "casos_2026_ene_abr": 476,
+        "variacion_pct_ene_abr": 22.4,
         "base_pequena": false,
         "tasa_2025": 19.1,
-        "tasa_2025_ene_abr": 14.2,
-        "tasa_2026_ene_abr": 17.9,
-        "tasa_2026_proyectada": 21.5
+        "tasa_2025_ene_abr": 17.1,
+        "tasa_2026_ene_abr": 21,
+        "tasa_2026_proyectada": 22.9
       },
       "hurto_residencias": {
         "casos_2025_completo": 958,
-        "casos_2025_ene_abr": 827,
-        "casos_2026_ene_abr": 705,
-        "variacion_pct_ene_abr": -14.8,
+        "casos_2025_ene_abr": 897,
+        "casos_2026_ene_abr": 884,
+        "variacion_pct_ene_abr": -1.4,
         "base_pequena": false,
         "tasa_2025": 42.1,
-        "tasa_2025_ene_abr": 36.3,
-        "tasa_2026_ene_abr": 31.1,
-        "tasa_2026_proyectada": 37.3
+        "tasa_2025_ene_abr": 39.4,
+        "tasa_2026_ene_abr": 38.9,
+        "tasa_2026_proyectada": 42.4
       },
       "violencia_intra": {
         "casos_2025_completo": 6058,
-        "casos_2025_ene_abr": 5260,
-        "casos_2026_ene_abr": 4987,
-        "variacion_pct_ene_abr": -5.2,
+        "casos_2025_ene_abr": 5767,
+        "casos_2026_ene_abr": 5385,
+        "variacion_pct_ene_abr": -6.6,
         "base_pequena": false,
         "tasa_2025": 266,
-        "tasa_2025_ene_abr": 231,
-        "tasa_2026_ene_abr": 219.7,
-        "tasa_2026_proyectada": 263.6
+        "tasa_2025_ene_abr": 253.2,
+        "tasa_2026_ene_abr": 237.2,
+        "tasa_2026_proyectada": 258.6
       },
       "hurto_automotores": {
         "casos_2025_completo": 1415,
-        "casos_2025_ene_abr": 1210,
-        "casos_2026_ene_abr": 1125,
-        "variacion_pct_ene_abr": -7,
+        "casos_2025_ene_abr": 1325,
+        "casos_2026_ene_abr": 1281,
+        "variacion_pct_ene_abr": -3.3,
         "base_pequena": false,
         "tasa_2025": 62.1,
-        "tasa_2025_ene_abr": 53.1,
-        "tasa_2026_ene_abr": 49.6,
-        "tasa_2026_proyectada": 59.5
+        "tasa_2025_ene_abr": 58.2,
+        "tasa_2026_ene_abr": 56.4,
+        "tasa_2026_proyectada": 61.5
       }
     },
     {
@@ -256,69 +256,69 @@
       "poblacion_2026": 1275854,
       "homicidio": {
         "casos_2025_completo": 429,
-        "casos_2025_ene_abr": 357,
-        "casos_2026_ene_abr": 500,
-        "variacion_pct_ene_abr": 40.1,
+        "casos_2025_ene_abr": 390,
+        "casos_2026_ene_abr": 555,
+        "variacion_pct_ene_abr": 42.3,
         "base_pequena": false,
         "tasa_2025": 33.5,
-        "tasa_2025_ene_abr": 27.9,
-        "tasa_2026_ene_abr": 39.2,
-        "tasa_2026_proyectada": 47
+        "tasa_2025_ene_abr": 30.5,
+        "tasa_2026_ene_abr": 43.5,
+        "tasa_2026_proyectada": 47.4
       },
       "hurto_personas": {
         "casos_2025_completo": 10187,
-        "casos_2025_ene_abr": 8442,
-        "casos_2026_ene_abr": 7486,
-        "variacion_pct_ene_abr": -11.3,
+        "casos_2025_ene_abr": 9381,
+        "casos_2026_ene_abr": 8057,
+        "variacion_pct_ene_abr": -14.1,
         "base_pequena": false,
         "tasa_2025": 796.3,
-        "tasa_2025_ene_abr": 659.9,
-        "tasa_2026_ene_abr": 586.7,
-        "tasa_2026_proyectada": 704.1
+        "tasa_2025_ene_abr": 733.3,
+        "tasa_2026_ene_abr": 631.5,
+        "tasa_2026_proyectada": 688.3
       },
       "extorsion": {
         "casos_2025_completo": 729,
-        "casos_2025_ene_abr": 627,
-        "casos_2026_ene_abr": 655,
-        "variacion_pct_ene_abr": 4.5,
+        "casos_2025_ene_abr": 675,
+        "casos_2026_ene_abr": 702,
+        "variacion_pct_ene_abr": 4,
         "base_pequena": false,
         "tasa_2025": 57,
-        "tasa_2025_ene_abr": 49,
-        "tasa_2026_ene_abr": 51.3,
-        "tasa_2026_proyectada": 61.6
+        "tasa_2025_ene_abr": 52.8,
+        "tasa_2026_ene_abr": 55,
+        "tasa_2026_proyectada": 60
       },
       "hurto_residencias": {
         "casos_2025_completo": 478,
-        "casos_2025_ene_abr": 404,
-        "casos_2026_ene_abr": 342,
-        "variacion_pct_ene_abr": -15.3,
+        "casos_2025_ene_abr": 436,
+        "casos_2026_ene_abr": 399,
+        "variacion_pct_ene_abr": -8.5,
         "base_pequena": false,
         "tasa_2025": 37.4,
-        "tasa_2025_ene_abr": 31.6,
-        "tasa_2026_ene_abr": 26.8,
-        "tasa_2026_proyectada": 32.2
+        "tasa_2025_ene_abr": 34.1,
+        "tasa_2026_ene_abr": 31.3,
+        "tasa_2026_proyectada": 34.1
       },
       "violencia_intra": {
         "casos_2025_completo": 3066,
-        "casos_2025_ene_abr": 2649,
-        "casos_2026_ene_abr": 2641,
-        "variacion_pct_ene_abr": -0.3,
+        "casos_2025_ene_abr": 2898,
+        "casos_2026_ene_abr": 2868,
+        "variacion_pct_ene_abr": -1,
         "base_pequena": false,
         "tasa_2025": 239.7,
-        "tasa_2025_ene_abr": 207.1,
-        "tasa_2026_ene_abr": 207,
-        "tasa_2026_proyectada": 248.4
+        "tasa_2025_ene_abr": 226.5,
+        "tasa_2026_ene_abr": 224.8,
+        "tasa_2026_proyectada": 245
       },
       "hurto_automotores": {
         "casos_2025_completo": 415,
-        "casos_2025_ene_abr": 363,
-        "casos_2026_ene_abr": 303,
-        "variacion_pct_ene_abr": -16.5,
+        "casos_2025_ene_abr": 394,
+        "casos_2026_ene_abr": 326,
+        "variacion_pct_ene_abr": -17.3,
         "base_pequena": false,
         "tasa_2025": 32.4,
-        "tasa_2025_ene_abr": 28.4,
-        "tasa_2026_ene_abr": 23.7,
-        "tasa_2026_proyectada": 28.5
+        "tasa_2025_ene_abr": 30.8,
+        "tasa_2026_ene_abr": 25.6,
+        "tasa_2026_proyectada": 27.9
       }
     },
     {
@@ -328,69 +328,69 @@
       "poblacion_2026": 1010995,
       "homicidio": {
         "casos_2025_completo": 360,
-        "casos_2025_ene_abr": 295,
-        "casos_2026_ene_abr": 242,
-        "variacion_pct_ene_abr": -18,
+        "casos_2025_ene_abr": 325,
+        "casos_2026_ene_abr": 274,
+        "variacion_pct_ene_abr": -15.7,
         "base_pequena": false,
         "tasa_2025": 35.6,
-        "tasa_2025_ene_abr": 29.2,
-        "tasa_2026_ene_abr": 23.9,
-        "tasa_2026_proyectada": 28.7
+        "tasa_2025_ene_abr": 32.1,
+        "tasa_2026_ene_abr": 27.1,
+        "tasa_2026_proyectada": 29.5
       },
       "hurto_personas": {
         "casos_2025_completo": 6088,
-        "casos_2025_ene_abr": 5210,
-        "casos_2026_ene_abr": 3404,
-        "variacion_pct_ene_abr": -34.7,
+        "casos_2025_ene_abr": 5715,
+        "casos_2026_ene_abr": 3297,
+        "variacion_pct_ene_abr": -42.3,
         "base_pequena": false,
         "tasa_2025": 601.9,
-        "tasa_2025_ene_abr": 515.1,
-        "tasa_2026_ene_abr": 336.7,
-        "tasa_2026_proyectada": 404
+        "tasa_2025_ene_abr": 565,
+        "tasa_2026_ene_abr": 326.1,
+        "tasa_2026_proyectada": 355.5
       },
       "extorsion": {
         "casos_2025_completo": 379,
-        "casos_2025_ene_abr": 299,
-        "casos_2026_ene_abr": 294,
-        "variacion_pct_ene_abr": -1.7,
+        "casos_2025_ene_abr": 334,
+        "casos_2026_ene_abr": 324,
+        "variacion_pct_ene_abr": -3,
         "base_pequena": false,
         "tasa_2025": 37.5,
-        "tasa_2025_ene_abr": 29.6,
-        "tasa_2026_ene_abr": 29.1,
+        "tasa_2025_ene_abr": 33,
+        "tasa_2026_ene_abr": 32,
         "tasa_2026_proyectada": 34.9
       },
       "hurto_residencias": {
         "casos_2025_completo": 400,
-        "casos_2025_ene_abr": 335,
-        "casos_2026_ene_abr": 315,
-        "variacion_pct_ene_abr": -6,
+        "casos_2025_ene_abr": 369,
+        "casos_2026_ene_abr": 320,
+        "variacion_pct_ene_abr": -13.3,
         "base_pequena": false,
         "tasa_2025": 39.5,
-        "tasa_2025_ene_abr": 33.1,
-        "tasa_2026_ene_abr": 31.2,
-        "tasa_2026_proyectada": 37.4
+        "tasa_2025_ene_abr": 36.5,
+        "tasa_2026_ene_abr": 31.7,
+        "tasa_2026_proyectada": 34.5
       },
       "violencia_intra": {
         "casos_2025_completo": 3125,
-        "casos_2025_ene_abr": 2680,
-        "casos_2026_ene_abr": 3329,
-        "variacion_pct_ene_abr": 24.2,
+        "casos_2025_ene_abr": 2930,
+        "casos_2026_ene_abr": 3694,
+        "variacion_pct_ene_abr": 26.1,
         "base_pequena": false,
         "tasa_2025": 308.9,
-        "tasa_2025_ene_abr": 264.9,
-        "tasa_2026_ene_abr": 329.3,
-        "tasa_2026_proyectada": 395.1
+        "tasa_2025_ene_abr": 289.7,
+        "tasa_2026_ene_abr": 365.4,
+        "tasa_2026_proyectada": 398.3
       },
       "hurto_automotores": {
         "casos_2025_completo": 58,
-        "casos_2025_ene_abr": 46,
-        "casos_2026_ene_abr": 59,
-        "variacion_pct_ene_abr": 28.3,
+        "casos_2025_ene_abr": 54,
+        "casos_2026_ene_abr": 61,
+        "variacion_pct_ene_abr": 13,
         "base_pequena": false,
         "tasa_2025": 5.7,
-        "tasa_2025_ene_abr": 4.5,
-        "tasa_2026_ene_abr": 5.8,
-        "tasa_2026_proyectada": 7
+        "tasa_2025_ene_abr": 5.3,
+        "tasa_2026_ene_abr": 6,
+        "tasa_2026_proyectada": 6.6
       }
     },
     {
@@ -400,68 +400,68 @@
       "poblacion_2026": 792180,
       "homicidio": {
         "casos_2025_completo": 344,
-        "casos_2025_ene_abr": 271,
-        "casos_2026_ene_abr": 239,
-        "variacion_pct_ene_abr": -11.8,
+        "casos_2025_ene_abr": 310,
+        "casos_2026_ene_abr": 272,
+        "variacion_pct_ene_abr": -12.3,
         "base_pequena": false,
         "tasa_2025": 43.4,
-        "tasa_2025_ene_abr": 34.2,
-        "tasa_2026_ene_abr": 30.2,
-        "tasa_2026_proyectada": 36.2
+        "tasa_2025_ene_abr": 39.1,
+        "tasa_2026_ene_abr": 34.3,
+        "tasa_2026_proyectada": 37.4
       },
       "hurto_personas": {
         "casos_2025_completo": 2183,
-        "casos_2025_ene_abr": 1964,
-        "casos_2026_ene_abr": 1925,
-        "variacion_pct_ene_abr": -2,
+        "casos_2025_ene_abr": 2058,
+        "casos_2026_ene_abr": 1935,
+        "variacion_pct_ene_abr": -6,
         "base_pequena": false,
         "tasa_2025": 275.2,
-        "tasa_2025_ene_abr": 247.6,
-        "tasa_2026_ene_abr": 243,
-        "tasa_2026_proyectada": 291.6
+        "tasa_2025_ene_abr": 259.5,
+        "tasa_2026_ene_abr": 244.3,
+        "tasa_2026_proyectada": 266.2
       },
       "extorsion": {
         "casos_2025_completo": 273,
-        "casos_2025_ene_abr": 217,
-        "casos_2026_ene_abr": 211,
-        "variacion_pct_ene_abr": -2.8,
+        "casos_2025_ene_abr": 239,
+        "casos_2026_ene_abr": 241,
+        "variacion_pct_ene_abr": 0.8,
         "base_pequena": false,
         "tasa_2025": 34.4,
-        "tasa_2025_ene_abr": 27.4,
-        "tasa_2026_ene_abr": 26.6,
-        "tasa_2026_proyectada": 32
+        "tasa_2025_ene_abr": 30.1,
+        "tasa_2026_ene_abr": 30.4,
+        "tasa_2026_proyectada": 33.2
       },
       "hurto_residencias": {
         "casos_2025_completo": 231,
-        "casos_2025_ene_abr": 210,
-        "casos_2026_ene_abr": 163,
-        "variacion_pct_ene_abr": -22.4,
+        "casos_2025_ene_abr": 221,
+        "casos_2026_ene_abr": 194,
+        "variacion_pct_ene_abr": -12.2,
         "base_pequena": false,
         "tasa_2025": 29.1,
-        "tasa_2025_ene_abr": 26.5,
-        "tasa_2026_ene_abr": 20.6,
-        "tasa_2026_proyectada": 24.7
+        "tasa_2025_ene_abr": 27.9,
+        "tasa_2026_ene_abr": 24.5,
+        "tasa_2026_proyectada": 26.7
       },
       "violencia_intra": {
         "casos_2025_completo": 1162,
-        "casos_2025_ene_abr": 898,
-        "casos_2026_ene_abr": 1786,
-        "variacion_pct_ene_abr": 98.9,
+        "casos_2025_ene_abr": 1055,
+        "casos_2026_ene_abr": 1987,
+        "variacion_pct_ene_abr": 88.3,
         "base_pequena": false,
         "tasa_2025": 146.5,
-        "tasa_2025_ene_abr": 113.2,
-        "tasa_2026_ene_abr": 225.5,
-        "tasa_2026_proyectada": 270.5
+        "tasa_2025_ene_abr": 133,
+        "tasa_2026_ene_abr": 250.8,
+        "tasa_2026_proyectada": 273.4
       },
       "hurto_automotores": {
         "casos_2025_completo": 65,
-        "casos_2025_ene_abr": 52,
-        "casos_2026_ene_abr": 60,
-        "variacion_pct_ene_abr": 15.4,
+        "casos_2025_ene_abr": 58,
+        "casos_2026_ene_abr": 66,
+        "variacion_pct_ene_abr": 13.8,
         "base_pequena": false,
         "tasa_2025": 8.2,
-        "tasa_2025_ene_abr": 6.6,
-        "tasa_2026_ene_abr": 7.6,
+        "tasa_2025_ene_abr": 7.3,
+        "tasa_2026_ene_abr": 8.3,
         "tasa_2026_proyectada": 9.1
       }
     },
@@ -472,68 +472,68 @@
       "poblacion_2026": 618548,
       "homicidio": {
         "casos_2025_completo": 137,
-        "casos_2025_ene_abr": 112,
-        "casos_2026_ene_abr": 126,
-        "variacion_pct_ene_abr": 12.5,
+        "casos_2025_ene_abr": 125,
+        "casos_2026_ene_abr": 143,
+        "variacion_pct_ene_abr": 14.4,
         "base_pequena": false,
         "tasa_2025": 22.2,
-        "tasa_2025_ene_abr": 18.1,
-        "tasa_2026_ene_abr": 20.4,
-        "tasa_2026_proyectada": 24.4
+        "tasa_2025_ene_abr": 20.2,
+        "tasa_2026_ene_abr": 23.1,
+        "tasa_2026_proyectada": 25.2
       },
       "hurto_personas": {
         "casos_2025_completo": 5383,
-        "casos_2025_ene_abr": 4589,
-        "casos_2026_ene_abr": 3950,
-        "variacion_pct_ene_abr": -13.9,
+        "casos_2025_ene_abr": 5036,
+        "casos_2026_ene_abr": 4259,
+        "variacion_pct_ene_abr": -15.4,
         "base_pequena": false,
         "tasa_2025": 871.5,
-        "tasa_2025_ene_abr": 743,
-        "tasa_2026_ene_abr": 638.6,
-        "tasa_2026_proyectada": 766.3
+        "tasa_2025_ene_abr": 815.3,
+        "tasa_2026_ene_abr": 688.5,
+        "tasa_2026_proyectada": 750.5
       },
       "extorsion": {
         "casos_2025_completo": 114,
-        "casos_2025_ene_abr": 93,
-        "casos_2026_ene_abr": 84,
-        "variacion_pct_ene_abr": -9.7,
+        "casos_2025_ene_abr": 102,
+        "casos_2026_ene_abr": 95,
+        "variacion_pct_ene_abr": -6.9,
         "base_pequena": false,
         "tasa_2025": 18.5,
-        "tasa_2025_ene_abr": 15.1,
-        "tasa_2026_ene_abr": 13.6,
-        "tasa_2026_proyectada": 16.3
+        "tasa_2025_ene_abr": 16.5,
+        "tasa_2026_ene_abr": 15.4,
+        "tasa_2026_proyectada": 16.7
       },
       "hurto_residencias": {
         "casos_2025_completo": 282,
-        "casos_2025_ene_abr": 242,
-        "casos_2026_ene_abr": 180,
-        "variacion_pct_ene_abr": -25.6,
+        "casos_2025_ene_abr": 264,
+        "casos_2026_ene_abr": 219,
+        "variacion_pct_ene_abr": -17,
         "base_pequena": false,
         "tasa_2025": 45.7,
-        "tasa_2025_ene_abr": 39.2,
-        "tasa_2026_ene_abr": 29.1,
-        "tasa_2026_proyectada": 34.9
+        "tasa_2025_ene_abr": 42.7,
+        "tasa_2026_ene_abr": 35.4,
+        "tasa_2026_proyectada": 38.6
       },
       "violencia_intra": {
         "casos_2025_completo": 1595,
-        "casos_2025_ene_abr": 1357,
-        "casos_2026_ene_abr": 1372,
-        "variacion_pct_ene_abr": 1.1,
+        "casos_2025_ene_abr": 1481,
+        "casos_2026_ene_abr": 1514,
+        "variacion_pct_ene_abr": 2.2,
         "base_pequena": false,
         "tasa_2025": 258.2,
-        "tasa_2025_ene_abr": 219.7,
-        "tasa_2026_ene_abr": 221.8,
-        "tasa_2026_proyectada": 266.2
+        "tasa_2025_ene_abr": 239.8,
+        "tasa_2026_ene_abr": 244.8,
+        "tasa_2026_proyectada": 266.8
       },
       "hurto_automotores": {
         "casos_2025_completo": 10,
-        "casos_2025_ene_abr": 7,
-        "casos_2026_ene_abr": 6,
+        "casos_2025_ene_abr": 9,
+        "casos_2026_ene_abr": 7,
         "variacion_pct_ene_abr": null,
         "base_pequena": true,
         "tasa_2025": 1.6,
-        "tasa_2025_ene_abr": 1.1,
-        "tasa_2026_ene_abr": 1,
+        "tasa_2025_ene_abr": 1.5,
+        "tasa_2026_ene_abr": 1.1,
         "tasa_2026_proyectada": 1.2
       }
     },
@@ -544,69 +544,69 @@
       "poblacion_2026": 557317,
       "homicidio": {
         "casos_2025_completo": 88,
-        "casos_2025_ene_abr": 72,
-        "casos_2026_ene_abr": 73,
-        "variacion_pct_ene_abr": 1.4,
+        "casos_2025_ene_abr": 79,
+        "casos_2026_ene_abr": 77,
+        "variacion_pct_ene_abr": -2.5,
         "base_pequena": false,
         "tasa_2025": 15.9,
-        "tasa_2025_ene_abr": 13,
-        "tasa_2026_ene_abr": 13.1,
-        "tasa_2026_proyectada": 15.7
+        "tasa_2025_ene_abr": 14.2,
+        "tasa_2026_ene_abr": 13.8,
+        "tasa_2026_proyectada": 15.1
       },
       "hurto_personas": {
         "casos_2025_completo": 4461,
-        "casos_2025_ene_abr": 3570,
-        "casos_2026_ene_abr": 4065,
-        "variacion_pct_ene_abr": 13.9,
+        "casos_2025_ene_abr": 4010,
+        "casos_2026_ene_abr": 4432,
+        "variacion_pct_ene_abr": 10.5,
         "base_pequena": false,
         "tasa_2025": 803.9,
-        "tasa_2025_ene_abr": 643.3,
-        "tasa_2026_ene_abr": 729.4,
-        "tasa_2026_proyectada": 875.3
+        "tasa_2025_ene_abr": 722.6,
+        "tasa_2026_ene_abr": 795.2,
+        "tasa_2026_proyectada": 866.8
       },
       "extorsion": {
         "casos_2025_completo": 165,
-        "casos_2025_ene_abr": 135,
-        "casos_2026_ene_abr": 193,
-        "variacion_pct_ene_abr": 43,
+        "casos_2025_ene_abr": 148,
+        "casos_2026_ene_abr": 219,
+        "variacion_pct_ene_abr": 48,
         "base_pequena": false,
         "tasa_2025": 29.7,
-        "tasa_2025_ene_abr": 24.3,
-        "tasa_2026_ene_abr": 34.6,
-        "tasa_2026_proyectada": 41.6
+        "tasa_2025_ene_abr": 26.7,
+        "tasa_2026_ene_abr": 39.3,
+        "tasa_2026_proyectada": 42.8
       },
       "hurto_residencias": {
         "casos_2025_completo": 482,
-        "casos_2025_ene_abr": 414,
-        "casos_2026_ene_abr": 431,
-        "variacion_pct_ene_abr": 4.1,
+        "casos_2025_ene_abr": 455,
+        "casos_2026_ene_abr": 507,
+        "variacion_pct_ene_abr": 11.4,
         "base_pequena": false,
         "tasa_2025": 86.9,
-        "tasa_2025_ene_abr": 74.6,
-        "tasa_2026_ene_abr": 77.3,
-        "tasa_2026_proyectada": 92.8
+        "tasa_2025_ene_abr": 82,
+        "tasa_2026_ene_abr": 91,
+        "tasa_2026_proyectada": 99.2
       },
       "violencia_intra": {
         "casos_2025_completo": 2004,
-        "casos_2025_ene_abr": 1693,
-        "casos_2026_ene_abr": 1919,
-        "variacion_pct_ene_abr": 13.3,
+        "casos_2025_ene_abr": 1871,
+        "casos_2026_ene_abr": 2128,
+        "variacion_pct_ene_abr": 13.7,
         "base_pequena": false,
         "tasa_2025": 361.1,
-        "tasa_2025_ene_abr": 305.1,
-        "tasa_2026_ene_abr": 344.3,
-        "tasa_2026_proyectada": 413.2
+        "tasa_2025_ene_abr": 337.1,
+        "tasa_2026_ene_abr": 381.8,
+        "tasa_2026_proyectada": 416.2
       },
       "hurto_automotores": {
         "casos_2025_completo": 21,
         "casos_2025_ene_abr": 21,
-        "casos_2026_ene_abr": 15,
-        "variacion_pct_ene_abr": -28.6,
+        "casos_2026_ene_abr": 21,
+        "variacion_pct_ene_abr": 0,
         "base_pequena": false,
         "tasa_2025": 3.8,
         "tasa_2025_ene_abr": 3.8,
-        "tasa_2026_ene_abr": 2.7,
-        "tasa_2026_proyectada": 3.2
+        "tasa_2026_ene_abr": 3.8,
+        "tasa_2026_proyectada": 4.1
       }
     },
     {
@@ -616,69 +616,69 @@
       "poblacion_2026": 588645,
       "homicidio": {
         "casos_2025_completo": 156,
-        "casos_2025_ene_abr": 123,
-        "casos_2026_ene_abr": 95,
-        "variacion_pct_ene_abr": -22.8,
+        "casos_2025_ene_abr": 134,
+        "casos_2026_ene_abr": 107,
+        "variacion_pct_ene_abr": -20.1,
         "base_pequena": false,
         "tasa_2025": 26.7,
-        "tasa_2025_ene_abr": 21,
-        "tasa_2026_ene_abr": 16.1,
-        "tasa_2026_proyectada": 19.4
+        "tasa_2025_ene_abr": 22.9,
+        "tasa_2026_ene_abr": 18.2,
+        "tasa_2026_proyectada": 19.8
       },
       "hurto_personas": {
         "casos_2025_completo": 4939,
-        "casos_2025_ene_abr": 4153,
-        "casos_2026_ene_abr": 3719,
-        "variacion_pct_ene_abr": -10.5,
+        "casos_2025_ene_abr": 4532,
+        "casos_2026_ene_abr": 3989,
+        "variacion_pct_ene_abr": -12,
         "base_pequena": false,
         "tasa_2025": 845.2,
-        "tasa_2025_ene_abr": 710.7,
-        "tasa_2026_ene_abr": 631.8,
-        "tasa_2026_proyectada": 758.1
+        "tasa_2025_ene_abr": 775.5,
+        "tasa_2026_ene_abr": 677.7,
+        "tasa_2026_proyectada": 738.6
       },
       "extorsion": {
         "casos_2025_completo": 341,
-        "casos_2025_ene_abr": 271,
-        "casos_2026_ene_abr": 287,
-        "variacion_pct_ene_abr": 5.9,
+        "casos_2025_ene_abr": 305,
+        "casos_2026_ene_abr": 317,
+        "variacion_pct_ene_abr": 3.9,
         "base_pequena": false,
         "tasa_2025": 58.4,
-        "tasa_2025_ene_abr": 46.4,
-        "tasa_2026_ene_abr": 48.8,
-        "tasa_2026_proyectada": 58.5
+        "tasa_2025_ene_abr": 52.2,
+        "tasa_2026_ene_abr": 53.9,
+        "tasa_2026_proyectada": 58.7
       },
       "hurto_residencias": {
         "casos_2025_completo": 867,
-        "casos_2025_ene_abr": 716,
-        "casos_2026_ene_abr": 631,
-        "variacion_pct_ene_abr": -11.9,
+        "casos_2025_ene_abr": 788,
+        "casos_2026_ene_abr": 755,
+        "variacion_pct_ene_abr": -4.2,
         "base_pequena": false,
         "tasa_2025": 148.4,
-        "tasa_2025_ene_abr": 122.5,
-        "tasa_2026_ene_abr": 107.2,
-        "tasa_2026_proyectada": 128.6
+        "tasa_2025_ene_abr": 134.8,
+        "tasa_2026_ene_abr": 128.3,
+        "tasa_2026_proyectada": 139.8
       },
       "violencia_intra": {
         "casos_2025_completo": 1744,
-        "casos_2025_ene_abr": 1410,
-        "casos_2026_ene_abr": 1840,
-        "variacion_pct_ene_abr": 30.5,
+        "casos_2025_ene_abr": 1593,
+        "casos_2026_ene_abr": 2029,
+        "variacion_pct_ene_abr": 27.4,
         "base_pequena": false,
         "tasa_2025": 298.4,
-        "tasa_2025_ene_abr": 241.3,
-        "tasa_2026_ene_abr": 312.6,
-        "tasa_2026_proyectada": 375.1
+        "tasa_2025_ene_abr": 272.6,
+        "tasa_2026_ene_abr": 344.7,
+        "tasa_2026_proyectada": 375.7
       },
       "hurto_automotores": {
         "casos_2025_completo": 34,
-        "casos_2025_ene_abr": 29,
-        "casos_2026_ene_abr": 26,
-        "variacion_pct_ene_abr": -10.3,
+        "casos_2025_ene_abr": 33,
+        "casos_2026_ene_abr": 30,
+        "variacion_pct_ene_abr": -9.1,
         "base_pequena": false,
         "tasa_2025": 5.8,
-        "tasa_2025_ene_abr": 5,
-        "tasa_2026_ene_abr": 4.4,
-        "tasa_2026_proyectada": 5.3
+        "tasa_2025_ene_abr": 5.6,
+        "tasa_2026_ene_abr": 5.1,
+        "tasa_2026_proyectada": 5.6
       }
     },
     {
@@ -688,69 +688,69 @@
       "poblacion_2026": 588662,
       "homicidio": {
         "casos_2025_completo": 170,
-        "casos_2025_ene_abr": 141,
-        "casos_2026_ene_abr": 95,
-        "variacion_pct_ene_abr": -32.6,
+        "casos_2025_ene_abr": 158,
+        "casos_2026_ene_abr": 113,
+        "variacion_pct_ene_abr": -28.5,
         "base_pequena": false,
         "tasa_2025": 29.2,
-        "tasa_2025_ene_abr": 24.2,
-        "tasa_2026_ene_abr": 16.1,
-        "tasa_2026_proyectada": 19.4
+        "tasa_2025_ene_abr": 27.1,
+        "tasa_2026_ene_abr": 19.2,
+        "tasa_2026_proyectada": 20.9
       },
       "hurto_personas": {
         "casos_2025_completo": 2720,
-        "casos_2025_ene_abr": 2324,
-        "casos_2026_ene_abr": 1408,
-        "variacion_pct_ene_abr": -39.4,
+        "casos_2025_ene_abr": 2572,
+        "casos_2026_ene_abr": 1530,
+        "variacion_pct_ene_abr": -40.5,
         "base_pequena": false,
         "tasa_2025": 467,
-        "tasa_2025_ene_abr": 399,
-        "tasa_2026_ene_abr": 239.2,
-        "tasa_2026_proyectada": 287
+        "tasa_2025_ene_abr": 441.6,
+        "tasa_2026_ene_abr": 259.9,
+        "tasa_2026_proyectada": 283.3
       },
       "extorsion": {
         "casos_2025_completo": 154,
-        "casos_2025_ene_abr": 119,
-        "casos_2026_ene_abr": 103,
-        "variacion_pct_ene_abr": -13.4,
+        "casos_2025_ene_abr": 136,
+        "casos_2026_ene_abr": 128,
+        "variacion_pct_ene_abr": -5.9,
         "base_pequena": false,
         "tasa_2025": 26.4,
-        "tasa_2025_ene_abr": 20.4,
-        "tasa_2026_ene_abr": 17.5,
-        "tasa_2026_proyectada": 21
+        "tasa_2025_ene_abr": 23.4,
+        "tasa_2026_ene_abr": 21.7,
+        "tasa_2026_proyectada": 23.7
       },
       "hurto_residencias": {
         "casos_2025_completo": 213,
-        "casos_2025_ene_abr": 170,
-        "casos_2026_ene_abr": 140,
-        "variacion_pct_ene_abr": -17.6,
+        "casos_2025_ene_abr": 193,
+        "casos_2026_ene_abr": 137,
+        "variacion_pct_ene_abr": -29,
         "base_pequena": false,
         "tasa_2025": 36.6,
-        "tasa_2025_ene_abr": 29.2,
-        "tasa_2026_ene_abr": 23.8,
-        "tasa_2026_proyectada": 28.5
+        "tasa_2025_ene_abr": 33.1,
+        "tasa_2026_ene_abr": 23.3,
+        "tasa_2026_proyectada": 25.4
       },
       "violencia_intra": {
         "casos_2025_completo": 1517,
-        "casos_2025_ene_abr": 1312,
-        "casos_2026_ene_abr": 1381,
-        "variacion_pct_ene_abr": 5.3,
+        "casos_2025_ene_abr": 1411,
+        "casos_2026_ene_abr": 1489,
+        "variacion_pct_ene_abr": 5.5,
         "base_pequena": false,
         "tasa_2025": 260.5,
-        "tasa_2025_ene_abr": 225.3,
-        "tasa_2026_ene_abr": 234.6,
-        "tasa_2026_proyectada": 281.5
+        "tasa_2025_ene_abr": 242.3,
+        "tasa_2026_ene_abr": 252.9,
+        "tasa_2026_proyectada": 275.7
       },
       "hurto_automotores": {
         "casos_2025_completo": 18,
-        "casos_2025_ene_abr": 16,
-        "casos_2026_ene_abr": 25,
+        "casos_2025_ene_abr": 18,
+        "casos_2026_ene_abr": 26,
         "variacion_pct_ene_abr": null,
         "base_pequena": true,
         "tasa_2025": 3.1,
-        "tasa_2025_ene_abr": 2.7,
-        "tasa_2026_ene_abr": 4.2,
-        "tasa_2026_proyectada": 5.1
+        "tasa_2025_ene_abr": 3.1,
+        "tasa_2026_ene_abr": 4.4,
+        "tasa_2026_proyectada": 4.8
       }
     },
     {
@@ -760,69 +760,69 @@
       "poblacion_2026": 487820,
       "homicidio": {
         "casos_2025_completo": 206,
-        "casos_2025_ene_abr": 185,
-        "casos_2026_ene_abr": 136,
-        "variacion_pct_ene_abr": -26.5,
+        "casos_2025_ene_abr": 197,
+        "casos_2026_ene_abr": 148,
+        "variacion_pct_ene_abr": -24.9,
         "base_pequena": false,
         "tasa_2025": 42.3,
-        "tasa_2025_ene_abr": 38,
-        "tasa_2026_ene_abr": 27.9,
-        "tasa_2026_proyectada": 33.5
+        "tasa_2025_ene_abr": 40.4,
+        "tasa_2026_ene_abr": 30.3,
+        "tasa_2026_proyectada": 33.1
       },
       "hurto_personas": {
         "casos_2025_completo": 2265,
-        "casos_2025_ene_abr": 1866,
-        "casos_2026_ene_abr": 2089,
-        "variacion_pct_ene_abr": 12,
+        "casos_2025_ene_abr": 2066,
+        "casos_2026_ene_abr": 2223,
+        "variacion_pct_ene_abr": 7.6,
         "base_pequena": false,
         "tasa_2025": 464.7,
-        "tasa_2025_ene_abr": 382.9,
-        "tasa_2026_ene_abr": 428.2,
-        "tasa_2026_proyectada": 513.9
+        "tasa_2025_ene_abr": 423.9,
+        "tasa_2026_ene_abr": 455.7,
+        "tasa_2026_proyectada": 496.7
       },
       "extorsion": {
         "casos_2025_completo": 107,
-        "casos_2025_ene_abr": 84,
-        "casos_2026_ene_abr": 88,
-        "variacion_pct_ene_abr": 4.8,
+        "casos_2025_ene_abr": 91,
+        "casos_2026_ene_abr": 105,
+        "variacion_pct_ene_abr": 15.4,
         "base_pequena": false,
         "tasa_2025": 22,
-        "tasa_2025_ene_abr": 17.2,
-        "tasa_2026_ene_abr": 18,
-        "tasa_2026_proyectada": 21.6
+        "tasa_2025_ene_abr": 18.7,
+        "tasa_2026_ene_abr": 21.5,
+        "tasa_2026_proyectada": 23.5
       },
       "hurto_residencias": {
         "casos_2025_completo": 329,
-        "casos_2025_ene_abr": 284,
-        "casos_2026_ene_abr": 226,
-        "variacion_pct_ene_abr": -20.4,
+        "casos_2025_ene_abr": 309,
+        "casos_2026_ene_abr": 275,
+        "variacion_pct_ene_abr": -11,
         "base_pequena": false,
         "tasa_2025": 67.5,
-        "tasa_2025_ene_abr": 58.3,
-        "tasa_2026_ene_abr": 46.3,
-        "tasa_2026_proyectada": 55.6
+        "tasa_2025_ene_abr": 63.4,
+        "tasa_2026_ene_abr": 56.4,
+        "tasa_2026_proyectada": 61.4
       },
       "violencia_intra": {
         "casos_2025_completo": 1077,
-        "casos_2025_ene_abr": 943,
-        "casos_2026_ene_abr": 1096,
-        "variacion_pct_ene_abr": 16.2,
+        "casos_2025_ene_abr": 1028,
+        "casos_2026_ene_abr": 1210,
+        "variacion_pct_ene_abr": 17.7,
         "base_pequena": false,
         "tasa_2025": 221,
-        "tasa_2025_ene_abr": 193.5,
-        "tasa_2026_ene_abr": 224.7,
-        "tasa_2026_proyectada": 269.6
+        "tasa_2025_ene_abr": 210.9,
+        "tasa_2026_ene_abr": 248,
+        "tasa_2026_proyectada": 270.4
       },
       "hurto_automotores": {
         "casos_2025_completo": 36,
-        "casos_2025_ene_abr": 32,
-        "casos_2026_ene_abr": 42,
-        "variacion_pct_ene_abr": 31.3,
+        "casos_2025_ene_abr": 34,
+        "casos_2026_ene_abr": 45,
+        "variacion_pct_ene_abr": 32.4,
         "base_pequena": false,
         "tasa_2025": 7.4,
-        "tasa_2025_ene_abr": 6.6,
-        "tasa_2026_ene_abr": 8.6,
-        "tasa_2026_proyectada": 10.3
+        "tasa_2025_ene_abr": 7,
+        "tasa_2026_ene_abr": 9.2,
+        "tasa_2026_proyectada": 10.1
       }
     },
     {
@@ -832,69 +832,69 @@
       "poblacion_2026": 629217,
       "homicidio": {
         "casos_2025_completo": 112,
-        "casos_2025_ene_abr": 92,
-        "casos_2026_ene_abr": 97,
-        "variacion_pct_ene_abr": 5.4,
+        "casos_2025_ene_abr": 105,
+        "casos_2026_ene_abr": 108,
+        "variacion_pct_ene_abr": 2.9,
         "base_pequena": false,
         "tasa_2025": 18.2,
-        "tasa_2025_ene_abr": 14.9,
-        "tasa_2026_ene_abr": 15.4,
-        "tasa_2026_proyectada": 18.5
+        "tasa_2025_ene_abr": 17,
+        "tasa_2026_ene_abr": 17.2,
+        "tasa_2026_proyectada": 18.7
       },
       "hurto_personas": {
         "casos_2025_completo": 2834,
-        "casos_2025_ene_abr": 2374,
-        "casos_2026_ene_abr": 2194,
-        "variacion_pct_ene_abr": -7.6,
+        "casos_2025_ene_abr": 2631,
+        "casos_2026_ene_abr": 2331,
+        "variacion_pct_ene_abr": -11.4,
         "base_pequena": false,
         "tasa_2025": 460.1,
-        "tasa_2025_ene_abr": 385.4,
-        "tasa_2026_ene_abr": 348.7,
-        "tasa_2026_proyectada": 418.4
+        "tasa_2025_ene_abr": 427.1,
+        "tasa_2026_ene_abr": 370.5,
+        "tasa_2026_proyectada": 403.8
       },
       "extorsion": {
         "casos_2025_completo": 190,
-        "casos_2025_ene_abr": 154,
-        "casos_2026_ene_abr": 175,
-        "variacion_pct_ene_abr": 13.6,
+        "casos_2025_ene_abr": 171,
+        "casos_2026_ene_abr": 189,
+        "variacion_pct_ene_abr": 10.5,
         "base_pequena": false,
         "tasa_2025": 30.8,
-        "tasa_2025_ene_abr": 25,
-        "tasa_2026_ene_abr": 27.8,
-        "tasa_2026_proyectada": 33.4
+        "tasa_2025_ene_abr": 27.8,
+        "tasa_2026_ene_abr": 30,
+        "tasa_2026_proyectada": 32.7
       },
       "hurto_residencias": {
         "casos_2025_completo": 234,
-        "casos_2025_ene_abr": 198,
-        "casos_2026_ene_abr": 178,
-        "variacion_pct_ene_abr": -10.1,
+        "casos_2025_ene_abr": 226,
+        "casos_2026_ene_abr": 223,
+        "variacion_pct_ene_abr": -1.3,
         "base_pequena": false,
         "tasa_2025": 38,
-        "tasa_2025_ene_abr": 32.1,
-        "tasa_2026_ene_abr": 28.3,
-        "tasa_2026_proyectada": 33.9
+        "tasa_2025_ene_abr": 36.7,
+        "tasa_2026_ene_abr": 35.4,
+        "tasa_2026_proyectada": 38.6
       },
       "violencia_intra": {
         "casos_2025_completo": 1226,
-        "casos_2025_ene_abr": 1095,
-        "casos_2026_ene_abr": 813,
-        "variacion_pct_ene_abr": -25.8,
+        "casos_2025_ene_abr": 1189,
+        "casos_2026_ene_abr": 911,
+        "variacion_pct_ene_abr": -23.4,
         "base_pequena": false,
         "tasa_2025": 199,
-        "tasa_2025_ene_abr": 177.8,
-        "tasa_2026_ene_abr": 129.2,
-        "tasa_2026_proyectada": 155
+        "tasa_2025_ene_abr": 193,
+        "tasa_2026_ene_abr": 144.8,
+        "tasa_2026_proyectada": 157.8
       },
       "hurto_automotores": {
         "casos_2025_completo": 74,
-        "casos_2025_ene_abr": 62,
-        "casos_2026_ene_abr": 95,
-        "variacion_pct_ene_abr": 53.2,
+        "casos_2025_ene_abr": 68,
+        "casos_2026_ene_abr": 102,
+        "variacion_pct_ene_abr": 50,
         "base_pequena": false,
         "tasa_2025": 12,
-        "tasa_2025_ene_abr": 10.1,
-        "tasa_2026_ene_abr": 15.1,
-        "tasa_2026_proyectada": 18.1
+        "tasa_2025_ene_abr": 11,
+        "tasa_2026_ene_abr": 16.2,
+        "tasa_2026_proyectada": 17.7
       }
     },
     {
@@ -904,69 +904,69 @@
       "poblacion_2026": 585029,
       "homicidio": {
         "casos_2025_completo": 43,
-        "casos_2025_ene_abr": 32,
-        "casos_2026_ene_abr": 34,
-        "variacion_pct_ene_abr": 6.3,
+        "casos_2025_ene_abr": 36,
+        "casos_2026_ene_abr": 41,
+        "variacion_pct_ene_abr": 13.9,
         "base_pequena": false,
         "tasa_2025": 7.5,
-        "tasa_2025_ene_abr": 5.6,
-        "tasa_2026_ene_abr": 5.8,
-        "tasa_2026_proyectada": 7
+        "tasa_2025_ene_abr": 6.3,
+        "tasa_2026_ene_abr": 7,
+        "tasa_2026_proyectada": 7.6
       },
       "hurto_personas": {
         "casos_2025_completo": 1421,
-        "casos_2025_ene_abr": 1208,
-        "casos_2026_ene_abr": 869,
-        "variacion_pct_ene_abr": -28.1,
+        "casos_2025_ene_abr": 1325,
+        "casos_2026_ene_abr": 875,
+        "variacion_pct_ene_abr": -34,
         "base_pequena": false,
         "tasa_2025": 247.3,
-        "tasa_2025_ene_abr": 210.2,
-        "tasa_2026_ene_abr": 148.5,
-        "tasa_2026_proyectada": 178.2
+        "tasa_2025_ene_abr": 230.6,
+        "tasa_2026_ene_abr": 149.6,
+        "tasa_2026_proyectada": 163
       },
       "extorsion": {
         "casos_2025_completo": 48,
-        "casos_2025_ene_abr": 39,
-        "casos_2026_ene_abr": 37,
-        "variacion_pct_ene_abr": -5.1,
+        "casos_2025_ene_abr": 43,
+        "casos_2026_ene_abr": 42,
+        "variacion_pct_ene_abr": -2.3,
         "base_pequena": false,
         "tasa_2025": 8.4,
-        "tasa_2025_ene_abr": 6.8,
-        "tasa_2026_ene_abr": 6.3,
-        "tasa_2026_proyectada": 7.6
+        "tasa_2025_ene_abr": 7.5,
+        "tasa_2026_ene_abr": 7.2,
+        "tasa_2026_proyectada": 7.8
       },
       "hurto_residencias": {
         "casos_2025_completo": 233,
-        "casos_2025_ene_abr": 198,
-        "casos_2026_ene_abr": 176,
-        "variacion_pct_ene_abr": -11.1,
+        "casos_2025_ene_abr": 216,
+        "casos_2026_ene_abr": 211,
+        "variacion_pct_ene_abr": -2.3,
         "base_pequena": false,
         "tasa_2025": 40.6,
-        "tasa_2025_ene_abr": 34.5,
-        "tasa_2026_ene_abr": 30.1,
-        "tasa_2026_proyectada": 36.1
+        "tasa_2025_ene_abr": 37.6,
+        "tasa_2026_ene_abr": 36.1,
+        "tasa_2026_proyectada": 39.3
       },
       "violencia_intra": {
         "casos_2025_completo": 556,
-        "casos_2025_ene_abr": 491,
-        "casos_2026_ene_abr": 549,
-        "variacion_pct_ene_abr": 11.8,
+        "casos_2025_ene_abr": 528,
+        "casos_2026_ene_abr": 647,
+        "variacion_pct_ene_abr": 22.5,
         "base_pequena": false,
         "tasa_2025": 96.8,
-        "tasa_2025_ene_abr": 85.5,
-        "tasa_2026_ene_abr": 93.8,
-        "tasa_2026_proyectada": 112.6
+        "tasa_2025_ene_abr": 91.9,
+        "tasa_2026_ene_abr": 110.6,
+        "tasa_2026_proyectada": 120.5
       },
       "hurto_automotores": {
         "casos_2025_completo": 8,
-        "casos_2025_ene_abr": 7,
-        "casos_2026_ene_abr": 9,
+        "casos_2025_ene_abr": 8,
+        "casos_2026_ene_abr": 8,
         "variacion_pct_ene_abr": null,
         "base_pequena": true,
         "tasa_2025": 1.4,
-        "tasa_2025_ene_abr": 1.2,
-        "tasa_2026_ene_abr": 1.5,
-        "tasa_2026_proyectada": 1.8
+        "tasa_2025_ene_abr": 1.4,
+        "tasa_2026_ene_abr": 1.4,
+        "tasa_2026_proyectada": 1.5
       }
     },
     {
@@ -976,69 +976,69 @@
       "poblacion_2026": 404775,
       "homicidio": {
         "casos_2025_completo": 42,
-        "casos_2025_ene_abr": 35,
-        "casos_2026_ene_abr": 29,
-        "variacion_pct_ene_abr": -17.1,
+        "casos_2025_ene_abr": 37,
+        "casos_2026_ene_abr": 31,
+        "variacion_pct_ene_abr": -16.2,
         "base_pequena": false,
         "tasa_2025": 10.4,
-        "tasa_2025_ene_abr": 8.7,
-        "tasa_2026_ene_abr": 7.2,
-        "tasa_2026_proyectada": 8.6
+        "tasa_2025_ene_abr": 9.2,
+        "tasa_2026_ene_abr": 7.7,
+        "tasa_2026_proyectada": 8.3
       },
       "hurto_personas": {
         "casos_2025_completo": 6499,
-        "casos_2025_ene_abr": 5369,
-        "casos_2026_ene_abr": 5152,
-        "variacion_pct_ene_abr": -4,
+        "casos_2025_ene_abr": 5916,
+        "casos_2026_ene_abr": 5555,
+        "variacion_pct_ene_abr": -6.1,
         "base_pequena": false,
         "tasa_2025": 1608.3,
-        "tasa_2025_ene_abr": 1328.6,
-        "tasa_2026_ene_abr": 1272.8,
-        "tasa_2026_proyectada": 1527.4
+        "tasa_2025_ene_abr": 1464,
+        "tasa_2026_ene_abr": 1372.4,
+        "tasa_2026_proyectada": 1495.9
       },
       "extorsion": {
         "casos_2025_completo": 65,
-        "casos_2025_ene_abr": 42,
+        "casos_2025_ene_abr": 50,
         "casos_2026_ene_abr": 45,
-        "variacion_pct_ene_abr": 7.1,
+        "variacion_pct_ene_abr": -10,
         "base_pequena": false,
         "tasa_2025": 16.1,
-        "tasa_2025_ene_abr": 10.4,
+        "tasa_2025_ene_abr": 12.4,
         "tasa_2026_ene_abr": 11.1,
-        "tasa_2026_proyectada": 13.3
+        "tasa_2026_proyectada": 12.1
       },
       "hurto_residencias": {
         "casos_2025_completo": 280,
-        "casos_2025_ene_abr": 223,
-        "casos_2026_ene_abr": 171,
-        "variacion_pct_ene_abr": -23.3,
+        "casos_2025_ene_abr": 264,
+        "casos_2026_ene_abr": 204,
+        "variacion_pct_ene_abr": -22.7,
         "base_pequena": false,
         "tasa_2025": 69.3,
-        "tasa_2025_ene_abr": 55.2,
-        "tasa_2026_ene_abr": 42.2,
-        "tasa_2026_proyectada": 50.7
+        "tasa_2025_ene_abr": 65.3,
+        "tasa_2026_ene_abr": 50.4,
+        "tasa_2026_proyectada": 54.9
       },
       "violencia_intra": {
         "casos_2025_completo": 1991,
-        "casos_2025_ene_abr": 1752,
-        "casos_2026_ene_abr": 1678,
+        "casos_2025_ene_abr": 1899,
+        "casos_2026_ene_abr": 1820,
         "variacion_pct_ene_abr": -4.2,
         "base_pequena": false,
         "tasa_2025": 492.7,
-        "tasa_2025_ene_abr": 433.6,
-        "tasa_2026_ene_abr": 414.6,
-        "tasa_2026_proyectada": 497.5
+        "tasa_2025_ene_abr": 469.9,
+        "tasa_2026_ene_abr": 449.6,
+        "tasa_2026_proyectada": 490.1
       },
       "hurto_automotores": {
         "casos_2025_completo": 64,
-        "casos_2025_ene_abr": 48,
-        "casos_2026_ene_abr": 40,
-        "variacion_pct_ene_abr": -16.7,
+        "casos_2025_ene_abr": 55,
+        "casos_2026_ene_abr": 45,
+        "variacion_pct_ene_abr": -18.2,
         "base_pequena": false,
         "tasa_2025": 15.8,
-        "tasa_2025_ene_abr": 11.9,
-        "tasa_2026_ene_abr": 9.9,
-        "tasa_2026_proyectada": 11.9
+        "tasa_2025_ene_abr": 13.6,
+        "tasa_2026_ene_abr": 11.1,
+        "tasa_2026_proyectada": 12.1
       }
     },
     {
@@ -1048,69 +1048,69 @@
       "poblacion_2026": 475690,
       "homicidio": {
         "casos_2025_completo": 37,
-        "casos_2025_ene_abr": 28,
-        "casos_2026_ene_abr": 34,
-        "variacion_pct_ene_abr": 21.4,
+        "casos_2025_ene_abr": 31,
+        "casos_2026_ene_abr": 37,
+        "variacion_pct_ene_abr": 19.4,
         "base_pequena": false,
         "tasa_2025": 7.8,
-        "tasa_2025_ene_abr": 5.9,
-        "tasa_2026_ene_abr": 7.1,
-        "tasa_2026_proyectada": 8.6
+        "tasa_2025_ene_abr": 6.6,
+        "tasa_2026_ene_abr": 7.8,
+        "tasa_2026_proyectada": 8.5
       },
       "hurto_personas": {
         "casos_2025_completo": 673,
-        "casos_2025_ene_abr": 584,
-        "casos_2026_ene_abr": 543,
-        "variacion_pct_ene_abr": -7,
+        "casos_2025_ene_abr": 623,
+        "casos_2026_ene_abr": 590,
+        "variacion_pct_ene_abr": -5.3,
         "base_pequena": false,
         "tasa_2025": 142.6,
-        "tasa_2025_ene_abr": 123.7,
-        "tasa_2026_ene_abr": 114.1,
-        "tasa_2026_proyectada": 137
+        "tasa_2025_ene_abr": 132,
+        "tasa_2026_ene_abr": 124,
+        "tasa_2026_proyectada": 135.2
       },
       "extorsion": {
         "casos_2025_completo": 39,
-        "casos_2025_ene_abr": 30,
-        "casos_2026_ene_abr": 27,
-        "variacion_pct_ene_abr": -10,
+        "casos_2025_ene_abr": 31,
+        "casos_2026_ene_abr": 29,
+        "variacion_pct_ene_abr": -6.5,
         "base_pequena": false,
         "tasa_2025": 8.3,
-        "tasa_2025_ene_abr": 6.4,
-        "tasa_2026_ene_abr": 5.7,
-        "tasa_2026_proyectada": 6.8
+        "tasa_2025_ene_abr": 6.6,
+        "tasa_2026_ene_abr": 6.1,
+        "tasa_2026_proyectada": 6.6
       },
       "hurto_residencias": {
         "casos_2025_completo": 168,
-        "casos_2025_ene_abr": 130,
-        "casos_2026_ene_abr": 103,
-        "variacion_pct_ene_abr": -20.8,
+        "casos_2025_ene_abr": 147,
+        "casos_2026_ene_abr": 124,
+        "variacion_pct_ene_abr": -15.6,
         "base_pequena": false,
         "tasa_2025": 35.6,
-        "tasa_2025_ene_abr": 27.5,
-        "tasa_2026_ene_abr": 21.7,
-        "tasa_2026_proyectada": 26
+        "tasa_2025_ene_abr": 31.1,
+        "tasa_2026_ene_abr": 26.1,
+        "tasa_2026_proyectada": 28.4
       },
       "violencia_intra": {
         "casos_2025_completo": 475,
-        "casos_2025_ene_abr": 431,
-        "casos_2026_ene_abr": 576,
-        "variacion_pct_ene_abr": 33.6,
+        "casos_2025_ene_abr": 459,
+        "casos_2026_ene_abr": 623,
+        "variacion_pct_ene_abr": 35.7,
         "base_pequena": false,
         "tasa_2025": 100.6,
-        "tasa_2025_ene_abr": 91.3,
-        "tasa_2026_ene_abr": 121.1,
-        "tasa_2026_proyectada": 145.3
+        "tasa_2025_ene_abr": 97.2,
+        "tasa_2026_ene_abr": 131,
+        "tasa_2026_proyectada": 142.8
       },
       "hurto_automotores": {
         "casos_2025_completo": 8,
-        "casos_2025_ene_abr": 7,
-        "casos_2026_ene_abr": 6,
+        "casos_2025_ene_abr": 8,
+        "casos_2026_ene_abr": 8,
         "variacion_pct_ene_abr": null,
         "base_pequena": true,
         "tasa_2025": 1.7,
-        "tasa_2025_ene_abr": 1.5,
-        "tasa_2026_ene_abr": 1.3,
-        "tasa_2026_proyectada": 1.5
+        "tasa_2025_ene_abr": 1.7,
+        "tasa_2026_ene_abr": 1.7,
+        "tasa_2026_proyectada": 1.8
       }
     },
     {
@@ -1120,68 +1120,68 @@
       "poblacion_2026": 408218,
       "homicidio": {
         "casos_2025_completo": 85,
-        "casos_2025_ene_abr": 75,
-        "casos_2026_ene_abr": 61,
-        "variacion_pct_ene_abr": -18.7,
+        "casos_2025_ene_abr": 81,
+        "casos_2026_ene_abr": 64,
+        "variacion_pct_ene_abr": -21,
         "base_pequena": false,
         "tasa_2025": 21.1,
-        "tasa_2025_ene_abr": 18.6,
-        "tasa_2026_ene_abr": 14.9,
-        "tasa_2026_proyectada": 17.9
+        "tasa_2025_ene_abr": 20.1,
+        "tasa_2026_ene_abr": 15.7,
+        "tasa_2026_proyectada": 17.1
       },
       "hurto_personas": {
         "casos_2025_completo": 4476,
-        "casos_2025_ene_abr": 3560,
-        "casos_2026_ene_abr": 3873,
-        "variacion_pct_ene_abr": 8.8,
+        "casos_2025_ene_abr": 4058,
+        "casos_2026_ene_abr": 4197,
+        "variacion_pct_ene_abr": 3.4,
         "base_pequena": false,
         "tasa_2025": 1112.1,
-        "tasa_2025_ene_abr": 884.5,
-        "tasa_2026_ene_abr": 948.8,
-        "tasa_2026_proyectada": 1138.5
+        "tasa_2025_ene_abr": 1008.3,
+        "tasa_2026_ene_abr": 1028.1,
+        "tasa_2026_proyectada": 1120.7
       },
       "extorsion": {
         "casos_2025_completo": 127,
-        "casos_2025_ene_abr": 109,
-        "casos_2026_ene_abr": 108,
-        "variacion_pct_ene_abr": -0.9,
+        "casos_2025_ene_abr": 122,
+        "casos_2026_ene_abr": 125,
+        "variacion_pct_ene_abr": 2.5,
         "base_pequena": false,
         "tasa_2025": 31.6,
-        "tasa_2025_ene_abr": 27.1,
-        "tasa_2026_ene_abr": 26.5,
-        "tasa_2026_proyectada": 31.7
+        "tasa_2025_ene_abr": 30.3,
+        "tasa_2026_ene_abr": 30.6,
+        "tasa_2026_proyectada": 33.4
       },
       "hurto_residencias": {
         "casos_2025_completo": 250,
-        "casos_2025_ene_abr": 204,
-        "casos_2026_ene_abr": 205,
-        "variacion_pct_ene_abr": 0.5,
+        "casos_2025_ene_abr": 230,
+        "casos_2026_ene_abr": 262,
+        "variacion_pct_ene_abr": 13.9,
         "base_pequena": false,
         "tasa_2025": 62.1,
-        "tasa_2025_ene_abr": 50.7,
-        "tasa_2026_ene_abr": 50.2,
-        "tasa_2026_proyectada": 60.3
+        "tasa_2025_ene_abr": 57.1,
+        "tasa_2026_ene_abr": 64.2,
+        "tasa_2026_proyectada": 70
       },
       "violencia_intra": {
         "casos_2025_completo": 1131,
-        "casos_2025_ene_abr": 986,
-        "casos_2026_ene_abr": 1200,
-        "variacion_pct_ene_abr": 21.7,
+        "casos_2025_ene_abr": 1071,
+        "casos_2026_ene_abr": 1309,
+        "variacion_pct_ene_abr": 22.2,
         "base_pequena": false,
         "tasa_2025": 281,
-        "tasa_2025_ene_abr": 245,
-        "tasa_2026_ene_abr": 294,
-        "tasa_2026_proyectada": 352.8
+        "tasa_2025_ene_abr": 266.1,
+        "tasa_2026_ene_abr": 320.7,
+        "tasa_2026_proyectada": 349.5
       },
       "hurto_automotores": {
         "casos_2025_completo": 16,
         "casos_2025_ene_abr": 15,
-        "casos_2026_ene_abr": 10,
+        "casos_2026_ene_abr": 11,
         "variacion_pct_ene_abr": null,
         "base_pequena": true,
         "tasa_2025": 4,
         "tasa_2025_ene_abr": 3.7,
-        "tasa_2026_ene_abr": 2.4,
+        "tasa_2026_ene_abr": 2.7,
         "tasa_2026_proyectada": 2.9
       }
     },
@@ -1192,68 +1192,68 @@
       "poblacion_2026": 307103,
       "homicidio": {
         "casos_2025_completo": 105,
-        "casos_2025_ene_abr": 86,
-        "casos_2026_ene_abr": 92,
-        "variacion_pct_ene_abr": 7,
+        "casos_2025_ene_abr": 95,
+        "casos_2026_ene_abr": 97,
+        "variacion_pct_ene_abr": 2.1,
         "base_pequena": false,
         "tasa_2025": 34.2,
-        "tasa_2025_ene_abr": 28,
-        "tasa_2026_ene_abr": 30,
-        "tasa_2026_proyectada": 35.9
+        "tasa_2025_ene_abr": 31,
+        "tasa_2026_ene_abr": 31.6,
+        "tasa_2026_proyectada": 34.4
       },
       "hurto_personas": {
         "casos_2025_completo": 960,
-        "casos_2025_ene_abr": 865,
-        "casos_2026_ene_abr": 389,
-        "variacion_pct_ene_abr": -55,
+        "casos_2025_ene_abr": 904,
+        "casos_2026_ene_abr": 443,
+        "variacion_pct_ene_abr": -51,
         "base_pequena": false,
         "tasa_2025": 313,
-        "tasa_2025_ene_abr": 282.1,
-        "tasa_2026_ene_abr": 126.7,
-        "tasa_2026_proyectada": 152
+        "tasa_2025_ene_abr": 294.8,
+        "tasa_2026_ene_abr": 144.3,
+        "tasa_2026_proyectada": 157.2
       },
       "extorsion": {
         "casos_2025_completo": 69,
-        "casos_2025_ene_abr": 60,
-        "casos_2026_ene_abr": 44,
-        "variacion_pct_ene_abr": -26.7,
+        "casos_2025_ene_abr": 62,
+        "casos_2026_ene_abr": 52,
+        "variacion_pct_ene_abr": -16.1,
         "base_pequena": false,
         "tasa_2025": 22.5,
-        "tasa_2025_ene_abr": 19.6,
-        "tasa_2026_ene_abr": 14.3,
-        "tasa_2026_proyectada": 17.2
+        "tasa_2025_ene_abr": 20.2,
+        "tasa_2026_ene_abr": 16.9,
+        "tasa_2026_proyectada": 18.5
       },
       "hurto_residencias": {
         "casos_2025_completo": 179,
-        "casos_2025_ene_abr": 168,
-        "casos_2026_ene_abr": 64,
-        "variacion_pct_ene_abr": -61.9,
+        "casos_2025_ene_abr": 175,
+        "casos_2026_ene_abr": 56,
+        "variacion_pct_ene_abr": -68,
         "base_pequena": false,
         "tasa_2025": 58.4,
-        "tasa_2025_ene_abr": 54.8,
-        "tasa_2026_ene_abr": 20.8,
-        "tasa_2026_proyectada": 25
+        "tasa_2025_ene_abr": 57.1,
+        "tasa_2026_ene_abr": 18.2,
+        "tasa_2026_proyectada": 19.9
       },
       "violencia_intra": {
         "casos_2025_completo": 453,
-        "casos_2025_ene_abr": 374,
-        "casos_2026_ene_abr": 375,
-        "variacion_pct_ene_abr": 0.3,
+        "casos_2025_ene_abr": 423,
+        "casos_2026_ene_abr": 424,
+        "variacion_pct_ene_abr": 0.2,
         "base_pequena": false,
         "tasa_2025": 147.7,
-        "tasa_2025_ene_abr": 122,
-        "tasa_2026_ene_abr": 122.1,
-        "tasa_2026_proyectada": 146.5
+        "tasa_2025_ene_abr": 137.9,
+        "tasa_2026_ene_abr": 138.1,
+        "tasa_2026_proyectada": 150.5
       },
       "hurto_automotores": {
         "casos_2025_completo": 12,
         "casos_2025_ene_abr": 12,
-        "casos_2026_ene_abr": 9,
+        "casos_2026_ene_abr": 10,
         "variacion_pct_ene_abr": null,
         "base_pequena": true,
         "tasa_2025": 3.9,
         "tasa_2025_ene_abr": 3.9,
-        "tasa_2026_ene_abr": 2.9,
+        "tasa_2026_ene_abr": 3.3,
         "tasa_2026_proyectada": 3.5
       }
     },
@@ -1264,69 +1264,69 @@
       "poblacion_2026": 355347,
       "homicidio": {
         "casos_2025_completo": 72,
-        "casos_2025_ene_abr": 59,
-        "casos_2026_ene_abr": 57,
-        "variacion_pct_ene_abr": -3.4,
+        "casos_2025_ene_abr": 69,
+        "casos_2026_ene_abr": 64,
+        "variacion_pct_ene_abr": -7.2,
         "base_pequena": false,
         "tasa_2025": 20.4,
-        "tasa_2025_ene_abr": 16.8,
-        "tasa_2026_ene_abr": 16,
-        "tasa_2026_proyectada": 19.2
+        "tasa_2025_ene_abr": 19.6,
+        "tasa_2026_ene_abr": 18,
+        "tasa_2026_proyectada": 19.6
       },
       "hurto_personas": {
         "casos_2025_completo": 3888,
-        "casos_2025_ene_abr": 3123,
-        "casos_2026_ene_abr": 3583,
-        "variacion_pct_ene_abr": 14.7,
+        "casos_2025_ene_abr": 3496,
+        "casos_2026_ene_abr": 3882,
+        "variacion_pct_ene_abr": 11,
         "base_pequena": false,
         "tasa_2025": 1104.1,
-        "tasa_2025_ene_abr": 886.8,
-        "tasa_2026_ene_abr": 1008.3,
-        "tasa_2026_proyectada": 1210
+        "tasa_2025_ene_abr": 992.8,
+        "tasa_2026_ene_abr": 1092.5,
+        "tasa_2026_proyectada": 1190.8
       },
       "extorsion": {
         "casos_2025_completo": 173,
-        "casos_2025_ene_abr": 138,
-        "casos_2026_ene_abr": 202,
-        "variacion_pct_ene_abr": 46.4,
+        "casos_2025_ene_abr": 158,
+        "casos_2026_ene_abr": 215,
+        "variacion_pct_ene_abr": 36.1,
         "base_pequena": false,
         "tasa_2025": 49.1,
-        "tasa_2025_ene_abr": 39.2,
-        "tasa_2026_ene_abr": 56.8,
-        "tasa_2026_proyectada": 68.2
+        "tasa_2025_ene_abr": 44.9,
+        "tasa_2026_ene_abr": 60.5,
+        "tasa_2026_proyectada": 65.9
       },
       "hurto_residencias": {
         "casos_2025_completo": 425,
-        "casos_2025_ene_abr": 332,
-        "casos_2026_ene_abr": 305,
-        "variacion_pct_ene_abr": -8.1,
+        "casos_2025_ene_abr": 386,
+        "casos_2026_ene_abr": 391,
+        "variacion_pct_ene_abr": 1.3,
         "base_pequena": false,
         "tasa_2025": 120.7,
-        "tasa_2025_ene_abr": 94.3,
-        "tasa_2026_ene_abr": 85.8,
-        "tasa_2026_proyectada": 103
+        "tasa_2025_ene_abr": 109.6,
+        "tasa_2026_ene_abr": 110,
+        "tasa_2026_proyectada": 119.9
       },
       "violencia_intra": {
         "casos_2025_completo": 1102,
-        "casos_2025_ene_abr": 921,
-        "casos_2026_ene_abr": 1076,
-        "variacion_pct_ene_abr": 16.8,
+        "casos_2025_ene_abr": 1011,
+        "casos_2026_ene_abr": 1195,
+        "variacion_pct_ene_abr": 18.2,
         "base_pequena": false,
         "tasa_2025": 312.9,
-        "tasa_2025_ene_abr": 261.5,
-        "tasa_2026_ene_abr": 302.8,
-        "tasa_2026_proyectada": 363.4
+        "tasa_2025_ene_abr": 287.1,
+        "tasa_2026_ene_abr": 336.3,
+        "tasa_2026_proyectada": 366.6
       },
       "hurto_automotores": {
         "casos_2025_completo": 204,
-        "casos_2025_ene_abr": 171,
-        "casos_2026_ene_abr": 163,
-        "variacion_pct_ene_abr": -4.7,
+        "casos_2025_ene_abr": 187,
+        "casos_2026_ene_abr": 176,
+        "variacion_pct_ene_abr": -5.9,
         "base_pequena": false,
         "tasa_2025": 57.9,
-        "tasa_2025_ene_abr": 48.6,
-        "tasa_2026_ene_abr": 45.9,
-        "tasa_2026_proyectada": 55
+        "tasa_2025_ene_abr": 53.1,
+        "tasa_2026_ene_abr": 49.5,
+        "tasa_2026_proyectada": 54
       }
     },
     {
@@ -1336,58 +1336,58 @@
       "poblacion_2026": 331045,
       "homicidio": {
         "casos_2025_completo": 59,
-        "casos_2025_ene_abr": 43,
-        "casos_2026_ene_abr": 41,
-        "variacion_pct_ene_abr": -4.7,
+        "casos_2025_ene_abr": 52,
+        "casos_2026_ene_abr": 44,
+        "variacion_pct_ene_abr": -15.4,
         "base_pequena": false,
         "tasa_2025": 18.1,
-        "tasa_2025_ene_abr": 13.2,
-        "tasa_2026_ene_abr": 12.4,
-        "tasa_2026_proyectada": 14.9
+        "tasa_2025_ene_abr": 16,
+        "tasa_2026_ene_abr": 13.3,
+        "tasa_2026_proyectada": 14.5
       },
       "hurto_personas": {
         "casos_2025_completo": 537,
-        "casos_2025_ene_abr": 470,
-        "casos_2026_ene_abr": 346,
-        "variacion_pct_ene_abr": -26.4,
+        "casos_2025_ene_abr": 507,
+        "casos_2026_ene_abr": 383,
+        "variacion_pct_ene_abr": -24.5,
         "base_pequena": false,
         "tasa_2025": 164.9,
-        "tasa_2025_ene_abr": 144.3,
-        "tasa_2026_ene_abr": 104.5,
-        "tasa_2026_proyectada": 125.4
+        "tasa_2025_ene_abr": 155.7,
+        "tasa_2026_ene_abr": 115.7,
+        "tasa_2026_proyectada": 126.1
       },
       "extorsion": {
         "casos_2025_completo": 97,
-        "casos_2025_ene_abr": 80,
-        "casos_2026_ene_abr": 136,
-        "variacion_pct_ene_abr": 70,
+        "casos_2025_ene_abr": 88,
+        "casos_2026_ene_abr": 146,
+        "variacion_pct_ene_abr": 65.9,
         "base_pequena": false,
         "tasa_2025": 29.8,
-        "tasa_2025_ene_abr": 24.6,
-        "tasa_2026_ene_abr": 41.1,
-        "tasa_2026_proyectada": 49.3
+        "tasa_2025_ene_abr": 27,
+        "tasa_2026_ene_abr": 44.1,
+        "tasa_2026_proyectada": 48.1
       },
       "hurto_residencias": {
         "casos_2025_completo": 136,
-        "casos_2025_ene_abr": 118,
-        "casos_2026_ene_abr": 88,
-        "variacion_pct_ene_abr": -25.4,
+        "casos_2025_ene_abr": 130,
+        "casos_2026_ene_abr": 99,
+        "variacion_pct_ene_abr": -23.8,
         "base_pequena": false,
         "tasa_2025": 41.8,
-        "tasa_2025_ene_abr": 36.2,
-        "tasa_2026_ene_abr": 26.6,
-        "tasa_2026_proyectada": 31.9
+        "tasa_2025_ene_abr": 39.9,
+        "tasa_2026_ene_abr": 29.9,
+        "tasa_2026_proyectada": 32.6
       },
       "violencia_intra": {
         "casos_2025_completo": 510,
-        "casos_2025_ene_abr": 418,
-        "casos_2026_ene_abr": 475,
-        "variacion_pct_ene_abr": 13.6,
+        "casos_2025_ene_abr": 467,
+        "casos_2026_ene_abr": 519,
+        "variacion_pct_ene_abr": 11.1,
         "base_pequena": false,
         "tasa_2025": 156.6,
-        "tasa_2025_ene_abr": 128.3,
-        "tasa_2026_ene_abr": 143.5,
-        "tasa_2026_proyectada": 172.2
+        "tasa_2025_ene_abr": 143.4,
+        "tasa_2026_ene_abr": 156.8,
+        "tasa_2026_proyectada": 170.9
       },
       "hurto_automotores": {
         "casos_2025_completo": 3,
@@ -1408,69 +1408,69 @@
       "poblacion_2026": 211811,
       "homicidio": {
         "casos_2025_completo": 100,
-        "casos_2025_ene_abr": 77,
-        "casos_2026_ene_abr": 106,
-        "variacion_pct_ene_abr": 37.7,
+        "casos_2025_ene_abr": 85,
+        "casos_2026_ene_abr": 113,
+        "variacion_pct_ene_abr": 32.9,
         "base_pequena": false,
         "tasa_2025": 47.4,
-        "tasa_2025_ene_abr": 36.5,
-        "tasa_2026_ene_abr": 50,
-        "tasa_2026_proyectada": 60.1
+        "tasa_2025_ene_abr": 40.3,
+        "tasa_2026_ene_abr": 53.3,
+        "tasa_2026_proyectada": 58.2
       },
       "hurto_personas": {
         "casos_2025_completo": 391,
-        "casos_2025_ene_abr": 333,
-        "casos_2026_ene_abr": 278,
-        "variacion_pct_ene_abr": -16.5,
+        "casos_2025_ene_abr": 359,
+        "casos_2026_ene_abr": 291,
+        "variacion_pct_ene_abr": -18.9,
         "base_pequena": false,
         "tasa_2025": 185.4,
-        "tasa_2025_ene_abr": 157.9,
-        "tasa_2026_ene_abr": 131.2,
-        "tasa_2026_proyectada": 157.5
+        "tasa_2025_ene_abr": 170.2,
+        "tasa_2026_ene_abr": 137.4,
+        "tasa_2026_proyectada": 149.8
       },
       "extorsion": {
         "casos_2025_completo": 71,
-        "casos_2025_ene_abr": 52,
-        "casos_2026_ene_abr": 86,
-        "variacion_pct_ene_abr": 65.4,
+        "casos_2025_ene_abr": 63,
+        "casos_2026_ene_abr": 92,
+        "variacion_pct_ene_abr": 46,
         "base_pequena": false,
         "tasa_2025": 33.7,
-        "tasa_2025_ene_abr": 24.7,
-        "tasa_2026_ene_abr": 40.6,
-        "tasa_2026_proyectada": 48.7
+        "tasa_2025_ene_abr": 29.9,
+        "tasa_2026_ene_abr": 43.4,
+        "tasa_2026_proyectada": 47.3
       },
       "hurto_residencias": {
         "casos_2025_completo": 57,
-        "casos_2025_ene_abr": 46,
-        "casos_2026_ene_abr": 36,
-        "variacion_pct_ene_abr": -21.7,
+        "casos_2025_ene_abr": 53,
+        "casos_2026_ene_abr": 43,
+        "variacion_pct_ene_abr": -18.9,
         "base_pequena": false,
         "tasa_2025": 27,
-        "tasa_2025_ene_abr": 21.8,
-        "tasa_2026_ene_abr": 17,
-        "tasa_2026_proyectada": 20.4
+        "tasa_2025_ene_abr": 25.1,
+        "tasa_2026_ene_abr": 20.3,
+        "tasa_2026_proyectada": 22.1
       },
       "violencia_intra": {
         "casos_2025_completo": 177,
-        "casos_2025_ene_abr": 148,
-        "casos_2026_ene_abr": 114,
-        "variacion_pct_ene_abr": -23,
+        "casos_2025_ene_abr": 164,
+        "casos_2026_ene_abr": 124,
+        "variacion_pct_ene_abr": -24.4,
         "base_pequena": false,
         "tasa_2025": 83.9,
-        "tasa_2025_ene_abr": 70.2,
-        "tasa_2026_ene_abr": 53.8,
-        "tasa_2026_proyectada": 64.6
+        "tasa_2025_ene_abr": 77.8,
+        "tasa_2026_ene_abr": 58.5,
+        "tasa_2026_proyectada": 63.8
       },
       "hurto_automotores": {
         "casos_2025_completo": 30,
-        "casos_2025_ene_abr": 25,
-        "casos_2026_ene_abr": 37,
-        "variacion_pct_ene_abr": 48,
+        "casos_2025_ene_abr": 26,
+        "casos_2026_ene_abr": 41,
+        "variacion_pct_ene_abr": 57.7,
         "base_pequena": false,
         "tasa_2025": 14.2,
-        "tasa_2025_ene_abr": 11.9,
-        "tasa_2026_ene_abr": 17.5,
-        "tasa_2026_proyectada": 21
+        "tasa_2025_ene_abr": 12.3,
+        "tasa_2026_ene_abr": 19.4,
+        "tasa_2026_proyectada": 21.1
       }
     },
     {
@@ -1480,69 +1480,69 @@
       "poblacion_2026": 143332,
       "homicidio": {
         "casos_2025_completo": 107,
-        "casos_2025_ene_abr": 96,
-        "casos_2026_ene_abr": 78,
-        "variacion_pct_ene_abr": -18.7,
+        "casos_2025_ene_abr": 101,
+        "casos_2026_ene_abr": 94,
+        "variacion_pct_ene_abr": -6.9,
         "base_pequena": false,
         "tasa_2025": 75.5,
-        "tasa_2025_ene_abr": 67.7,
-        "tasa_2026_ene_abr": 54.4,
-        "tasa_2026_proyectada": 65.3
+        "tasa_2025_ene_abr": 71.2,
+        "tasa_2026_ene_abr": 65.6,
+        "tasa_2026_proyectada": 71.5
       },
       "hurto_personas": {
         "casos_2025_completo": 327,
-        "casos_2025_ene_abr": 275,
-        "casos_2026_ene_abr": 130,
-        "variacion_pct_ene_abr": -52.7,
+        "casos_2025_ene_abr": 299,
+        "casos_2026_ene_abr": 139,
+        "variacion_pct_ene_abr": -53.5,
         "base_pequena": false,
         "tasa_2025": 230.6,
-        "tasa_2025_ene_abr": 194,
-        "tasa_2026_ene_abr": 90.7,
-        "tasa_2026_proyectada": 108.8
+        "tasa_2025_ene_abr": 210.9,
+        "tasa_2026_ene_abr": 97,
+        "tasa_2026_proyectada": 105.7
       },
       "extorsion": {
         "casos_2025_completo": 187,
-        "casos_2025_ene_abr": 167,
-        "casos_2026_ene_abr": 122,
-        "variacion_pct_ene_abr": -26.9,
+        "casos_2025_ene_abr": 181,
+        "casos_2026_ene_abr": 132,
+        "variacion_pct_ene_abr": -27.1,
         "base_pequena": false,
         "tasa_2025": 131.9,
-        "tasa_2025_ene_abr": 117.8,
-        "tasa_2026_ene_abr": 85.1,
-        "tasa_2026_proyectada": 102.1
+        "tasa_2025_ene_abr": 127.7,
+        "tasa_2026_ene_abr": 92.1,
+        "tasa_2026_proyectada": 100.4
       },
       "hurto_residencias": {
         "casos_2025_completo": 42,
-        "casos_2025_ene_abr": 33,
+        "casos_2025_ene_abr": 39,
         "casos_2026_ene_abr": 18,
-        "variacion_pct_ene_abr": -45.5,
+        "variacion_pct_ene_abr": -53.8,
         "base_pequena": false,
         "tasa_2025": 29.6,
-        "tasa_2025_ene_abr": 23.3,
+        "tasa_2025_ene_abr": 27.5,
         "tasa_2026_ene_abr": 12.6,
-        "tasa_2026_proyectada": 15.1
+        "tasa_2026_proyectada": 13.7
       },
       "violencia_intra": {
         "casos_2025_completo": 185,
-        "casos_2025_ene_abr": 155,
-        "casos_2026_ene_abr": 162,
-        "variacion_pct_ene_abr": 4.5,
+        "casos_2025_ene_abr": 174,
+        "casos_2026_ene_abr": 178,
+        "variacion_pct_ene_abr": 2.3,
         "base_pequena": false,
         "tasa_2025": 130.5,
-        "tasa_2025_ene_abr": 109.3,
-        "tasa_2026_ene_abr": 113,
-        "tasa_2026_proyectada": 135.6
+        "tasa_2025_ene_abr": 122.7,
+        "tasa_2026_ene_abr": 124.2,
+        "tasa_2026_proyectada": 135.4
       },
       "hurto_automotores": {
         "casos_2025_completo": 2,
-        "casos_2025_ene_abr": null,
-        "casos_2026_ene_abr": null,
+        "casos_2025_ene_abr": 1,
+        "casos_2026_ene_abr": 1,
         "variacion_pct_ene_abr": null,
-        "base_pequena": false,
+        "base_pequena": true,
         "tasa_2025": 1.4,
-        "tasa_2025_ene_abr": null,
-        "tasa_2026_ene_abr": null,
-        "tasa_2026_proyectada": null
+        "tasa_2025_ene_abr": 0.7,
+        "tasa_2026_ene_abr": 0.7,
+        "tasa_2026_proyectada": 0.8
       }
     },
     {
@@ -1552,69 +1552,69 @@
       "poblacion_2026": 191372,
       "homicidio": {
         "casos_2025_completo": 7,
-        "casos_2025_ene_abr": 4,
-        "casos_2026_ene_abr": 5,
+        "casos_2025_ene_abr": 5,
+        "casos_2026_ene_abr": 6,
         "variacion_pct_ene_abr": null,
         "base_pequena": true,
         "tasa_2025": 3.7,
-        "tasa_2025_ene_abr": 2.1,
-        "tasa_2026_ene_abr": 2.6,
-        "tasa_2026_proyectada": 3.1
+        "tasa_2025_ene_abr": 2.6,
+        "tasa_2026_ene_abr": 3.1,
+        "tasa_2026_proyectada": 3.4
       },
       "hurto_personas": {
         "casos_2025_completo": 1178,
-        "casos_2025_ene_abr": 948,
-        "casos_2026_ene_abr": 912,
-        "variacion_pct_ene_abr": -3.8,
+        "casos_2025_ene_abr": 1034,
+        "casos_2026_ene_abr": 1002,
+        "variacion_pct_ene_abr": -3.1,
         "base_pequena": false,
         "tasa_2025": 621.1,
-        "tasa_2025_ene_abr": 499.8,
-        "tasa_2026_ene_abr": 476.6,
-        "tasa_2026_proyectada": 571.9
+        "tasa_2025_ene_abr": 545.2,
+        "tasa_2026_ene_abr": 523.6,
+        "tasa_2026_proyectada": 570.7
       },
       "extorsion": {
         "casos_2025_completo": 57,
-        "casos_2025_ene_abr": 45,
-        "casos_2026_ene_abr": 39,
-        "variacion_pct_ene_abr": -13.3,
+        "casos_2025_ene_abr": 52,
+        "casos_2026_ene_abr": 45,
+        "variacion_pct_ene_abr": -13.5,
         "base_pequena": false,
         "tasa_2025": 30.1,
-        "tasa_2025_ene_abr": 23.7,
-        "tasa_2026_ene_abr": 20.4,
-        "tasa_2026_proyectada": 24.5
+        "tasa_2025_ene_abr": 27.4,
+        "tasa_2026_ene_abr": 23.5,
+        "tasa_2026_proyectada": 25.6
       },
       "hurto_residencias": {
         "casos_2025_completo": 161,
-        "casos_2025_ene_abr": 137,
-        "casos_2026_ene_abr": 81,
-        "variacion_pct_ene_abr": -40.9,
+        "casos_2025_ene_abr": 147,
+        "casos_2026_ene_abr": 101,
+        "variacion_pct_ene_abr": -31.3,
         "base_pequena": false,
         "tasa_2025": 84.9,
-        "tasa_2025_ene_abr": 72.2,
-        "tasa_2026_ene_abr": 42.3,
-        "tasa_2026_proyectada": 50.8
+        "tasa_2025_ene_abr": 77.5,
+        "tasa_2026_ene_abr": 52.8,
+        "tasa_2026_proyectada": 57.5
       },
       "violencia_intra": {
         "casos_2025_completo": 1172,
-        "casos_2025_ene_abr": 1008,
-        "casos_2026_ene_abr": 1196,
-        "variacion_pct_ene_abr": 18.7,
+        "casos_2025_ene_abr": 1102,
+        "casos_2026_ene_abr": 1279,
+        "variacion_pct_ene_abr": 16.1,
         "base_pequena": false,
         "tasa_2025": 617.9,
-        "tasa_2025_ene_abr": 531.5,
-        "tasa_2026_ene_abr": 625,
-        "tasa_2026_proyectada": 750
+        "tasa_2025_ene_abr": 581,
+        "tasa_2026_ene_abr": 668.3,
+        "tasa_2026_proyectada": 728.5
       },
       "hurto_automotores": {
         "casos_2025_completo": 11,
-        "casos_2025_ene_abr": 10,
-        "casos_2026_ene_abr": 2,
+        "casos_2025_ene_abr": 11,
+        "casos_2026_ene_abr": 3,
         "variacion_pct_ene_abr": null,
         "base_pequena": true,
         "tasa_2025": 5.8,
-        "tasa_2025_ene_abr": 5.3,
-        "tasa_2026_ene_abr": 1,
-        "tasa_2026_proyectada": 1.3
+        "tasa_2025_ene_abr": 5.8,
+        "tasa_2026_ene_abr": 1.6,
+        "tasa_2026_proyectada": 1.7
       }
     },
     {
@@ -1624,69 +1624,69 @@
       "poblacion_2026": 188620,
       "homicidio": {
         "casos_2025_completo": 21,
-        "casos_2025_ene_abr": 15,
-        "casos_2026_ene_abr": 36,
+        "casos_2025_ene_abr": 16,
+        "casos_2026_ene_abr": 44,
         "variacion_pct_ene_abr": null,
         "base_pequena": true,
         "tasa_2025": 11.3,
-        "tasa_2025_ene_abr": 8,
-        "tasa_2026_ene_abr": 19.1,
-        "tasa_2026_proyectada": 22.9
+        "tasa_2025_ene_abr": 8.6,
+        "tasa_2026_ene_abr": 23.3,
+        "tasa_2026_proyectada": 25.4
       },
       "hurto_personas": {
         "casos_2025_completo": 711,
-        "casos_2025_ene_abr": 579,
-        "casos_2026_ene_abr": 612,
-        "variacion_pct_ene_abr": 5.7,
+        "casos_2025_ene_abr": 641,
+        "casos_2026_ene_abr": 687,
+        "variacion_pct_ene_abr": 7.2,
         "base_pequena": false,
         "tasa_2025": 381.2,
-        "tasa_2025_ene_abr": 310.5,
-        "tasa_2026_ene_abr": 324.5,
-        "tasa_2026_proyectada": 389.4
+        "tasa_2025_ene_abr": 343.7,
+        "tasa_2026_ene_abr": 364.2,
+        "tasa_2026_proyectada": 397
       },
       "extorsion": {
         "casos_2025_completo": 82,
-        "casos_2025_ene_abr": 71,
-        "casos_2026_ene_abr": 61,
-        "variacion_pct_ene_abr": -14.1,
+        "casos_2025_ene_abr": 78,
+        "casos_2026_ene_abr": 72,
+        "variacion_pct_ene_abr": -7.7,
         "base_pequena": false,
         "tasa_2025": 44,
-        "tasa_2025_ene_abr": 38.1,
-        "tasa_2026_ene_abr": 32.3,
-        "tasa_2026_proyectada": 38.8
+        "tasa_2025_ene_abr": 41.8,
+        "tasa_2026_ene_abr": 38.2,
+        "tasa_2026_proyectada": 41.6
       },
       "hurto_residencias": {
         "casos_2025_completo": 200,
-        "casos_2025_ene_abr": 166,
-        "casos_2026_ene_abr": 146,
-        "variacion_pct_ene_abr": -12,
+        "casos_2025_ene_abr": 183,
+        "casos_2026_ene_abr": 158,
+        "variacion_pct_ene_abr": -13.7,
         "base_pequena": false,
         "tasa_2025": 107.2,
-        "tasa_2025_ene_abr": 89,
-        "tasa_2026_ene_abr": 77.4,
-        "tasa_2026_proyectada": 92.9
+        "tasa_2025_ene_abr": 98.1,
+        "tasa_2026_ene_abr": 83.8,
+        "tasa_2026_proyectada": 91.3
       },
       "violencia_intra": {
         "casos_2025_completo": 398,
-        "casos_2025_ene_abr": 345,
-        "casos_2026_ene_abr": 396,
-        "variacion_pct_ene_abr": 14.8,
+        "casos_2025_ene_abr": 377,
+        "casos_2026_ene_abr": 439,
+        "variacion_pct_ene_abr": 16.4,
         "base_pequena": false,
         "tasa_2025": 213.4,
-        "tasa_2025_ene_abr": 185,
-        "tasa_2026_ene_abr": 209.9,
-        "tasa_2026_proyectada": 251.9
+        "tasa_2025_ene_abr": 202.1,
+        "tasa_2026_ene_abr": 232.7,
+        "tasa_2026_proyectada": 253.7
       },
       "hurto_automotores": {
         "casos_2025_completo": 4,
-        "casos_2025_ene_abr": 2,
-        "casos_2026_ene_abr": 3,
+        "casos_2025_ene_abr": 3,
+        "casos_2026_ene_abr": 4,
         "variacion_pct_ene_abr": null,
         "base_pequena": true,
         "tasa_2025": 2.1,
-        "tasa_2025_ene_abr": 1.1,
-        "tasa_2026_ene_abr": 1.6,
-        "tasa_2026_proyectada": 1.9
+        "tasa_2025_ene_abr": 1.6,
+        "tasa_2026_ene_abr": 2.1,
+        "tasa_2026_proyectada": 2.3
       }
     },
     {
@@ -1696,69 +1696,69 @@
       "poblacion_2026": 198423,
       "homicidio": {
         "casos_2025_completo": 46,
-        "casos_2025_ene_abr": 40,
-        "casos_2026_ene_abr": 23,
-        "variacion_pct_ene_abr": -42.5,
+        "casos_2025_ene_abr": 41,
+        "casos_2026_ene_abr": 25,
+        "variacion_pct_ene_abr": -39,
         "base_pequena": false,
         "tasa_2025": 23.5,
-        "tasa_2025_ene_abr": 20.4,
-        "tasa_2026_ene_abr": 11.6,
-        "tasa_2026_proyectada": 13.9
+        "tasa_2025_ene_abr": 21,
+        "tasa_2026_ene_abr": 12.6,
+        "tasa_2026_proyectada": 13.7
       },
       "hurto_personas": {
         "casos_2025_completo": 1317,
-        "casos_2025_ene_abr": 1028,
-        "casos_2026_ene_abr": 961,
-        "variacion_pct_ene_abr": -6.5,
+        "casos_2025_ene_abr": 1160,
+        "casos_2026_ene_abr": 1042,
+        "variacion_pct_ene_abr": -10.2,
         "base_pequena": false,
         "tasa_2025": 673.3,
-        "tasa_2025_ene_abr": 525.6,
-        "tasa_2026_ene_abr": 484.3,
-        "tasa_2026_proyectada": 581.2
+        "tasa_2025_ene_abr": 593,
+        "tasa_2026_ene_abr": 525.1,
+        "tasa_2026_proyectada": 572.4
       },
       "extorsion": {
         "casos_2025_completo": 47,
-        "casos_2025_ene_abr": 38,
-        "casos_2026_ene_abr": 33,
-        "variacion_pct_ene_abr": -13.2,
+        "casos_2025_ene_abr": 43,
+        "casos_2026_ene_abr": 31,
+        "variacion_pct_ene_abr": -27.9,
         "base_pequena": false,
         "tasa_2025": 24,
-        "tasa_2025_ene_abr": 19.4,
-        "tasa_2026_ene_abr": 16.6,
-        "tasa_2026_proyectada": 20
+        "tasa_2025_ene_abr": 22,
+        "tasa_2026_ene_abr": 15.6,
+        "tasa_2026_proyectada": 17
       },
       "hurto_residencias": {
         "casos_2025_completo": 184,
-        "casos_2025_ene_abr": 156,
-        "casos_2026_ene_abr": 135,
-        "variacion_pct_ene_abr": -13.5,
+        "casos_2025_ene_abr": 172,
+        "casos_2026_ene_abr": 163,
+        "variacion_pct_ene_abr": -5.2,
         "base_pequena": false,
         "tasa_2025": 94.1,
-        "tasa_2025_ene_abr": 79.8,
-        "tasa_2026_ene_abr": 68,
-        "tasa_2026_proyectada": 81.6
+        "tasa_2025_ene_abr": 87.9,
+        "tasa_2026_ene_abr": 82.1,
+        "tasa_2026_proyectada": 89.5
       },
       "violencia_intra": {
         "casos_2025_completo": 539,
-        "casos_2025_ene_abr": 463,
-        "casos_2026_ene_abr": 471,
-        "variacion_pct_ene_abr": 1.7,
+        "casos_2025_ene_abr": 498,
+        "casos_2026_ene_abr": 548,
+        "variacion_pct_ene_abr": 10,
         "base_pequena": false,
         "tasa_2025": 275.6,
-        "tasa_2025_ene_abr": 236.7,
-        "tasa_2026_ene_abr": 237.4,
-        "tasa_2026_proyectada": 284.8
+        "tasa_2025_ene_abr": 254.6,
+        "tasa_2026_ene_abr": 276.2,
+        "tasa_2026_proyectada": 301
       },
       "hurto_automotores": {
         "casos_2025_completo": 7,
-        "casos_2025_ene_abr": 3,
+        "casos_2025_ene_abr": 4,
         "casos_2026_ene_abr": 4,
         "variacion_pct_ene_abr": null,
         "base_pequena": true,
         "tasa_2025": 3.6,
-        "tasa_2025_ene_abr": 1.5,
+        "tasa_2025_ene_abr": 2,
         "tasa_2026_ene_abr": 2,
-        "tasa_2026_proyectada": 2.4
+        "tasa_2026_proyectada": 2.2
       }
     },
     {
@@ -1768,58 +1768,58 @@
       "poblacion_2026": 91253,
       "homicidio": {
         "casos_2025_completo": 14,
-        "casos_2025_ene_abr": 13,
+        "casos_2025_ene_abr": 14,
         "casos_2026_ene_abr": 7,
         "variacion_pct_ene_abr": null,
         "base_pequena": true,
         "tasa_2025": 15.4,
-        "tasa_2025_ene_abr": 14.3,
+        "tasa_2025_ene_abr": 15.4,
         "tasa_2026_ene_abr": 7.7,
-        "tasa_2026_proyectada": 9.2
+        "tasa_2026_proyectada": 8.4
       },
       "hurto_personas": {
         "casos_2025_completo": 75,
-        "casos_2025_ene_abr": 57,
-        "casos_2026_ene_abr": 108,
-        "variacion_pct_ene_abr": 89.5,
+        "casos_2025_ene_abr": 66,
+        "casos_2026_ene_abr": 118,
+        "variacion_pct_ene_abr": 78.8,
         "base_pequena": false,
         "tasa_2025": 82.4,
-        "tasa_2025_ene_abr": 62.6,
-        "tasa_2026_ene_abr": 118.4,
-        "tasa_2026_proyectada": 142
+        "tasa_2025_ene_abr": 72.5,
+        "tasa_2026_ene_abr": 129.3,
+        "tasa_2026_proyectada": 140.9
       },
       "extorsion": {
         "casos_2025_completo": 47,
-        "casos_2025_ene_abr": 33,
-        "casos_2026_ene_abr": 33,
-        "variacion_pct_ene_abr": 0,
+        "casos_2025_ene_abr": 39,
+        "casos_2026_ene_abr": 34,
+        "variacion_pct_ene_abr": -12.8,
         "base_pequena": false,
         "tasa_2025": 51.6,
-        "tasa_2025_ene_abr": 36.3,
-        "tasa_2026_ene_abr": 36.2,
-        "tasa_2026_proyectada": 43.4
+        "tasa_2025_ene_abr": 42.8,
+        "tasa_2026_ene_abr": 37.3,
+        "tasa_2026_proyectada": 40.6
       },
       "hurto_residencias": {
         "casos_2025_completo": 27,
-        "casos_2025_ene_abr": 24,
-        "casos_2026_ene_abr": 39,
-        "variacion_pct_ene_abr": 62.5,
+        "casos_2025_ene_abr": 25,
+        "casos_2026_ene_abr": 50,
+        "variacion_pct_ene_abr": 100,
         "base_pequena": false,
         "tasa_2025": 29.7,
-        "tasa_2025_ene_abr": 26.4,
-        "tasa_2026_ene_abr": 42.7,
-        "tasa_2026_proyectada": 51.3
+        "tasa_2025_ene_abr": 27.5,
+        "tasa_2026_ene_abr": 54.8,
+        "tasa_2026_proyectada": 59.7
       },
       "violencia_intra": {
         "casos_2025_completo": 168,
-        "casos_2025_ene_abr": 148,
-        "casos_2026_ene_abr": 174,
-        "variacion_pct_ene_abr": 17.6,
+        "casos_2025_ene_abr": 164,
+        "casos_2026_ene_abr": 196,
+        "variacion_pct_ene_abr": 19.5,
         "base_pequena": false,
         "tasa_2025": 184.6,
-        "tasa_2025_ene_abr": 162.6,
-        "tasa_2026_ene_abr": 190.7,
-        "tasa_2026_proyectada": 228.8
+        "tasa_2025_ene_abr": 180.2,
+        "tasa_2026_ene_abr": 214.8,
+        "tasa_2026_proyectada": 234.1
       },
       "hurto_automotores": {
         "casos_2025_completo": null,
@@ -1841,57 +1841,57 @@
       "homicidio": {
         "casos_2025_completo": 9,
         "casos_2025_ene_abr": 9,
-        "casos_2026_ene_abr": 13,
+        "casos_2026_ene_abr": 18,
         "variacion_pct_ene_abr": null,
         "base_pequena": true,
         "tasa_2025": 13.4,
         "tasa_2025_ene_abr": 13.4,
-        "tasa_2026_ene_abr": 19,
-        "tasa_2026_proyectada": 22.8
+        "tasa_2026_ene_abr": 26.3,
+        "tasa_2026_proyectada": 28.7
       },
       "hurto_personas": {
         "casos_2025_completo": 150,
-        "casos_2025_ene_abr": 127,
-        "casos_2026_ene_abr": 123,
-        "variacion_pct_ene_abr": -3.1,
+        "casos_2025_ene_abr": 141,
+        "casos_2026_ene_abr": 134,
+        "variacion_pct_ene_abr": -5,
         "base_pequena": false,
         "tasa_2025": 223.6,
-        "tasa_2025_ene_abr": 189.3,
-        "tasa_2026_ene_abr": 180,
-        "tasa_2026_proyectada": 216
+        "tasa_2025_ene_abr": 210.2,
+        "tasa_2026_ene_abr": 196.1,
+        "tasa_2026_proyectada": 213.8
       },
       "extorsion": {
         "casos_2025_completo": 15,
         "casos_2025_ene_abr": 14,
-        "casos_2026_ene_abr": 4,
+        "casos_2026_ene_abr": 5,
         "variacion_pct_ene_abr": null,
         "base_pequena": true,
         "tasa_2025": 22.4,
         "tasa_2025_ene_abr": 20.9,
-        "tasa_2026_ene_abr": 5.9,
-        "tasa_2026_proyectada": 7
+        "tasa_2026_ene_abr": 7.3,
+        "tasa_2026_proyectada": 8
       },
       "hurto_residencias": {
         "casos_2025_completo": 33,
-        "casos_2025_ene_abr": 25,
-        "casos_2026_ene_abr": 20,
-        "variacion_pct_ene_abr": -20,
+        "casos_2025_ene_abr": 31,
+        "casos_2026_ene_abr": 25,
+        "variacion_pct_ene_abr": -19.4,
         "base_pequena": false,
         "tasa_2025": 49.2,
-        "tasa_2025_ene_abr": 37.3,
-        "tasa_2026_ene_abr": 29.3,
-        "tasa_2026_proyectada": 35.1
+        "tasa_2025_ene_abr": 46.2,
+        "tasa_2026_ene_abr": 36.6,
+        "tasa_2026_proyectada": 39.9
       },
       "violencia_intra": {
         "casos_2025_completo": 137,
-        "casos_2025_ene_abr": 121,
-        "casos_2026_ene_abr": 158,
-        "variacion_pct_ene_abr": 30.6,
+        "casos_2025_ene_abr": 130,
+        "casos_2026_ene_abr": 172,
+        "variacion_pct_ene_abr": 32.3,
         "base_pequena": false,
         "tasa_2025": 204.2,
-        "tasa_2025_ene_abr": 180.3,
-        "tasa_2026_ene_abr": 231.2,
-        "tasa_2026_proyectada": 277.5
+        "tasa_2025_ene_abr": 193.8,
+        "tasa_2026_ene_abr": 251.7,
+        "tasa_2026_proyectada": 274.4
       },
       "hurto_automotores": {
         "casos_2025_completo": 1,
@@ -1902,7 +1902,7 @@
         "tasa_2025": 1.5,
         "tasa_2025_ene_abr": 1.5,
         "tasa_2026_ene_abr": 1.5,
-        "tasa_2026_proyectada": 1.8
+        "tasa_2026_proyectada": 1.6
       }
     },
     {
@@ -1912,25 +1912,25 @@
       "poblacion_2026": 57185,
       "homicidio": {
         "casos_2025_completo": 38,
-        "casos_2025_ene_abr": 30,
-        "casos_2026_ene_abr": 31,
-        "variacion_pct_ene_abr": 3.3,
+        "casos_2025_ene_abr": 33,
+        "casos_2026_ene_abr": 33,
+        "variacion_pct_ene_abr": 0,
         "base_pequena": false,
         "tasa_2025": 66.5,
-        "tasa_2025_ene_abr": 52.5,
-        "tasa_2026_ene_abr": 54.2,
-        "tasa_2026_proyectada": 65.1
+        "tasa_2025_ene_abr": 57.8,
+        "tasa_2026_ene_abr": 57.7,
+        "tasa_2026_proyectada": 62.9
       },
       "hurto_personas": {
         "casos_2025_completo": 241,
-        "casos_2025_ene_abr": 199,
-        "casos_2026_ene_abr": 276,
-        "variacion_pct_ene_abr": 38.7,
+        "casos_2025_ene_abr": 224,
+        "casos_2026_ene_abr": 311,
+        "variacion_pct_ene_abr": 38.8,
         "base_pequena": false,
         "tasa_2025": 421.9,
-        "tasa_2025_ene_abr": 348.4,
-        "tasa_2026_ene_abr": 482.6,
-        "tasa_2026_proyectada": 579.2
+        "tasa_2025_ene_abr": 392.2,
+        "tasa_2026_ene_abr": 543.8,
+        "tasa_2026_proyectada": 592.8
       },
       "extorsion": {
         "casos_2025_completo": 4,
@@ -1941,29 +1941,29 @@
         "tasa_2025": 7,
         "tasa_2025_ene_abr": 7,
         "tasa_2026_ene_abr": 14,
-        "tasa_2026_proyectada": 16.8
+        "tasa_2026_proyectada": 15.2
       },
       "hurto_residencias": {
         "casos_2025_completo": 35,
-        "casos_2025_ene_abr": 25,
-        "casos_2026_ene_abr": 23,
-        "variacion_pct_ene_abr": -8,
+        "casos_2025_ene_abr": 28,
+        "casos_2026_ene_abr": 30,
+        "variacion_pct_ene_abr": 7.1,
         "base_pequena": false,
         "tasa_2025": 61.3,
-        "tasa_2025_ene_abr": 43.8,
-        "tasa_2026_ene_abr": 40.2,
-        "tasa_2026_proyectada": 48.3
+        "tasa_2025_ene_abr": 49,
+        "tasa_2026_ene_abr": 52.5,
+        "tasa_2026_proyectada": 57.2
       },
       "violencia_intra": {
         "casos_2025_completo": 187,
-        "casos_2025_ene_abr": 161,
-        "casos_2026_ene_abr": 153,
-        "variacion_pct_ene_abr": -5,
+        "casos_2025_ene_abr": 179,
+        "casos_2026_ene_abr": 166,
+        "variacion_pct_ene_abr": -7.3,
         "base_pequena": false,
         "tasa_2025": 327.4,
-        "tasa_2025_ene_abr": 281.9,
-        "tasa_2026_ene_abr": 267.6,
-        "tasa_2026_proyectada": 321.1
+        "tasa_2025_ene_abr": 313.4,
+        "tasa_2026_ene_abr": 290.3,
+        "tasa_2026_proyectada": 316.4
       },
       "hurto_automotores": {
         "casos_2025_completo": null,
@@ -1984,25 +1984,25 @@
       "poblacion_2026": 54208,
       "homicidio": {
         "casos_2025_completo": 15,
-        "casos_2025_ene_abr": 13,
+        "casos_2025_ene_abr": 14,
         "casos_2026_ene_abr": 6,
         "variacion_pct_ene_abr": null,
         "base_pequena": true,
         "tasa_2025": 27.9,
-        "tasa_2025_ene_abr": 24.2,
+        "tasa_2025_ene_abr": 26.1,
         "tasa_2026_ene_abr": 11.1,
-        "tasa_2026_proyectada": 13.3
+        "tasa_2026_proyectada": 12.1
       },
       "hurto_personas": {
         "casos_2025_completo": 63,
-        "casos_2025_ene_abr": 58,
-        "casos_2026_ene_abr": 34,
-        "variacion_pct_ene_abr": -41.4,
+        "casos_2025_ene_abr": 62,
+        "casos_2026_ene_abr": 37,
+        "variacion_pct_ene_abr": -40.3,
         "base_pequena": false,
         "tasa_2025": 117.4,
-        "tasa_2025_ene_abr": 108.1,
-        "tasa_2026_ene_abr": 62.7,
-        "tasa_2026_proyectada": 75.3
+        "tasa_2025_ene_abr": 115.5,
+        "tasa_2026_ene_abr": 68.3,
+        "tasa_2026_proyectada": 74.4
       },
       "extorsion": {
         "casos_2025_completo": null,
@@ -2013,29 +2013,29 @@
         "tasa_2025": null,
         "tasa_2025_ene_abr": null,
         "tasa_2026_ene_abr": 3.7,
-        "tasa_2026_proyectada": 4.4
+        "tasa_2026_proyectada": 4
       },
       "hurto_residencias": {
         "casos_2025_completo": 23,
         "casos_2025_ene_abr": 22,
-        "casos_2026_ene_abr": 29,
-        "variacion_pct_ene_abr": 31.8,
+        "casos_2026_ene_abr": 30,
+        "variacion_pct_ene_abr": 36.4,
         "base_pequena": false,
         "tasa_2025": 42.9,
         "tasa_2025_ene_abr": 41,
-        "tasa_2026_ene_abr": 53.5,
-        "tasa_2026_proyectada": 64.2
+        "tasa_2026_ene_abr": 55.3,
+        "tasa_2026_proyectada": 60.3
       },
       "violencia_intra": {
         "casos_2025_completo": 58,
-        "casos_2025_ene_abr": 48,
-        "casos_2026_ene_abr": 46,
-        "variacion_pct_ene_abr": -4.2,
+        "casos_2025_ene_abr": 56,
+        "casos_2026_ene_abr": 48,
+        "variacion_pct_ene_abr": -14.3,
         "base_pequena": false,
         "tasa_2025": 108.1,
-        "tasa_2025_ene_abr": 89.4,
-        "tasa_2026_ene_abr": 84.9,
-        "tasa_2026_proyectada": 101.8
+        "tasa_2025_ene_abr": 104.3,
+        "tasa_2026_ene_abr": 88.5,
+        "tasa_2026_proyectada": 96.5
       },
       "hurto_automotores": {
         "casos_2025_completo": null,
@@ -2056,25 +2056,25 @@
       "poblacion_2026": 40729,
       "homicidio": {
         "casos_2025_completo": 4,
-        "casos_2025_ene_abr": 3,
+        "casos_2025_ene_abr": 4,
         "casos_2026_ene_abr": null,
         "variacion_pct_ene_abr": null,
         "base_pequena": true,
         "tasa_2025": 10.1,
-        "tasa_2025_ene_abr": 7.6,
+        "tasa_2025_ene_abr": 10.1,
         "tasa_2026_ene_abr": null,
         "tasa_2026_proyectada": null
       },
       "hurto_personas": {
         "casos_2025_completo": 39,
-        "casos_2025_ene_abr": 27,
-        "casos_2026_ene_abr": 20,
-        "variacion_pct_ene_abr": -25.9,
+        "casos_2025_ene_abr": 30,
+        "casos_2026_ene_abr": 21,
+        "variacion_pct_ene_abr": -30,
         "base_pequena": false,
         "tasa_2025": 98.2,
-        "tasa_2025_ene_abr": 68,
-        "tasa_2026_ene_abr": 49.1,
-        "tasa_2026_proyectada": 58.9
+        "tasa_2025_ene_abr": 75.5,
+        "tasa_2026_ene_abr": 51.6,
+        "tasa_2026_proyectada": 56.2
       },
       "extorsion": {
         "casos_2025_completo": 7,
@@ -2085,29 +2085,29 @@
         "tasa_2025": 17.6,
         "tasa_2025_ene_abr": 15.1,
         "tasa_2026_ene_abr": 4.9,
-        "tasa_2026_proyectada": 5.9
+        "tasa_2026_proyectada": 5.4
       },
       "hurto_residencias": {
         "casos_2025_completo": 22,
-        "casos_2025_ene_abr": 18,
-        "casos_2026_ene_abr": 15,
+        "casos_2025_ene_abr": 19,
+        "casos_2026_ene_abr": 18,
         "variacion_pct_ene_abr": null,
         "base_pequena": true,
         "tasa_2025": 55.4,
-        "tasa_2025_ene_abr": 45.3,
-        "tasa_2026_ene_abr": 36.8,
-        "tasa_2026_proyectada": 44.2
+        "tasa_2025_ene_abr": 47.8,
+        "tasa_2026_ene_abr": 44.2,
+        "tasa_2026_proyectada": 48.2
       },
       "violencia_intra": {
         "casos_2025_completo": 90,
-        "casos_2025_ene_abr": 76,
-        "casos_2026_ene_abr": 57,
-        "variacion_pct_ene_abr": -25,
+        "casos_2025_ene_abr": 84,
+        "casos_2026_ene_abr": 62,
+        "variacion_pct_ene_abr": -26.2,
         "base_pequena": false,
         "tasa_2025": 226.5,
-        "tasa_2025_ene_abr": 191.3,
-        "tasa_2026_ene_abr": 139.9,
-        "tasa_2026_proyectada": 167.9
+        "tasa_2025_ene_abr": 211.4,
+        "tasa_2026_ene_abr": 152.2,
+        "tasa_2026_proyectada": 165.9
       },
       "hurto_automotores": {
         "casos_2025_completo": null,
@@ -2128,69 +2128,69 @@
       "poblacion_2026": 54519,
       "homicidio": {
         "casos_2025_completo": 31,
-        "casos_2025_ene_abr": 28,
-        "casos_2026_ene_abr": 64,
-        "variacion_pct_ene_abr": 128.6,
+        "casos_2025_ene_abr": 30,
+        "casos_2026_ene_abr": 65,
+        "variacion_pct_ene_abr": 116.7,
         "base_pequena": false,
         "tasa_2025": 56.9,
-        "tasa_2025_ene_abr": 51.4,
-        "tasa_2026_ene_abr": 117.4,
-        "tasa_2026_proyectada": 140.9
+        "tasa_2025_ene_abr": 55.1,
+        "tasa_2026_ene_abr": 119.2,
+        "tasa_2026_proyectada": 130
       },
       "hurto_personas": {
         "casos_2025_completo": 124,
-        "casos_2025_ene_abr": 105,
-        "casos_2026_ene_abr": 117,
-        "variacion_pct_ene_abr": 11.4,
+        "casos_2025_ene_abr": 114,
+        "casos_2026_ene_abr": 133,
+        "variacion_pct_ene_abr": 16.7,
         "base_pequena": false,
         "tasa_2025": 227.8,
-        "tasa_2025_ene_abr": 192.9,
-        "tasa_2026_ene_abr": 214.6,
-        "tasa_2026_proyectada": 257.5
+        "tasa_2025_ene_abr": 209.4,
+        "tasa_2026_ene_abr": 244,
+        "tasa_2026_proyectada": 265.9
       },
       "extorsion": {
         "casos_2025_completo": 47,
-        "casos_2025_ene_abr": 43,
-        "casos_2026_ene_abr": 26,
-        "variacion_pct_ene_abr": -39.5,
+        "casos_2025_ene_abr": 45,
+        "casos_2026_ene_abr": 29,
+        "variacion_pct_ene_abr": -35.6,
         "base_pequena": false,
         "tasa_2025": 86.3,
-        "tasa_2025_ene_abr": 79,
-        "tasa_2026_ene_abr": 47.7,
-        "tasa_2026_proyectada": 57.2
+        "tasa_2025_ene_abr": 82.7,
+        "tasa_2026_ene_abr": 53.2,
+        "tasa_2026_proyectada": 58
       },
       "hurto_residencias": {
         "casos_2025_completo": 105,
-        "casos_2025_ene_abr": 76,
-        "casos_2026_ene_abr": 45,
-        "variacion_pct_ene_abr": -40.8,
+        "casos_2025_ene_abr": 94,
+        "casos_2026_ene_abr": 48,
+        "variacion_pct_ene_abr": -48.9,
         "base_pequena": false,
         "tasa_2025": 192.9,
-        "tasa_2025_ene_abr": 139.6,
-        "tasa_2026_ene_abr": 82.5,
-        "tasa_2026_proyectada": 99
+        "tasa_2025_ene_abr": 172.7,
+        "tasa_2026_ene_abr": 88,
+        "tasa_2026_proyectada": 96
       },
       "violencia_intra": {
         "casos_2025_completo": 210,
-        "casos_2025_ene_abr": 165,
-        "casos_2026_ene_abr": 175,
-        "variacion_pct_ene_abr": 6.1,
+        "casos_2025_ene_abr": 185,
+        "casos_2026_ene_abr": 190,
+        "variacion_pct_ene_abr": 2.7,
         "base_pequena": false,
         "tasa_2025": 385.8,
-        "tasa_2025_ene_abr": 303.1,
-        "tasa_2026_ene_abr": 321,
-        "tasa_2026_proyectada": 385.2
+        "tasa_2025_ene_abr": 339.9,
+        "tasa_2026_ene_abr": 348.5,
+        "tasa_2026_proyectada": 379.9
       },
       "hurto_automotores": {
         "casos_2025_completo": 3,
-        "casos_2025_ene_abr": 2,
+        "casos_2025_ene_abr": 3,
         "casos_2026_ene_abr": 1,
         "variacion_pct_ene_abr": null,
         "base_pequena": true,
         "tasa_2025": 5.5,
-        "tasa_2025_ene_abr": 3.7,
+        "tasa_2025_ene_abr": 5.5,
         "tasa_2026_ene_abr": 1.8,
-        "tasa_2026_proyectada": 2.2
+        "tasa_2026_proyectada": 2
       }
     },
     {
@@ -2207,18 +2207,18 @@
         "tasa_2025": 12.5,
         "tasa_2025_ene_abr": 12.5,
         "tasa_2026_ene_abr": 9.3,
-        "tasa_2026_proyectada": 11.2
+        "tasa_2026_proyectada": 10.1
       },
       "hurto_personas": {
         "casos_2025_completo": 22,
-        "casos_2025_ene_abr": 16,
-        "casos_2026_ene_abr": 38,
-        "variacion_pct_ene_abr": null,
-        "base_pequena": true,
+        "casos_2025_ene_abr": 20,
+        "casos_2026_ene_abr": 39,
+        "variacion_pct_ene_abr": 95,
+        "base_pequena": false,
         "tasa_2025": 68.7,
-        "tasa_2025_ene_abr": 49.9,
-        "tasa_2026_ene_abr": 117.8,
-        "tasa_2026_proyectada": 141.4
+        "tasa_2025_ene_abr": 62.4,
+        "tasa_2026_ene_abr": 120.9,
+        "tasa_2026_proyectada": 131.8
       },
       "extorsion": {
         "casos_2025_completo": 2,
@@ -2233,25 +2233,25 @@
       },
       "hurto_residencias": {
         "casos_2025_completo": 10,
-        "casos_2025_ene_abr": 8,
-        "casos_2026_ene_abr": 24,
+        "casos_2025_ene_abr": 10,
+        "casos_2026_ene_abr": 28,
         "variacion_pct_ene_abr": null,
         "base_pequena": true,
         "tasa_2025": 31.2,
-        "tasa_2025_ene_abr": 25,
-        "tasa_2026_ene_abr": 74.4,
-        "tasa_2026_proyectada": 89.3
+        "tasa_2025_ene_abr": 31.2,
+        "tasa_2026_ene_abr": 86.8,
+        "tasa_2026_proyectada": 94.6
       },
       "violencia_intra": {
         "casos_2025_completo": 79,
-        "casos_2025_ene_abr": 70,
-        "casos_2026_ene_abr": 54,
-        "variacion_pct_ene_abr": -22.9,
+        "casos_2025_ene_abr": 77,
+        "casos_2026_ene_abr": 58,
+        "variacion_pct_ene_abr": -24.7,
         "base_pequena": false,
         "tasa_2025": 246.6,
-        "tasa_2025_ene_abr": 218.5,
-        "tasa_2026_ene_abr": 167.4,
-        "tasa_2026_proyectada": 200.9
+        "tasa_2025_ene_abr": 240.3,
+        "tasa_2026_ene_abr": 179.8,
+        "tasa_2026_proyectada": 196
       },
       "hurto_automotores": {
         "casos_2025_completo": 2,
@@ -2272,58 +2272,58 @@
       "poblacion_2026": 24697,
       "homicidio": {
         "casos_2025_completo": 6,
-        "casos_2025_ene_abr": 5,
+        "casos_2025_ene_abr": 6,
         "casos_2026_ene_abr": null,
         "variacion_pct_ene_abr": null,
         "base_pequena": true,
         "tasa_2025": 24.6,
-        "tasa_2025_ene_abr": 20.5,
+        "tasa_2025_ene_abr": 24.6,
         "tasa_2026_ene_abr": null,
         "tasa_2026_proyectada": null
       },
       "hurto_personas": {
         "casos_2025_completo": 32,
-        "casos_2025_ene_abr": 28,
-        "casos_2026_ene_abr": 14,
-        "variacion_pct_ene_abr": -50,
+        "casos_2025_ene_abr": 30,
+        "casos_2026_ene_abr": 20,
+        "variacion_pct_ene_abr": -33.3,
         "base_pequena": false,
         "tasa_2025": 131.5,
-        "tasa_2025_ene_abr": 115,
-        "tasa_2026_ene_abr": 56.7,
-        "tasa_2026_proyectada": 68
+        "tasa_2025_ene_abr": 123.2,
+        "tasa_2026_ene_abr": 81,
+        "tasa_2026_proyectada": 88.3
       },
       "extorsion": {
         "casos_2025_completo": 12,
-        "casos_2025_ene_abr": 10,
-        "casos_2026_ene_abr": 12,
+        "casos_2025_ene_abr": 12,
+        "casos_2026_ene_abr": 13,
         "variacion_pct_ene_abr": null,
         "base_pequena": true,
         "tasa_2025": 49.3,
-        "tasa_2025_ene_abr": 41.1,
-        "tasa_2026_ene_abr": 48.6,
-        "tasa_2026_proyectada": 58.3
+        "tasa_2025_ene_abr": 49.3,
+        "tasa_2026_ene_abr": 52.6,
+        "tasa_2026_proyectada": 57.4
       },
       "hurto_residencias": {
         "casos_2025_completo": 27,
-        "casos_2025_ene_abr": 23,
-        "casos_2026_ene_abr": 36,
-        "variacion_pct_ene_abr": 56.5,
+        "casos_2025_ene_abr": 25,
+        "casos_2026_ene_abr": 38,
+        "variacion_pct_ene_abr": 52,
         "base_pequena": false,
         "tasa_2025": 110.9,
-        "tasa_2025_ene_abr": 94.5,
-        "tasa_2026_ene_abr": 145.8,
-        "tasa_2026_proyectada": 174.9
+        "tasa_2025_ene_abr": 102.7,
+        "tasa_2026_ene_abr": 153.9,
+        "tasa_2026_proyectada": 167.7
       },
       "violencia_intra": {
         "casos_2025_completo": 50,
-        "casos_2025_ene_abr": 42,
-        "casos_2026_ene_abr": 50,
-        "variacion_pct_ene_abr": 19,
+        "casos_2025_ene_abr": 44,
+        "casos_2026_ene_abr": 54,
+        "variacion_pct_ene_abr": 22.7,
         "base_pequena": false,
         "tasa_2025": 205.4,
-        "tasa_2025_ene_abr": 172.5,
-        "tasa_2026_ene_abr": 202.5,
-        "tasa_2026_proyectada": 242.9
+        "tasa_2025_ene_abr": 180.8,
+        "tasa_2026_ene_abr": 218.7,
+        "tasa_2026_proyectada": 238.3
       },
       "hurto_automotores": {
         "casos_2025_completo": null,
@@ -2344,68 +2344,68 @@
       "poblacion_2026": 895878,
       "homicidio": {
         "casos_2025_completo": 193,
-        "casos_2025_ene_abr": 156,
-        "casos_2026_ene_abr": 113,
-        "variacion_pct_ene_abr": -27.6,
+        "casos_2025_ene_abr": 175,
+        "casos_2026_ene_abr": 121,
+        "variacion_pct_ene_abr": -30.9,
         "base_pequena": false,
         "tasa_2025": 22.2,
-        "tasa_2025_ene_abr": 17.9,
-        "tasa_2026_ene_abr": 12.6,
-        "tasa_2026_proyectada": 15.1
+        "tasa_2025_ene_abr": 20.1,
+        "tasa_2026_ene_abr": 13.5,
+        "tasa_2026_proyectada": 14.7
       },
       "hurto_personas": {
         "casos_2025_completo": 5360,
-        "casos_2025_ene_abr": 4249,
-        "casos_2026_ene_abr": 4587,
-        "variacion_pct_ene_abr": 8,
+        "casos_2025_ene_abr": 4817,
+        "casos_2026_ene_abr": 4930,
+        "variacion_pct_ene_abr": 2.3,
         "base_pequena": false,
         "tasa_2025": 616,
-        "tasa_2025_ene_abr": 488.3,
-        "tasa_2026_ene_abr": 512,
-        "tasa_2026_proyectada": 614.4
+        "tasa_2025_ene_abr": 553.6,
+        "tasa_2026_ene_abr": 550.3,
+        "tasa_2026_proyectada": 599.8
       },
       "extorsion": {
         "casos_2025_completo": 68,
-        "casos_2025_ene_abr": 40,
-        "casos_2026_ene_abr": 83,
-        "variacion_pct_ene_abr": 107.5,
+        "casos_2025_ene_abr": 48,
+        "casos_2026_ene_abr": 98,
+        "variacion_pct_ene_abr": 104.2,
         "base_pequena": false,
         "tasa_2025": 7.8,
-        "tasa_2025_ene_abr": 4.6,
-        "tasa_2026_ene_abr": 9.3,
-        "tasa_2026_proyectada": 11.1
+        "tasa_2025_ene_abr": 5.5,
+        "tasa_2026_ene_abr": 10.9,
+        "tasa_2026_proyectada": 11.9
       },
       "hurto_residencias": {
         "casos_2025_completo": 301,
-        "casos_2025_ene_abr": 258,
-        "casos_2026_ene_abr": 230,
-        "variacion_pct_ene_abr": -10.9,
+        "casos_2025_ene_abr": 284,
+        "casos_2026_ene_abr": 291,
+        "variacion_pct_ene_abr": 2.5,
         "base_pequena": false,
         "tasa_2025": 34.6,
-        "tasa_2025_ene_abr": 29.7,
-        "tasa_2026_ene_abr": 25.7,
-        "tasa_2026_proyectada": 30.8
+        "tasa_2025_ene_abr": 32.6,
+        "tasa_2026_ene_abr": 32.5,
+        "tasa_2026_proyectada": 35.4
       },
       "violencia_intra": {
         "casos_2025_completo": 3187,
-        "casos_2025_ene_abr": 2791,
-        "casos_2026_ene_abr": 3027,
-        "variacion_pct_ene_abr": 8.5,
+        "casos_2025_ene_abr": 3050,
+        "casos_2026_ene_abr": 3416,
+        "variacion_pct_ene_abr": 12,
         "base_pequena": false,
         "tasa_2025": 366.3,
-        "tasa_2025_ene_abr": 320.8,
-        "tasa_2026_ene_abr": 337.9,
-        "tasa_2026_proyectada": 405.5
+        "tasa_2025_ene_abr": 350.5,
+        "tasa_2026_ene_abr": 381.3,
+        "tasa_2026_proyectada": 415.6
       },
       "hurto_automotores": {
         "casos_2025_completo": 149,
-        "casos_2025_ene_abr": 125,
-        "casos_2026_ene_abr": 119,
-        "variacion_pct_ene_abr": -4.8,
+        "casos_2025_ene_abr": 137,
+        "casos_2026_ene_abr": 131,
+        "variacion_pct_ene_abr": -4.4,
         "base_pequena": false,
         "tasa_2025": 17.1,
-        "tasa_2025_ene_abr": 14.4,
-        "tasa_2026_ene_abr": 13.3,
+        "tasa_2025_ene_abr": 15.7,
+        "tasa_2026_ene_abr": 14.6,
         "tasa_2026_proyectada": 15.9
       }
     },
@@ -2416,69 +2416,69 @@
       "poblacion_2026": 733597,
       "homicidio": {
         "casos_2025_completo": 209,
-        "casos_2025_ene_abr": 176,
-        "casos_2026_ene_abr": 284,
-        "variacion_pct_ene_abr": 61.4,
+        "casos_2025_ene_abr": 189,
+        "casos_2026_ene_abr": 320,
+        "variacion_pct_ene_abr": 69.3,
         "base_pequena": false,
         "tasa_2025": 28.9,
-        "tasa_2025_ene_abr": 24.3,
-        "tasa_2026_ene_abr": 38.7,
-        "tasa_2026_proyectada": 46.5
+        "tasa_2025_ene_abr": 26.1,
+        "tasa_2026_ene_abr": 43.6,
+        "tasa_2026_proyectada": 47.5
       },
       "hurto_personas": {
         "casos_2025_completo": 2645,
-        "casos_2025_ene_abr": 2159,
-        "casos_2026_ene_abr": 1953,
-        "variacion_pct_ene_abr": -9.5,
+        "casos_2025_ene_abr": 2429,
+        "casos_2026_ene_abr": 2118,
+        "variacion_pct_ene_abr": -12.8,
         "base_pequena": false,
         "tasa_2025": 365.9,
-        "tasa_2025_ene_abr": 298.7,
-        "tasa_2026_ene_abr": 266.2,
-        "tasa_2026_proyectada": 319.5
+        "tasa_2025_ene_abr": 336,
+        "tasa_2026_ene_abr": 288.7,
+        "tasa_2026_proyectada": 314.7
       },
       "extorsion": {
         "casos_2025_completo": 313,
-        "casos_2025_ene_abr": 268,
-        "casos_2026_ene_abr": 308,
-        "variacion_pct_ene_abr": 14.9,
+        "casos_2025_ene_abr": 296,
+        "casos_2026_ene_abr": 328,
+        "variacion_pct_ene_abr": 10.8,
         "base_pequena": false,
         "tasa_2025": 43.3,
-        "tasa_2025_ene_abr": 37.1,
-        "tasa_2026_ene_abr": 42,
-        "tasa_2026_proyectada": 50.4
+        "tasa_2025_ene_abr": 40.9,
+        "tasa_2026_ene_abr": 44.7,
+        "tasa_2026_proyectada": 48.7
       },
       "hurto_residencias": {
         "casos_2025_completo": 116,
-        "casos_2025_ene_abr": 93,
-        "casos_2026_ene_abr": 80,
-        "variacion_pct_ene_abr": -14,
+        "casos_2025_ene_abr": 101,
+        "casos_2026_ene_abr": 98,
+        "variacion_pct_ene_abr": -3,
         "base_pequena": false,
         "tasa_2025": 16,
-        "tasa_2025_ene_abr": 12.9,
-        "tasa_2026_ene_abr": 10.9,
-        "tasa_2026_proyectada": 13.1
+        "tasa_2025_ene_abr": 14,
+        "tasa_2026_ene_abr": 13.4,
+        "tasa_2026_proyectada": 14.6
       },
       "violencia_intra": {
         "casos_2025_completo": 1125,
-        "casos_2025_ene_abr": 889,
-        "casos_2026_ene_abr": 1104,
-        "variacion_pct_ene_abr": 24.2,
+        "casos_2025_ene_abr": 1019,
+        "casos_2026_ene_abr": 1198,
+        "variacion_pct_ene_abr": 17.6,
         "base_pequena": false,
         "tasa_2025": 155.6,
-        "tasa_2025_ene_abr": 123,
-        "tasa_2026_ene_abr": 150.5,
-        "tasa_2026_proyectada": 180.6
+        "tasa_2025_ene_abr": 141,
+        "tasa_2026_ene_abr": 163.3,
+        "tasa_2026_proyectada": 178
       },
       "hurto_automotores": {
         "casos_2025_completo": 65,
-        "casos_2025_ene_abr": 53,
-        "casos_2026_ene_abr": 78,
-        "variacion_pct_ene_abr": 47.2,
+        "casos_2025_ene_abr": 56,
+        "casos_2026_ene_abr": 81,
+        "variacion_pct_ene_abr": 44.6,
         "base_pequena": false,
         "tasa_2025": 9,
-        "tasa_2025_ene_abr": 7.3,
-        "tasa_2026_ene_abr": 10.6,
-        "tasa_2026_proyectada": 12.8
+        "tasa_2025_ene_abr": 7.7,
+        "tasa_2026_ene_abr": 11,
+        "tasa_2026_proyectada": 12
       }
     },
     {
@@ -2488,69 +2488,69 @@
       "poblacion_2026": 609168,
       "homicidio": {
         "casos_2025_completo": 46,
-        "casos_2025_ene_abr": 36,
-        "casos_2026_ene_abr": 27,
+        "casos_2025_ene_abr": 40,
+        "casos_2026_ene_abr": 30,
         "variacion_pct_ene_abr": -25,
         "base_pequena": false,
         "tasa_2025": 7.6,
-        "tasa_2025_ene_abr": 6,
-        "tasa_2026_ene_abr": 4.4,
-        "tasa_2026_proyectada": 5.3
+        "tasa_2025_ene_abr": 6.6,
+        "tasa_2026_ene_abr": 4.9,
+        "tasa_2026_proyectada": 5.4
       },
       "hurto_personas": {
         "casos_2025_completo": 2124,
-        "casos_2025_ene_abr": 1736,
-        "casos_2026_ene_abr": 1868,
-        "variacion_pct_ene_abr": 7.6,
+        "casos_2025_ene_abr": 1923,
+        "casos_2026_ene_abr": 1987,
+        "variacion_pct_ene_abr": 3.3,
         "base_pequena": false,
         "tasa_2025": 352.9,
-        "tasa_2025_ene_abr": 288.4,
-        "tasa_2026_ene_abr": 306.6,
-        "tasa_2026_proyectada": 368
+        "tasa_2025_ene_abr": 319.5,
+        "tasa_2026_ene_abr": 326.2,
+        "tasa_2026_proyectada": 355.5
       },
       "extorsion": {
         "casos_2025_completo": 214,
-        "casos_2025_ene_abr": 175,
-        "casos_2026_ene_abr": 159,
-        "variacion_pct_ene_abr": -9.1,
+        "casos_2025_ene_abr": 197,
+        "casos_2026_ene_abr": 178,
+        "variacion_pct_ene_abr": -9.6,
         "base_pequena": false,
         "tasa_2025": 35.6,
-        "tasa_2025_ene_abr": 29.1,
-        "tasa_2026_ene_abr": 26.1,
-        "tasa_2026_proyectada": 31.3
+        "tasa_2025_ene_abr": 32.7,
+        "tasa_2026_ene_abr": 29.2,
+        "tasa_2026_proyectada": 31.8
       },
       "hurto_residencias": {
         "casos_2025_completo": 176,
-        "casos_2025_ene_abr": 153,
-        "casos_2026_ene_abr": 136,
-        "variacion_pct_ene_abr": -11.1,
+        "casos_2025_ene_abr": 168,
+        "casos_2026_ene_abr": 160,
+        "variacion_pct_ene_abr": -4.8,
         "base_pequena": false,
         "tasa_2025": 29.2,
-        "tasa_2025_ene_abr": 25.4,
-        "tasa_2026_ene_abr": 22.3,
-        "tasa_2026_proyectada": 26.8
+        "tasa_2025_ene_abr": 27.9,
+        "tasa_2026_ene_abr": 26.3,
+        "tasa_2026_proyectada": 28.6
       },
       "violencia_intra": {
         "casos_2025_completo": 1861,
-        "casos_2025_ene_abr": 1595,
-        "casos_2026_ene_abr": 2011,
-        "variacion_pct_ene_abr": 26.1,
+        "casos_2025_ene_abr": 1767,
+        "casos_2026_ene_abr": 2213,
+        "variacion_pct_ene_abr": 25.2,
         "base_pequena": false,
         "tasa_2025": 309.2,
-        "tasa_2025_ene_abr": 265,
-        "tasa_2026_ene_abr": 330.1,
-        "tasa_2026_proyectada": 396.1
+        "tasa_2025_ene_abr": 293.6,
+        "tasa_2026_ene_abr": 363.3,
+        "tasa_2026_proyectada": 396
       },
       "hurto_automotores": {
         "casos_2025_completo": 165,
-        "casos_2025_ene_abr": 148,
-        "casos_2026_ene_abr": 132,
-        "variacion_pct_ene_abr": -10.8,
+        "casos_2025_ene_abr": 161,
+        "casos_2026_ene_abr": 138,
+        "variacion_pct_ene_abr": -14.3,
         "base_pequena": false,
         "tasa_2025": 27.4,
-        "tasa_2025_ene_abr": 24.6,
-        "tasa_2026_ene_abr": 21.7,
-        "tasa_2026_proyectada": 26
+        "tasa_2025_ene_abr": 26.7,
+        "tasa_2026_ene_abr": 22.7,
+        "tasa_2026_proyectada": 24.7
       }
     },
     {
@@ -2560,69 +2560,69 @@
       "poblacion_2026": 382703,
       "homicidio": {
         "casos_2025_completo": 203,
-        "casos_2025_ene_abr": 163,
-        "casos_2026_ene_abr": 145,
-        "variacion_pct_ene_abr": -11,
+        "casos_2025_ene_abr": 186,
+        "casos_2026_ene_abr": 166,
+        "variacion_pct_ene_abr": -10.8,
         "base_pequena": false,
         "tasa_2025": 53.3,
-        "tasa_2025_ene_abr": 42.8,
-        "tasa_2026_ene_abr": 37.9,
-        "tasa_2026_proyectada": 45.5
+        "tasa_2025_ene_abr": 48.8,
+        "tasa_2026_ene_abr": 43.4,
+        "tasa_2026_proyectada": 47.3
       },
       "hurto_personas": {
         "casos_2025_completo": 1671,
-        "casos_2025_ene_abr": 1355,
-        "casos_2026_ene_abr": 1206,
-        "variacion_pct_ene_abr": -11,
+        "casos_2025_ene_abr": 1522,
+        "casos_2026_ene_abr": 1300,
+        "variacion_pct_ene_abr": -14.6,
         "base_pequena": false,
         "tasa_2025": 438.6,
-        "tasa_2025_ene_abr": 355.7,
-        "tasa_2026_ene_abr": 315.1,
-        "tasa_2026_proyectada": 378.2
+        "tasa_2025_ene_abr": 399.5,
+        "tasa_2026_ene_abr": 339.7,
+        "tasa_2026_proyectada": 370.3
       },
       "extorsion": {
         "casos_2025_completo": 96,
-        "casos_2025_ene_abr": 81,
-        "casos_2026_ene_abr": 96,
-        "variacion_pct_ene_abr": 18.5,
+        "casos_2025_ene_abr": 91,
+        "casos_2026_ene_abr": 109,
+        "variacion_pct_ene_abr": 19.8,
         "base_pequena": false,
         "tasa_2025": 25.2,
-        "tasa_2025_ene_abr": 21.3,
-        "tasa_2026_ene_abr": 25.1,
-        "tasa_2026_proyectada": 30.1
+        "tasa_2025_ene_abr": 23.9,
+        "tasa_2026_ene_abr": 28.5,
+        "tasa_2026_proyectada": 31
       },
       "hurto_residencias": {
         "casos_2025_completo": 177,
-        "casos_2025_ene_abr": 148,
-        "casos_2026_ene_abr": 120,
-        "variacion_pct_ene_abr": -18.9,
+        "casos_2025_ene_abr": 166,
+        "casos_2026_ene_abr": 146,
+        "variacion_pct_ene_abr": -12,
         "base_pequena": false,
         "tasa_2025": 46.5,
-        "tasa_2025_ene_abr": 38.8,
-        "tasa_2026_ene_abr": 31.4,
-        "tasa_2026_proyectada": 37.6
+        "tasa_2025_ene_abr": 43.6,
+        "tasa_2026_ene_abr": 38.1,
+        "tasa_2026_proyectada": 41.6
       },
       "violencia_intra": {
         "casos_2025_completo": 687,
-        "casos_2025_ene_abr": 591,
-        "casos_2026_ene_abr": 804,
-        "variacion_pct_ene_abr": 36,
+        "casos_2025_ene_abr": 645,
+        "casos_2026_ene_abr": 855,
+        "variacion_pct_ene_abr": 32.6,
         "base_pequena": false,
         "tasa_2025": 180.3,
-        "tasa_2025_ene_abr": 155.1,
-        "tasa_2026_ene_abr": 210.1,
-        "tasa_2026_proyectada": 252.1
+        "tasa_2025_ene_abr": 169.3,
+        "tasa_2026_ene_abr": 223.4,
+        "tasa_2026_proyectada": 243.5
       },
       "hurto_automotores": {
         "casos_2025_completo": 57,
-        "casos_2025_ene_abr": 52,
-        "casos_2026_ene_abr": 69,
-        "variacion_pct_ene_abr": 32.7,
+        "casos_2025_ene_abr": 54,
+        "casos_2026_ene_abr": 77,
+        "variacion_pct_ene_abr": 42.6,
         "base_pequena": false,
         "tasa_2025": 15,
-        "tasa_2025_ene_abr": 13.6,
-        "tasa_2026_ene_abr": 18,
-        "tasa_2026_proyectada": 21.6
+        "tasa_2025_ene_abr": 14.2,
+        "tasa_2026_ene_abr": 20.1,
+        "tasa_2026_proyectada": 21.9
       }
     },
     {
@@ -2632,68 +2632,68 @@
       "poblacion_2026": 306397,
       "homicidio": {
         "casos_2025_completo": 11,
-        "casos_2025_ene_abr": 9,
-        "casos_2026_ene_abr": 24,
+        "casos_2025_ene_abr": 11,
+        "casos_2026_ene_abr": 25,
         "variacion_pct_ene_abr": null,
         "base_pequena": true,
         "tasa_2025": 3.6,
-        "tasa_2025_ene_abr": 3,
-        "tasa_2026_ene_abr": 7.8,
-        "tasa_2026_proyectada": 9.4
+        "tasa_2025_ene_abr": 3.6,
+        "tasa_2026_ene_abr": 8.2,
+        "tasa_2026_proyectada": 8.9
       },
       "hurto_personas": {
         "casos_2025_completo": 1351,
-        "casos_2025_ene_abr": 1068,
-        "casos_2026_ene_abr": 1049,
-        "variacion_pct_ene_abr": -1.8,
+        "casos_2025_ene_abr": 1209,
+        "casos_2026_ene_abr": 1108,
+        "variacion_pct_ene_abr": -8.4,
         "base_pequena": false,
         "tasa_2025": 443.6,
-        "tasa_2025_ene_abr": 350.7,
-        "tasa_2026_ene_abr": 342.4,
-        "tasa_2026_proyectada": 410.8
+        "tasa_2025_ene_abr": 397,
+        "tasa_2026_ene_abr": 361.6,
+        "tasa_2026_proyectada": 394.2
       },
       "extorsion": {
         "casos_2025_completo": 81,
-        "casos_2025_ene_abr": 75,
-        "casos_2026_ene_abr": 65,
-        "variacion_pct_ene_abr": -13.3,
+        "casos_2025_ene_abr": 78,
+        "casos_2026_ene_abr": 73,
+        "variacion_pct_ene_abr": -6.4,
         "base_pequena": false,
         "tasa_2025": 26.6,
-        "tasa_2025_ene_abr": 24.6,
-        "tasa_2026_ene_abr": 21.2,
-        "tasa_2026_proyectada": 25.5
+        "tasa_2025_ene_abr": 25.6,
+        "tasa_2026_ene_abr": 23.8,
+        "tasa_2026_proyectada": 26
       },
       "hurto_residencias": {
         "casos_2025_completo": 128,
-        "casos_2025_ene_abr": 115,
-        "casos_2026_ene_abr": 75,
-        "variacion_pct_ene_abr": -34.8,
+        "casos_2025_ene_abr": 121,
+        "casos_2026_ene_abr": 92,
+        "variacion_pct_ene_abr": -24,
         "base_pequena": false,
         "tasa_2025": 42,
-        "tasa_2025_ene_abr": 37.8,
-        "tasa_2026_ene_abr": 24.5,
-        "tasa_2026_proyectada": 29.4
+        "tasa_2025_ene_abr": 39.7,
+        "tasa_2026_ene_abr": 30,
+        "tasa_2026_proyectada": 32.7
       },
       "violencia_intra": {
         "casos_2025_completo": 624,
-        "casos_2025_ene_abr": 531,
-        "casos_2026_ene_abr": 704,
-        "variacion_pct_ene_abr": 32.6,
+        "casos_2025_ene_abr": 580,
+        "casos_2026_ene_abr": 792,
+        "variacion_pct_ene_abr": 36.6,
         "base_pequena": false,
         "tasa_2025": 204.9,
-        "tasa_2025_ene_abr": 174.4,
-        "tasa_2026_ene_abr": 229.8,
-        "tasa_2026_proyectada": 275.7
+        "tasa_2025_ene_abr": 190.5,
+        "tasa_2026_ene_abr": 258.5,
+        "tasa_2026_proyectada": 281.8
       },
       "hurto_automotores": {
         "casos_2025_completo": 62,
-        "casos_2025_ene_abr": 50,
-        "casos_2026_ene_abr": 32,
-        "variacion_pct_ene_abr": -36,
+        "casos_2025_ene_abr": 57,
+        "casos_2026_ene_abr": 35,
+        "variacion_pct_ene_abr": -38.6,
         "base_pequena": false,
         "tasa_2025": 20.4,
-        "tasa_2025_ene_abr": 16.4,
-        "tasa_2026_ene_abr": 10.4,
+        "tasa_2025_ene_abr": 18.7,
+        "tasa_2026_ene_abr": 11.4,
         "tasa_2026_proyectada": 12.5
       }
     },
@@ -2704,69 +2704,69 @@
       "poblacion_2026": 315194,
       "homicidio": {
         "casos_2025_completo": 45,
-        "casos_2025_ene_abr": 28,
-        "casos_2026_ene_abr": 44,
-        "variacion_pct_ene_abr": 57.1,
+        "casos_2025_ene_abr": 33,
+        "casos_2026_ene_abr": 46,
+        "variacion_pct_ene_abr": 39.4,
         "base_pequena": false,
         "tasa_2025": 14.3,
-        "tasa_2025_ene_abr": 8.9,
-        "tasa_2026_ene_abr": 14,
-        "tasa_2026_proyectada": 16.8
+        "tasa_2025_ene_abr": 10.5,
+        "tasa_2026_ene_abr": 14.6,
+        "tasa_2026_proyectada": 15.9
       },
       "hurto_personas": {
         "casos_2025_completo": 1039,
-        "casos_2025_ene_abr": 886,
-        "casos_2026_ene_abr": 959,
-        "variacion_pct_ene_abr": 8.2,
+        "casos_2025_ene_abr": 961,
+        "casos_2026_ene_abr": 1049,
+        "variacion_pct_ene_abr": 9.2,
         "base_pequena": false,
         "tasa_2025": 330.7,
-        "tasa_2025_ene_abr": 282,
-        "tasa_2026_ene_abr": 304.3,
-        "tasa_2026_proyectada": 365.1
+        "tasa_2025_ene_abr": 305.9,
+        "tasa_2026_ene_abr": 332.8,
+        "tasa_2026_proyectada": 362.8
       },
       "extorsion": {
         "casos_2025_completo": 40,
         "casos_2025_ene_abr": 37,
-        "casos_2026_ene_abr": 22,
-        "variacion_pct_ene_abr": -40.5,
+        "casos_2026_ene_abr": 29,
+        "variacion_pct_ene_abr": -21.6,
         "base_pequena": false,
         "tasa_2025": 12.7,
         "tasa_2025_ene_abr": 11.8,
-        "tasa_2026_ene_abr": 7,
-        "tasa_2026_proyectada": 8.4
+        "tasa_2026_ene_abr": 9.2,
+        "tasa_2026_proyectada": 10
       },
       "hurto_residencias": {
         "casos_2025_completo": 109,
-        "casos_2025_ene_abr": 98,
-        "casos_2026_ene_abr": 77,
-        "variacion_pct_ene_abr": -21.4,
+        "casos_2025_ene_abr": 105,
+        "casos_2026_ene_abr": 87,
+        "variacion_pct_ene_abr": -17.1,
         "base_pequena": false,
         "tasa_2025": 34.7,
-        "tasa_2025_ene_abr": 31.2,
-        "tasa_2026_ene_abr": 24.4,
-        "tasa_2026_proyectada": 29.3
+        "tasa_2025_ene_abr": 33.4,
+        "tasa_2026_ene_abr": 27.6,
+        "tasa_2026_proyectada": 30.1
       },
       "violencia_intra": {
         "casos_2025_completo": 676,
-        "casos_2025_ene_abr": 621,
-        "casos_2026_ene_abr": 539,
-        "variacion_pct_ene_abr": -13.2,
+        "casos_2025_ene_abr": 657,
+        "casos_2026_ene_abr": 617,
+        "variacion_pct_ene_abr": -6.1,
         "base_pequena": false,
         "tasa_2025": 215.2,
-        "tasa_2025_ene_abr": 197.7,
-        "tasa_2026_ene_abr": 171,
-        "tasa_2026_proyectada": 205.2
+        "tasa_2025_ene_abr": 209.1,
+        "tasa_2026_ene_abr": 195.8,
+        "tasa_2026_proyectada": 213.4
       },
       "hurto_automotores": {
         "casos_2025_completo": 5,
-        "casos_2025_ene_abr": 3,
-        "casos_2026_ene_abr": 2,
+        "casos_2025_ene_abr": 5,
+        "casos_2026_ene_abr": 3,
         "variacion_pct_ene_abr": null,
         "base_pequena": true,
         "tasa_2025": 1.6,
-        "tasa_2025_ene_abr": 1,
-        "tasa_2026_ene_abr": 0.6,
-        "tasa_2026_proyectada": 0.8
+        "tasa_2025_ene_abr": 1.6,
+        "tasa_2026_ene_abr": 1,
+        "tasa_2026_proyectada": 1
       }
     }
   ]

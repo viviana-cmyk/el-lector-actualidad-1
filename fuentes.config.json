@@ -1,7 +1,7 @@
 {
-  "generado": "2026-11-18T18:32:39.846Z",
+  "generado": "2026-12-18T16:00:37.283Z",
   "nota": "IDs SIEDCO verificados en vivo el 2026-07-14. Reverificar mensualmente con ?$limit=3.",
-  "corte_actual": "2026-10-31",
+  "corte_actual": "2026-11-30",
   "datasets": {
     "homicidio": {
       "id": "m8fd-ahd9",
