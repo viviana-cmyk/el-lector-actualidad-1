@@ -1,10 +1,16 @@
 {
-  "generatedAt": "2026-12-17T16:18:33.464Z",
+  "generatedAt": "2026-12-18T10:00:43.734Z",
   "outlets": [
     {
       "name": "InSight Crime",
       "color": "grey",
       "items": [
+        {
+          "title": "La etiqueta de terrorismo no logra silenciar al Cartel del Diablo en Honduras",
+          "link": "https://insightcrime.org/es/noticias/etiqueta-terrorismo-cartel-del-diablo-honduras/",
+          "pubDate": "2026-12-17T17:35:45.000Z",
+          "snippet": "Un grupo criminal emergente en Honduras ha respondido a su designación como organización terrorista con una serie de ataques en el departamento de Yoro, en el centro del país, mientras las estrategias de seguridad de mano dura del Gobierno enfrentan una violenta reacción."
+        },
         {
           "title": "¿Pipo será juzgado en Ecuador por el asesinato de Villavicencio?",
           "link": "https://insightcrime.org/es/noticias/pipo-ecuador-asesinato-villavicencio/",
@@ -34,12 +40,6 @@
           "link": "https://insightcrime.org/es/noticias/por-que-acercamiento-bolivia-estados-unidos-basta-frenar-trafico-drogas/",
           "pubDate": "2026-11-30T16:14:22.000Z",
           "snippet": "Bolivia retomó la cooperación con la DEA y capturó a Sebastián Marset, pero los niveles récord de cultivo de coca y la presencia de grupos criminales brasileños limitan el alcance de la cooperación con Estados Unidos."
-        },
-        {
-          "title": "La captura de Chapo Isidro sacude la guerra interna del Cartel de Sinaloa",
-          "link": "https://insightcrime.org/es/noticias/captura-chapo-isidro-sacude-guerra-interna-cartel-de-sinaloa/",
-          "pubDate": "2026-11-26T17:36:12.000Z",
-          "snippet": "La captura de Chapo Isidro, un aliado clave de La Mayiza, facción del Cartel de Sinaloa, podría cambiar el equilibrio de fuerzas en la guerra interna de la organización, una disputa con Los Chapitos que parece no tener fin."
         }
       ]
     },
@@ -90,39 +90,39 @@
       "color": "yellow",
       "items": [
         {
+          "title": "Crecimiento económico América Latina: oportunidades CEPAL | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUnZ4VmtEdlBRVW43dGhtbDNTaC1OOVdVdmNHdnl5cHM5dTE5WlNtbEJ4WTd2dm95MnA2M1lDLWg1ODNlaTJuajdCeEdocnl0WTJLVXZsMjFCWUdzN0ZIWnlGcmhETEQ3cVIzRVo1TEkyTXc2eFNZbHBRbXJrcXczaDF2V0czVlltLXpPMV9RbGZoWV93T3JhX3IzOHhkVGJBTzhZblY2YW4?oc=5",
+          "pubDate": "2026-12-18T08:36:51.000Z",
+          "snippet": null
+        },
+        {
+          "title": "Resiliencia del sistema energético: imperativo económico y cambio climático. | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUlIwUjJCYU5YN1BmTFItU2JvSzZpaXlzNHowek5BQ2FjRlBhQmkwZFZOd0V2d3V4cXJJdFVuTVpuZWJFNlVjZ1BqYldZbjgxXzlIQTNjb19lVXJrUzgzTWtnX2RLNUhYVzdiX0ZLUVpOOWhxay1sdTI3TkJaaHlzeGRRRnJLZVVzR2x1QzZXYW1UdjFNN0llakdxcldGQUV0d09B?oc=5",
+          "pubDate": "2026-12-17T22:28:01.000Z",
+          "snippet": null
+        },
+        {
+          "title": "Seguridad energética mediante combustibles limpios: Ampliación tras la crisis de Ormuz | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNXzlVckFHZC1NYzlXaHU3eDFrR05MNXBKMUtidnV1ZWRVX0xJUnZNdGlaenVpM1RpY3pQOTRHbFFZbFk3a09FamdCQ2s2MGczMmxTdk05Mm9QNnlnOWtna2d6S0xmaDRsaXdrVUJmZ3VTMTJSQmFSTkZmbHhoVldKclB2M1dCSzJrREdFcU1yTGl4WVVhbHhOajFZeUhkckZhS1E0?oc=5",
+          "pubDate": "2026-12-17T22:28:01.000Z",
+          "snippet": null
+        },
+        {
+          "title": "Cronograma de la reunión anual del Foro Económico Mundial en Davos. | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZWEtaVJoTEpqREVoTWg1c0R2MXBCNDMwaGF0eVFnRUpScWhEQlg2SFRZcm02NTVLXzUxTWc5VUROcWFCMmhvUWZUekRMdlNzYmhQUjFOdC1aTnVVSnk4Q29aOGx4aXRUMi1uVDVyZWhqSk5vcWV6MEMwcUpNbmVycWJ0SUdzN2h1WDY1TDJCR1N6RHg5Z01PTkkyR1FKTHp1dV9ETTZNREs?oc=5",
+          "pubDate": "2026-12-17T21:14:45.000Z",
+          "snippet": null
+        },
+        {
+          "title": "¿Una economía siempre se basa en la fuerza del número?",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZlRqdnBnaDYyRkdaNWdjR3N2NEFiTlR4S3dFOXI4RXVNaElfZEI3S0gzZXJnMTR2eGhhR2FCZTdGYm9WRWplbVVHdnZxMzdCNHBHNDVGQjAyQ1d2LVVZZ2k0eG9lWnBXZ29ub0RGUU44TVlESDVmdFFaMU55QlctdHJDMGR1Z1VfbWQ0MlhEa0VYenJIUktyQQ?oc=5",
+          "pubDate": "2026-12-17T17:43:14.000Z",
+          "snippet": null
+        },
+        {
           "title": "Davos History: 8 Key Milestones That Shaped the Forum | World Economic Forum",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0ySUVqRlNGeGNMLTlFdl9ycXAwRkgwOUxhbmtZMGZKMjRmOE1vZnBvM3Q2aDB5YlZWLWx5Zkc5Q0xNOWRqYW44aGNUNkRCMFRsRVMxNFZoMG1HVEtzOGVseUxUQ3BDY2c?oc=5",
-          "pubDate": "2026-12-17T14:48:17.000Z",
-          "snippet": null
-        },
-        {
-          "title": "El impacto de la IA en el empleo para 2032 | World Economic Forum",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc1JwOGQ2My1STFpucjM3b1NqSEJfa1pwYkRncUlRZHFycm13emNJb3ExQlJYTjlmVmVQbnJxU2puR3JRVVVpLVd1RUhrMndTRGFXN3NxMFlLRjFnbVluazdsR3hCZTNBZFA0UFVrWWkxWDh4MGV0NUZKVkxtLXZCeFE5NlFCUjhnaGtEeHgtS08ybHY3V29fczdSVUh3dEh6WDlvX05oaFdTQQ?oc=5",
-          "pubDate": "2026-12-17T14:10:11.000Z",
-          "snippet": null
-        },
-        {
-          "title": "Planificación de escenarios geopolíticos y prospectiva estratégica | World Economic Forum",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVGstdFhUeWpfbjVnNGgwM3dSV1A3SHVHYVNXSFl1X1FRT0dZek96RkxCQmJ3Q05iSFp5dXQwamE5UTdWTUdVb1lMUHQwSGZ0cl9fQlYxeGNuNnNnNlZnLTVZRjVnZXotNmFTclNVa2g2QWNaVFF6UTRRelRpWkZDZ0tpMW1aTVVCMldRMUNqcS1rSXpkNGFCRGllc0lTNFM4RGlkXzM3eExHRnVB?oc=5",
-          "pubDate": "2026-12-17T12:29:35.000Z",
-          "snippet": null
-        },
-        {
-          "title": "Cybersecurity Outlook 2027: Road to Davos Expert Insights | World Economic Forum",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNalRVSTdZR21mbHU4bTJzMGh6RDRJaUJqaWVncmhoQ3NnSG1CQmlTVG84SnVCUzE5eDZWZ3QwMW0zSUN3T2FQNWd5WUxsdmM0MjVkWndiS2NSU1Y3MDJjc2pwQjdkbW9jandlRl9hUkEwY3JFYVVSNFZlRTA4UjN3ZGlmYm5KeE9sYjM0eENZNFA?oc=5",
-          "pubDate": "2026-12-17T11:17:43.000Z",
-          "snippet": null
-        },
-        {
-          "title": "¿Qué sigue después de que la COP31 terminara sin consenso? | World Economic Forum",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0FMUnhqRzJsQnB4VHUtRmhuUEFxMWhJWDBYSEpnY0dtSmxlbTk3Z1piWFY1UU9xSC1qNUQxN3BTb1lXUEFQVllqVXIwM2FmdTBUYWttZktlU2VCdXYtVnIta2xuX2ZnT1JxdTc5X3hDYkFuWV9jcGdVNlRpS3ZVaVp4d0stcXNqY2swRHkyYW84RFRGUXVCSXk4V3JfOE96ZzFFOExaekJ0U3duRFNnc3MwMmwxQQ?oc=5",
-          "pubDate": "2026-12-17T02:12:24.000Z",
-          "snippet": null
-        },
-        {
-          "title": "Cómo la antigua ciudad industrial de Manchester está construyendo un futuro más verde. | World Economic Forum",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaWlzcW1XWlE1ZHpVbUVsYXVCV0JFeGRQZ1F6VkZxU1VNWTRIMkFVR3ZsWDFsWUlod3l4OGNCYmNPWWNFVldsM0RSa2RJckdWQ2lEOWdYYWNEMEJmNXBsaHpDVm91NUsta2tiY0F0c1VFeFhnWmNpZkVQZG4xcy1ZRHZNdG0tUmhLYW1Hek0xU3RtSS1wb0JTc05nOWNLbDlBN2V1Mw?oc=5",
-          "pubDate": "2026-12-16T20:30:51.000Z",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRbTExa1Yyem5hN2ZpV190dEhBemI4eWtkbDNULURpUEw1UlNFaXBlM21leG9rREVhTVpVT3prTG00SkR0YW9XSjVEZkp2VC1fM2w0ZmFGVVlFRVJOeDd6SjZPY0xfX0k?oc=5",
+          "pubDate": "2026-12-17T16:21:51.000Z",
           "snippet": null
         }
       ]
