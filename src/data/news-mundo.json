@@ -1,10 +1,16 @@
 {
-  "generatedAt": "2026-12-19T10:01:02.741Z",
+  "generatedAt": "2026-12-19T15:23:06.152Z",
   "outlets": [
     {
       "name": "CNN en Español",
       "color": "grey",
       "items": [
+        {
+          "title": "Irán extiende sus ataques más allá del estrecho de Ormuz, amenazando con estrangular el suministro de petróleo",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ0IzVjB3cEZEXzVZNUJTU3dOZ1JJTm9RRVBOS05xVUZvVy1NODlKaGhSTDFlRFkzc3VBY0VqVW1lb3NSR0NNUkdkOFBPZ2ZfdTBPeDNsVWMtT2dLQWNzbWRnZEVKT1oyYTFyNi1kRHh6cHkyM3VhZ3dydElwZF93V25uNkxvdw?oc=5",
+          "pubDate": "2026-12-19T09:47:00.000Z",
+          "snippet": null
+        },
         {
           "title": "El caos en materia de seguridad que reina en la administración Trump ante las amenazas de un ataque iraní en Washington",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORXdEZjVEdUlUR0pvMnU3Uy1Ybk9TZmxkOV9pREx5ZDRoYjAtdDRCRVl5NWo3RHk2SzhnMGdBRU5QQUpqWll2TXJmS2NMNGVKaDVzamZPNzJreVRJSk02bHZGbE53VFRybTZadE1FYjhxazlmVVNBNi1CZUFPU2g0c1pycDF1Y080b2lZ?oc=5",
@@ -34,12 +40,6 @@
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQem1PU0YxRS1lbldYOFYtSnBLWHN4bDRSUU9kS2JiZjdvMUtZMkRRWVZFcWR2MUJocThLZ0lrU3FHOTdJRjk2WlFRazBIbW9lVlZHak1udXhMeTNyZnFnUVNqaG9keHp1MjFvTnNDT1ZpSkw2VUNVV2k4WktWREZIMkdTX2xZbjFqbG5pTEE5UzVia0VEUjEtamJnWFQ3UUpLU3Fr?oc=5",
           "pubDate": "2026-12-19T01:54:00.000Z",
           "snippet": null
-        },
-        {
-          "title": "Junta directiva de Nvidia revela que consultó a altos funcionarios de Trump antes de restituir a Jensen Huang como CEO",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYUM4c2t3Q01YOTJGUGtHeU5ZYnVaM1dMZ29TZXloVWRXakNGamVQM0E4M1FYMDkzblJZVGZneHNicTV1UnRuWXFEYmNZcXpGc3k2Z2JONWlVSUNBanMtbjJjTDZsZ1NFZFFMN3czUVZRcng2MGtGYUIwbVNreHZaSlR3WEhsZm43SmdzVmd5SHJtblQ1Q3FR?oc=5",
-          "pubDate": "2026-12-19T01:35:00.000Z",
-          "snippet": null
         }
       ]
     },
@@ -48,40 +48,40 @@
       "color": "sky",
       "items": [
         {
-          "title": "Trump afirma que prevé reunirse con el líder norcoreano “el año que viene en algún momento”",
-          "link": "https://elpais.com/internacional/2026-12-19/trump-afirma-que-preve-reunirse-con-el-lider-norcoreano-el-ano-que-viene-en-algun-momento.html",
-          "pubDate": "2026-12-19T08:53:42.000Z",
-          "snippet": "El mandatario estadounidense también presionó de nuevo a su homólogo surcoreano para que aumente su gasto en Defensa o retirará sus tropas"
+          "title": "El papa León XIV recibe en audiencia privada a Juan Carlos I",
+          "link": "https://elpais.com/espana/2026-12-19/el-papa-leon-xiv-recibe-en-audiencia-privada-a-juan-carlos-i.html",
+          "pubDate": "2026-12-19T14:51:43.000Z",
+          "snippet": "Es la primera vez que el rey emérito visita a un pontífice en 12 años y desde su abdicación en 2014. El Vaticano no distribuye imágenes en este tipo de encuentros"
         },
         {
-          "title": "El aro volador que triunfa en Navidad: el juguete más vendido para jugar en familia",
-          "link": "https://elpais.com/escaparate/regalos/juguete-mas-vendido.html",
-          "pubDate": "2026-12-19T06:00:00.000Z",
-          "snippet": "Tiene luces, un borde suave y se puede utilizar tanto en casa como en la playa o la piscina"
+          "title": "La Fiscalía brasileña denuncia al jugador del Betis Antony por agresiones y abusos psicológicos a su exnovia",
+          "link": "https://elpais.com/sociedad/2026-12-19/la-fiscalia-brasilena-denuncia-al-jugador-del-betis-antony-por-agresiones-y-abusos-psicologicos-a-su-exnovia.html",
+          "pubDate": "2026-12-19T14:06:20.000Z",
+          "snippet": "Los hechos se habrían producido entre 2021 y 2023"
         },
         {
-          "title": "30 regalos para aficionados al bricolaje: herramientas y accesorios útiles para su taller en casa",
-          "link": "https://elpais.com/escaparate/2026-12-19/regalos-aficionados-bricolaje.html",
-          "pubDate": "2026-12-19T05:45:00.000Z",
-          "snippet": "Guía de compras con ideas prácticas para sorprender a quienes disfrutan montando, reparando y mejorando cada rincón del hogar"
+          "title": "Dos presos protagonizan una fuga de película en Bélgica serrando barrotes y usando sábanas para huir",
+          "link": "https://elpais.com/internacional/2026-12-19/dos-presos-protagonizan-una-fuga-de-pelicula-en-belgica-serrando-barrotes-y-usando-sabanas-para-huir.html",
+          "pubDate": "2026-12-19T13:11:11.000Z",
+          "snippet": "La evasión se produce días despues de que otra presa, condenada por asesinato, escapara de una cárcel del país haciéndose pasar por su hija"
         },
         {
-          "title": "20 juegos de mesa para disfrutar en familia esta Navidad y animar las sobremesas",
-          "link": "https://elpais.com/escaparate/estilo-de-vida/juegos-de-mesa-navidad.html",
-          "pubDate": "2026-12-19T05:30:00.000Z",
-          "snippet": "Esta lista incluye opciones con temáticas y dinámicas diferentes: ingenio, habilidad, estrategia y, sobre todo, mucha diversión"
+          "title": "GLS sufre un ciberataque que expone datos de destinatarios de paquetes en plena campaña de Navidad",
+          "link": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
+          "pubDate": "2026-12-19T12:53:39.000Z",
+          "snippet": "La empresa de logística ha comunicado la brecha a Protección de Datos y pide a sus clientes que desconfíen de mensajes que soliciten dinero o datos personales"
         },
         {
-          "title": "15 regalos de Navidad por menos de 20 euros que parecen mucho más caros de lo que cuestan",
-          "link": "https://elpais.com/escaparate/regalos/regalos-de-navidad-baratos.html",
-          "pubDate": "2026-12-19T05:15:00.000Z",
-          "snippet": "De cosmética y accesorios de marca a caprichos gourmet y detalles para casa: ideas resultonas para sorprender estas fiestas sin gastar demasiado."
+          "title": "Toda España menos Canarias y Navarra, bajo aviso por la borrasca ‘Diane’",
+          "link": "https://elpais.com/el-tiempo/2026-12-19/toda-espana-menos-canarias-y-navarra-bajo-aviso-por-la-borrasca-diane.html",
+          "pubDate": "2026-12-19T12:40:46.000Z",
+          "snippet": "Lo peor está en Asturias, Cantabria y Galicia, que sufren un “temporal marítimo extraordinario, uno de los más adversos de los últimos años”, con avisos rojos por olas de hasta 12 metros"
         },
         {
-          "title": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
-          "link": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
-          "pubDate": "2026-12-19T04:45:01.000Z",
-          "snippet": "El Ejecutivo en funciones prepara un gran paquete que aúna las prórrogas de los escudos antiquiebra y antiopa, y que tendrá que convalidar el nuevo Congreso con mayoría de PP y Vox"
+          "title": "Alejandro Sanz celebra un cumpleaños inspirado en ‘Las mil y unas noches’ y rodeado de amigos como su exmujer y la exministra Soraya Sáenz de Santamaría",
+          "link": "https://elpais.com/gente/2026-12-19/alejandro-sanz-celebra-un-cumpleanos-inspirado-en-las-mil-y-unas-noches-y-rodeado-de-amigos-como-su-exmujer-y-la-exministra-soraya-saenz-de-santamaria.html",
+          "pubDate": "2026-12-19T12:23:45.000Z",
+          "snippet": "El cantante, que continúa con la tradición de organizar celebraciones temáticas, reunió en Madrid a su exesposa, Raquel Perera, con su actual pareja, Stephanie Cayo, y otros rostros conocidos como Eugenia Martínez de Irujo"
         }
       ]
     },
@@ -90,40 +90,40 @@
       "color": "yellow",
       "items": [
         {
-          "title": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve",
-          "link": "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
-          "pubDate": "2026-12-19T09:00:32.000Z",
-          "snippet": "The year’s last full moon will be the closest it has been to Earth in eight years leading up to 24 December One typically hears the phrase “do you see what I see” in the days leading up to Christmas since it’s a line from a classic holiday song – though for this festive season it…"
+          "title": "Shoplifter jailed for eight years over flamethrower attacks on supermarket staff",
+          "link": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
+          "pubDate": "2026-12-19T15:19:00.000Z",
+          "snippet": "James Bexton blasted flames at staff as he stole from Co-op and Tesco Express in Nottingham A shoplifter who used a homemade flamethrower on two security guards in Nottingham has been jailed for eight years. James Bexton blasted flames at staff who challenged him while he was ste…"
         },
         {
-          "title": "Home Office accused of ‘intimidation’ over Palestine Action film screening",
-          "link": "https://www.theguardian.com/uk-news/2026/dec/19/home-office-accused-of-intimidation-over-palestine-action-film-screening",
-          "pubDate": "2026-12-19T08:25:03.000Z",
-          "snippet": "Showing of Operation Recomply, which follows families of pro-Palestine prisoners, in Derby was cancelled after department intervened The Home Office has been accused of “intimidation tactics” after the screening of a film following families of pro-Palestine prisoners was cancelle…"
+          "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+          "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+          "pubDate": "2026-12-19T15:12:04.000Z",
+          "snippet": "Former military chief Valerii Zaluzhnyi was shown to be President Zelenskyy’s leading political rival last month Valerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian ambassador to the UK. Zaluzhnyi, 53, took up the diplomat…"
         },
         {
-          "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-          "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-          "pubDate": "2026-12-19T06:49:56.000Z",
-          "snippet": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly und…"
+          "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
+          "link": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
+          "pubDate": "2026-12-19T15:00:40.000Z",
+          "snippet": "About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme • You’re getting your life back’: success stories from alcohol addiction scheme Dependent drinkers in England will be offered a “game-changing” new way of treating alcohol addic…"
         },
         {
-          "title": "British man deported from Sweden ended up sleeping rough in UK",
-          "link": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
-          "pubDate": "2026-12-19T06:00:29.000Z",
-          "snippet": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home. Although born in Britain, Charles, a…"
+          "title": "‘Catastrophe’: why the BBC funding row gripped the UK",
+          "link": "https://www.theguardian.com/media/2026/dec/19/why-the-bbc-funding-row-gripped-the-uk-burnham",
+          "pubDate": "2026-12-19T15:00:39.000Z",
+          "snippet": "That the prime minister would take time out from matters of war and peace to focus on the public broadcaster is testament to a divisive British obsession “Burnham’s Biggest Cock-up,” screamed the front-page headline of the Sun, one of Britain’s top-selling tabloid newspapers, whi…"
         },
         {
-          "title": "Will Russia attack Europe? Spy agencies on what could happen next",
-          "link": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
-          "pubDate": "2026-12-19T05:00:28.000Z",
-          "snippet": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regula…"
+          "title": "Three die in Derry house fire",
+          "link": "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire",
+          "pubDate": "2026-12-19T14:48:23.000Z",
+          "snippet": "Two others receiving hospital treatment for smoke inhalation from blaze attended by more than 30 firefighters Three people have died after a house fire broke out in the Creggan area of Derry. At the height of the blaze in the early hours of Saturday, six fire engines and more tha…"
         },
         {
-          "title": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – as it happened",
-          "link": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
-          "pubDate": "2026-12-19T02:55:44.000Z",
-          "snippet": "This live blog is now closed. Sign up for the Breaking News US email Further to my last post, the House ethics committee said it had examined bank records that showed Cory Mills making a series of deposits at ATMs, “frequently made within days of each other, and sometimes on the…"
+          "title": "Refugee in Hull filmed being kicked in face launches legal challenge after police shut case",
+          "link": "https://www.theguardian.com/uk-news/2026/dec/19/sudanese-refugee-hull-legal-challenge-police-shut-assault-case",
+          "pubDate": "2026-12-19T14:00:39.000Z",
+          "snippet": "Mustafa Yagoub Bashara was knocked unconscious by a white man in filmed attack Warning: this article contains graphic content that some people may find upsetting A Sudanese refugee who was kicked in the face by a white man and knocked unconscious has vowed to seek justice after p…"
         }
       ]
     },
@@ -131,6 +131,24 @@
       "name": "The New York Times",
       "color": "mint",
       "items": [
+        {
+          "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
+          "link": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
+          "pubDate": "2026-12-19T14:20:43.000Z",
+          "snippet": "Hezbollah members have blocked streets and staged protests across Lebanon since early December. Christina Goldbaum, our Beirut bureau chief, breaks down what sparked the unrest."
+        },
+        {
+          "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+          "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+          "pubDate": "2026-12-19T14:13:35.000Z",
+          "snippet": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned."
+        },
+        {
+          "title": "The Canadian Books We Loved in 2026",
+          "link": "https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html",
+          "pubDate": "2026-12-19T11:00:08.000Z",
+          "snippet": "From Newfoundland stories to Yukon authors, some of our favorite irresistible reads — and yours."
+        },
         {
           "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
           "link": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
@@ -148,24 +166,6 @@
           "link": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
           "pubDate": "2026-12-19T05:01:13.000Z",
           "snippet": "India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity."
-        },
-        {
-          "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-          "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-          "pubDate": "2026-12-19T05:01:06.000Z",
-          "snippet": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned."
-        },
-        {
-          "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
-          "link": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
-          "pubDate": "2026-12-19T03:25:47.000Z",
-          "snippet": "A wildfire killed 138 people two years ago in Chile. Investigators discovered that those whose job was to fight fires had actually started it."
-        },
-        {
-          "title": "U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes",
-          "link": "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html",
-          "pubDate": "2026-12-18T23:02:44.000Z",
-          "snippet": "Friends and relatives of Sir Ranulph Fiennes, 82, a national figure diagnosed with Parkinson’s, had accused his wife of concealing his whereabouts."
         }
       ]
     },
@@ -174,33 +174,33 @@
       "color": "green",
       "items": [
         {
-          "title": "Trump says he will meet with North Korean leader Kim Jong Un in 2027",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY2x1QWs2Mm12c2tya2ZqcVZmX3VBMzZxWGxBMjlqSnJZT0dWWllyMkZDT1FmcXBMQVFmaW5IVXotdUhXQm1xT1NOenNGSzMzLWN3Q1N5SU10dzFiaUd1QmxuZmxlMUs4bV9vUnJTM3RoSHA0QzVkbk5GS2JOLVRBYzJuT0pDX05HQnJvR2Y2T3JqX3dLN2lhX3AteUdmS0FpaEZaYmdpeXV4dzk2TEE?oc=5",
-          "pubDate": "2026-12-19T07:23:58.000Z",
+          "title": "After years of booming business, America’s breweries are tapped out",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdEx6YnJMd0NPem9fcFh1UnViaTBZbm9hVnRQWEYtTkw5WWNnYjhmLU10QXJ5MGRjUWtRbUItLVdydjl3eGFwYlFsMFpxNkNRcFJ2MUdZc3JQYjhneHFKTTRBZElYVnpwYVdmVTBtSXZlZDVpN2VaOUNPX1hHcmc5Z0Y5b2FQdjdWZll3S080bEZ0UVNla2UyeU55aXNINmJtYW96eUtlSGEwOUE4R2RXblln?oc=5",
+          "pubDate": "2026-12-19T14:41:35.000Z",
           "snippet": null
         },
         {
-          "title": "Pentagon task force called for war colleges to study Trump’s political foes",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRmY3T21PRTBQd3hzTUo3SHVRWGE2bEdHcHRYLTBEc1h4eFUwZDFTTlNZNktRQ203VjJTallmRjNORUZkZEVZZTh5OUYwZzRGSmNZcThnWThGUHJOWHBnbEg1U2hkcmxNclg5dXlHN0RyYm1wMTN6Q1EyTG9PS195WllBTEg0cnV0WEhrZ1E0NUItaXF1V0xGc0NXTlZQUVhFYlJiUzlaQ2syd0d2VjdJQVBIdFNJSEoxSkdPN2ZMTEEyOFBVdkQw?oc=5",
-          "pubDate": "2026-12-19T07:13:32.000Z",
+          "title": "14 mistakes to avoid when flying for the holidays",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS1J2ZjB6dUM0MmpkWjFzSVVsb1JpX01wY0pCTWNzY2g5QlRpZnFRTW5WT0hWN2k3TGFjWnlGMVVWSGdsYXNoOTUwMzJMOWE3TllSUkpDRVhQVk92aUNSQVpNTkVGWDB3Q0pNN29oS05yZUl3Qjl6c2NpeldoNmRYNHpTN2RMcUVzeEJnbW9MdDYzOU51S3hlT3dRM2dxbndxVzhsaDNNRG10R0FF?oc=5",
+          "pubDate": "2026-12-19T14:32:32.000Z",
+          "snippet": null
+        },
+        {
+          "title": "With little progress made against U.S. blockade, Iran escalates attacks",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPazFUZzhsbWxnczQ4SEdrSElLU2pyU1JkZ1cycmNVQ0pia3VnUXUzNERvNm1XNnFDRUZBNUVLS1FwbnJDdDAzQjBrbHZxZDZxejdPRGtNbVE4dlVSR0lNbG44LXkxSG12NWlaRTNiUTVSdDk5Y1RXeHlzR0NHamMtSW9UOUpoT25VT0NJMTlaTGU4V0VsTEdOOVp0TE5TajFyYjBZd3pObTBCWEJnOTFIR0piSkVUQ3pW?oc=5",
+          "pubDate": "2026-12-19T14:32:00.000Z",
           "snippet": null
         },
         {
           "title": "Vaccine shows promise in treating bladder cancer, developers say",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeGMtZnhTSWZMS05zcU5DOW1qSjV4YXBHQ3F2QWpRVDRYd0tVeVgxLVNyOU1HeU54T3Z6dWkxZ3VQOHhPQWhHTGNBVEl1U2dwVm90U215a2lqR3JGSUFKNEpVR0VfT0ZSbWNIOGJIR2lNUk9zRGpmaXhoSFBoOVY3QW9ZYXZtY3l4alVGMmJkRElCRFZ3Y0JaeDFTZWxIb3lpOHNWLWNoUENaRDJ4RGY0?oc=5",
-          "pubDate": "2026-12-19T07:06:28.000Z",
+          "pubDate": "2026-12-19T14:16:26.000Z",
           "snippet": null
         },
         {
-          "title": "Judge forbids Trump administration from sending immigrants to Guantánamo Bay",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQlZ5S255ZEhma2hNZTlaekxYandoS2trRmJtbml2bEVRM2x6Q2hqWFBQN2F4M1JwRXRCMlpvbS05VXlNSHhLdEdzY2xNTmJDbmw1bWRWUGJJUHp1MGY1TEY2b3ZWZDdUeEtUWHlTY245dlZzY1FLRnIwV0hGNGhwZVgtSFFMVjNLS3F2T2RZOHBETWRQbEpjVm5KZnNfMGxfNUtlU1dXUGxIYlpFalhxUnl3bzQtb0V0?oc=5",
-          "pubDate": "2026-12-19T07:06:28.000Z",
-          "snippet": null
-        },
-        {
-          "title": "Billionaire blocks Santa from landing in iconic ski town: ‘I’m about to be Scrooge’",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdnNybHZLYzVKaDR2TzRJcW9ULTVmaF9YeTRrLXBCU05OWGJkU0wybDdMWXBrR1c0b1ZabkNwc2x0VE4yOFYzTGZaZjNwU1BydUJIQ0VMSVozZUpkVHg2QXpmOUFnQjdOdFpRalZQdDloZmM1NlZScFlOLVFxU1Z1NWxzaXRxdDF5R1AtWE1KRl9XZFl1MEZEb0xiUERPNGxUNHY3MGNBOWdQc2RSRmVz?oc=5",
-          "pubDate": "2026-12-19T07:06:28.000Z",
+          "title": "Opinion | AI may already have jumped its guardrails",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcm9sR0RoZTctQmZObHNfWl9OQmd6b0VwMWYtc3ZwWGtjbVJjLUdxVmd2c1dxWjZ5RFY3WVFzc0xMbkgtemprV2s2bzZ1Tm9Gd3hDaHR0Qmo4MEhBeGhBOW94QkU0NmJrZHk1ZG01SkR2aHRDbjVUYWszVWI1THc3SjdIR3ZMd0FsX0xMNWpTMkpYRGZPQk5DZg?oc=5",
+          "pubDate": "2026-12-19T13:14:05.000Z",
           "snippet": null
         },
         {
@@ -218,7 +218,13 @@
         {
           "title": "Holiday double issue",
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54QUVhOXl1RUlXa2hGNTZrdnp5c1p3ZFdqWnhRQmZ3RExKT2RvcUZfUmhlM0ZabWVaRWlCVE1yNk5JeDJYWEhNUHQtekNLWmIybXc2clcxRXQ0aHFYcUZz?oc=5",
-          "pubDate": "2026-12-19T09:29:20.000Z",
+          "pubDate": "2026-12-19T15:08:04.000Z",
+          "snippet": null
+        },
+        {
+          "title": "World in Brief: Mangione sentenced in federal trial; Russia sends troops to NATO’s borders",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeEZfZXRVSnJaUnlnSzNiMmZKVUdGUHJZc3dTUkd4aXYzZ3dEMG90dU9hNGN3d2F6R19GX2RiWVhjQ2g5SkNILV9tNW9RU053bXFBeVFiczlqR0JMWHVXREYwWHhqV2E0eW81bWZXeG5tdDVfMU40alA2Wl95Y2tBcjNqV1ZCaGNObTQ0ay1aeEJkbzRUNVJB?oc=5",
+          "pubDate": "2026-12-19T14:51:55.000Z",
           "snippet": null
         },
         {
@@ -244,12 +250,6 @@
           "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZUEdDRGZoaXBMNjBLUUhIcEg1RTR3QndTT3Zya3RmM09XYjhPLTk2X3Z1M3Z6b1dhTDJlTzBibnJ2SGlENkUzVzFSdzh5SUJkWUhtNTItUnFrTHBtSnpGNmJmamJuV3N1VmZXR3BUSElKUWlWUGIxeDNR?oc=5",
           "pubDate": "2026-12-18T14:16:53.000Z",
           "snippet": null
-        },
-        {
-          "title": "Do digestifs help digestion?",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRk5fRW8xRjdieml4bEduMkYzZVVNNEZzM0RiclZ2UGVHWWp5ZnI2a0ZIVTl4VjdlcUZRaXZQNUo4b2twMUxOd0JiNWtoeFNUbE1qalNuUWlKMFU1UUszZ1YzWFM2djZ4SExFVnRHRHlxSDQ3Z1l6NHNGZU5ubjdOdHdLM1RZVDRwaUhQMkhmblA?oc=5",
-          "pubDate": "2026-12-18T11:15:57.000Z",
-          "snippet": null
         }
       ]
     },
@@ -258,9 +258,27 @@
       "color": "peach",
       "items": [
         {
+          "title": "El régimen morenista está agotado, escribe Alejandro Moreno",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTkhiRFBXT2p2dmhFZzF5Wk5ldEpfSTR4QW5naHJlYUhlNXVlX09wZkhGbkRaT01VNDd3eHZOX01XejBpR1BfdHhhYmVTQWduUUtISXcxcmd3TEN1NjVxSG5zZVlLZzNhcFFWOTZ1Q1hiY3YxQzNCT2EwYWpoYUdEU0U0ajhNT2NraXhVUGUzQVZ4elNM?oc=5",
+          "pubDate": "2026-12-19T09:06:51.000Z",
+          "snippet": null
+        },
+        {
+          "title": "La obsesión de Batres ya preocupa hasta en Morena, escribe Salvador García Soto",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYS1jVnVKZDRlSGlJTGhIN3B4TDlOUmRYOFVPbHg5TGYwbERqQzBuTzl3RGdmZnVOM2tGQlJvd0ZFQUxyLUhwUDdBSlo3NDUtaWQ1T2wwejhzZDgxcXBaMm5UZHBkZnRzaEtCYkdXVXlSRElGaGE4ZHhaWU5RVW9FQUdvdlRCeDA5MVpWeHB1TUtzdmZvMERvR0pjZWN3ODZlOUtPRG9KZHRlMGlTX1VR?oc=5",
+          "pubDate": "2026-12-19T08:50:37.000Z",
+          "snippet": null
+        },
+        {
+          "title": "Falsas ofertas laborales, la leva en web de adolescentes para el narco",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUjNxVGVNQ1ZHSTdBM3JId0RvMjdjVmhUYzFjRGp4LS1BSEU3UEx4V2ljSXJnci12OU1xYnoxS0FCVUp5M01teWRPYzZDV3FmUlVGNllmaG40Vk9RQl9xZl9QWmRaWUlJWDJMZTlpSUpTLV9VcF9nTWJrZE5HT002RWxEQ1ZJSzByMEphbUpmcWRoZnpmZW1Zd0FLeVZOOG9SbEZhbDdmVXpYLU90Y2fSAcIBQVVfeXFMTW1qS19YY0pITHlnTmxheEdXV01tNVEzN0JfMEZVMl91VW1ScTRUd1JEVks1eFRhZm52YlhpLVFxazl6ZVZDSGxNRjJQcm5ialctLUpxUWlSRzd1dnhzeVlNRzZOVkpRTzA1MVBCTlBqajNrS1BnQVBiUTdfNndhampObS00eFhLeFRZRTcteTRnS25vbFhUQkg3UVNzbVVSYkdIc3JDV3ZsdmhQaHVlYkpfVXBNUHFnTjRBcE00M0RycHc?oc=5",
+          "pubDate": "2026-12-19T07:00:16.000Z",
+          "snippet": null
+        },
+        {
           "title": "América vence a Rayadas en la Final de Ida; acaricia el Bicampeonato de la Liga Femenil MX",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUExLUGJPOS04VWNTeXVNWkdSMkY1N2Uzem9ENkNocFBrMlBaTldETGV1VDNVbWpOMWVDeWR3engyc1k5d2x3dWxhekhtZm16VUs2Nm1LVVFtNjl1Y0FnbHV6OWpHaXN5bnpqT0E0eTdJSjRpUXFaVFRPcVNwcTdMV0RUWkxIcGlCSzVDM045ckd4eDF6YWUzVktEa09QZXRiblJ4d3JvbHlnTkcxaFNwWk1yd081SUQ1LThOUXdLam1BdDlRS0pqUExR0gHeAUFVX3lxTE52RXBrMFlLVVZQaU5RX1lBSlVlaklMNXo2OTdPWFFyYk9aRW50aWF0X0Q1dGRYdlltLXRHV1Rkd0xlODNLSkV5dVdiSFZEV2p2RmNJWlota3RUTmdsUExBSzAzSXhaNGFyUTF5Uko4d1RmWURqSURvemJtMmtWaXlVakhoMm1WS3pjODVtRHUwZVIyNE1YZE5SY1lQZUx3el9nOGJTLWRzLVpIV3hTRTUxeXhMWHRwVXJmNWVRMDM0WkxnZ19JdkNOUmY1VE1Mb01uVFU1N0FKTTJXNmF5QQ?oc=5",
-          "pubDate": "2026-12-19T04:07:47.000Z",
+          "pubDate": "2026-12-19T04:25:00.000Z",
           "snippet": null
         },
         {
@@ -270,27 +288,9 @@
           "snippet": null
         },
         {
-          "title": "NFL: Estos son los partidos que se jugarán en la Semana 15; dos van por televisión abierta",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMlE2NXZYVWdlaFlyeGtfTFkzNTZqWkFmNEVNM1BYdndiRUVTZ3p4TE02MjRheUVfdnlzcXhQaElSWkRFZ0ZhcUpkN3Rhc3FxaFI1VWhZd2x6a1JXQndhcER0bGJ4aDRBY1ZTbXNob2xfREk3MDlxSU5CcHdsZUptYm1mQWVlNUFudldjc1lnSXgwVWs0ZXY3WTBSQUkxLUl5LVhCZXdNOGpoaVVMQk5tUHB6YjNBanZCYmVTQUppUmV5cmNtLTBSMNIB3AFBVV95cUxQYkFpLWhjZy1XRkcyRWVMUV9oNE1EVlFNcElrbDctUTVrRi0xZmxFdjNPTG5MZGZJMVVlZWNXTjRPbGU1TTREUWdRd0x3NFRwS0VYVXUwM01jbUJxdldHTHdVMUJIdUdBV1RFcGpXRVdqX0N3c193M2dFcWlfcDVDX0w5X3E1SWpEcVdtRnlkNjhtc1Q0WHYwb1VESmRQVTNqenVQNHVDcVA5VUgxeFBNU0FUcTV6Z0Y1SFVUUzJ3NHR3MEp6TnRqTXQtZ0NMSkhXTzRrbW03STF3YmZk?oc=5",
-          "pubDate": "2026-12-19T01:45:34.000Z",
-          "snippet": null
-        },
-        {
-          "title": "El Cascanueces despliega su magia en el Auditorio Nacional con 240 artistas en escena",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVUVsNm51Tmg3STBMcXdMWElOaWkwb1ZLQkpJMENaVXJhVkhzbEpFNi0tb3NoSHlrenFhLUJ4X0xKb05KUmhOQ0U0MkFqUUNkdnF6enV0a3NuODc2Vmh2OWpzLTlEc3c3VFI5MFd1WVR5VGZEeDdTUy13OF85Rm83Y2ZsV1ByQl85cUVjSHA0S09ya3ZIa2pDS3hFY2VWUERHU2xDcFhUWUlXclBoaHBkWUNMb1owN2VwTTRzcXNZVVhuZzJIaXRFLVZB?oc=5",
-          "pubDate": "2026-12-19T01:20:56.000Z",
-          "snippet": null
-        },
-        {
-          "title": "¿Qué es el Arimistane , sustancia por la que Israel Reyes dio positivo?",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZEhLc3NlNW5wcWgxUnFCZ2RzX0c0MEpSc2dzeHdEdUgzRkUzdGJnSVFfbHY4VnZadUhTNFBuWjFqN2oyUjA1NHlCWWZoQVh3RDBkd2lzek9zMHhpUFBYNVhDT3ViNHl5d195bmhibXNsTlMzLWR3cWZCY0hyU0xkRmNkV3FKRWlvNE5CMjN1OTlGQm43SjZVUGlkTkZUWXdqbnlfVEhyUmlKc0RVZFRpQ2ZzZU1YUnfSAcsBQVVfeXFMTWN5dHNQT1JJNS15cUxyQUJSSF9pcWRQWEhEZTBGdlg0RGl3WXkxdmpYeTBTVDNKOWRGTG91aS1BYkZyNGFuRE5ocVVQM3hmRGMyT20yUlBXLThIamFBSWFodncwRHhXVmZraUtfTG1pS19pVmJHWEVHdTJpWFBxU1E4dHZzcHJTUVdPUWZrYmNXS2RyblV3MUlOWWhYOVNhTURmSENDd2o4VUFHLWt2R1ZxVlZuUGRmcWx0RUJ3MUpoV2dvS1BVc3N0a2c?oc=5",
-          "pubDate": "2026-12-19T00:23:00.000Z",
-          "snippet": null
-        },
-        {
-          "title": "Balean a hombre durante intento de robo de dinero en Plaza Antara de Polanco; víctima sufrió impacto en la pierna",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZTZ0WEJyNERhLVJBNklHLThUWEtleDVTNmlCQlNkSHQtRXg5Y2ZJaGNtMDZXblRTYzZUQU9xZW9vRVVWVFBuMUFtSTV6YVNrSl9GeEl0VjJTLVBmeWhKZ1hGWG1qUFpONTZpTDA4NG5oMlRhRndmTGUyN3ZMYmVXb0JlLUVqYVFxV0dqQWljRC03MlN2SFJVQVM5SmZZMWh2LWktdVpKSUZlbW5sUVNCVG8tVU1JMmM4N2RleXhoMzlRazBsVy1RTE9Rb0hYOW5Ga2h3b3FweUZxalp2ZHdZNEplVHBmLWhqbUHSAf4BQVVfeXFMT2V2RHptdm56cVI0eURtcmhvLUNHQ1lWR2ZOeDVXRGtCZHdaSDhsT3RiaVBLdjZYM0hBaTNEZXF3RlRIam9DWmJnVEZ3YlpSY1ZkNUpNMDB2WWpEUzVSS3B5djNzSk1WX3BSbHZETHJXZVg2N3VHdGVud3BydlBaZGxCbWtCcVo0THEtbzgyaTNNLUxzY3JUZDdjY05wd3pWOHZSanFQSGI4ZjV6SkwwZE1rOWdodmlGcWZWT1JkUDVsSEtyakpmdXZ6elVuUkZTQU41YXdiQWhrSmkxdlY3LTRQb3JtNWtaVzR6OUpFYTJPNzV1aFF6WGJFdTZLQXc?oc=5",
-          "pubDate": "2026-12-18T23:36:00.000Z",
+          "title": "Este es el calendario de América para la fase regular del Clausura 2027; conoce las fechas importantes",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZmFfbUgtTTlqQ2NJNllOdE5tZ045djRSdVp5UlVaZkVHZ0Q0ZGswZzhmZFlreGJodlg4RGNGM2R2TzNZeXhXaG5qeVZmd3I5YmdQdVRsZG1CaGtYLTVwby10SVpDZ2dzcWVVQTJ4T19KYWhoQkpSV2U2anVRR2hTc2xvMkhSTTQ3Qm1HMkVjODlSMXhBa3diVjFvZmJ5cWJHV3pXT1ljNWFzenNNQ0RlMHRCU29YS1IwUlNPeEtPY1hfLTU4c2FqaUZsMzZUdW5MLW9XZDgyVTNxZ9IB7gFBVV95cUxObXJ0RHJKM2MwSXBhZlExaUxvZFFqLWhSRVd4cU1CQzA5Mno4bVFQQ3k4bUxSaU1kWHI4OVZMQmItbVVBYmZEYW9YUXFkU1FfTkRTeVVPNGxRUVpDdzNnSVU4UERBMTJOSEdldlNlMGFwRHlORmM0Y215QUktcXVQZ1dFYzJTNDlPc09aUmJBcEpmWkpMQnlZY3JXZ2MxS0VKSFp3V2hjSDhJbWNROGJ2TlpFN2tqMGNtZUg0dGxOVjM2WDVJdENQNmlkZzVZdDBicWpmVHBnd2dWMjFsTUJnbFZlaUpfUTJLeE9jcjh3?oc=5",
+          "pubDate": "2026-12-19T03:32:01.000Z",
           "snippet": null
         }
       ]
@@ -331,7 +331,7 @@
         },
         {
           "title": "Nueva York: Cientos de personas despiden a chef chino brutalmente asesinado",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY0hxS2FqSVdseWlPSGVQeWhnX0lEZE9SUWMzSlg1OGh3SEhHNXliSkxsZEZfT3RGVWRWQlcxOTctc2YwZ3h6ZGhfSkNYU2xUQTZqT0pTX0RnZGpCZUZjaGpFMXZhM241OFVacDFmZUNFMHpjbTNMQ2toSzNlMElQVm95Z0RxY0U3ZmU0Y19zUXI3Q3B4NFk4RTBHMU1QNnA1eFRuTmVuT3BYdDF2VWNnQ0ZUN04tVWvSAbwBQVVfeXFMTmtPOWtXelZ0VlRpQWd2bU12LXNPeU1RYS0xeUlQcml1OGc0Q2hnRGY3VndvdnZKTnEza3V4Qk5HVUZyd1dpV0RPeEhDTmdGOF90Rm5uTV9HSWYtY190cDQ1SHBMeXBKWTBROVZuTDl6UklUa0FIRElUSWlwQXRqWTdjSVBMYWZzSjZUWXM4bjFmb0g4QnBxX1NNb3VMMGZINFItTl9zZ0gybTFjdmhuTnVvMEhuZ2s4SnVLWUg?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ3g4YWViN2lSa1FLNm9HNndfbnlXSWxPX25rbjlqOTFZMmFXdGZXdWs5VFI1cENyRlJiTUtScm1xNC1hNk5hdmVGYnRHTllCb295a2wwSjZBTnVKaTdlUkdhcFQzVmpRdExDcURlX25vNFBlb29qNnFnVTVOQlFKRDlpRUFHN1Itb25kQ1AwS1AwSWRHeWwwbmh2TkF1bTR2UXUwaXp2dFhDZTZ6VmQ2R2IxU2tjQWJN0gG-AUFVX3lxTE9hN1NMU2RHTmtDOWFhcjNqT2ZRdGl6ckhZNi1tQk5Yb25uRW1XUk8wXzF4Mi0tTGt0YUViUVFkeF9KRUp2cHRBRG1KM0Yxa1dqSlVpSl93bG81SFlOVE53cTJVUWU1ZzVLZWRMdThaNEJRVy0ybVRjR19aZXAyQUxRMVZPVHdaeUNhOG5LS3hQcWRVZlg1TkZGOEp0YWwyaWNXN0FHM0pwdzBmOWI2UERPaS04U3NobTlNZ3FreHc?oc=5",
           "pubDate": "2026-12-18T21:03:00.000Z",
           "snippet": null
         }
