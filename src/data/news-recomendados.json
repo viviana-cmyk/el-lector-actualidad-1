@@ -1,10 +1,16 @@
 {
-  "generatedAt": "2026-12-21T10:00:47.836Z",
+  "generatedAt": "2026-12-21T19:40:55.573Z",
   "outlets": [
     {
       "name": "InSight Crime",
       "color": "grey",
       "items": [
+        {
+          "title": "GameChangers 2026: Un cambio radical en la lucha contra el crimen en América Latina",
+          "link": "https://insightcrime.org/es/noticias/gamechangers-2026-ano-criminal-america-latina-retrospectiva/",
+          "pubDate": "2026-12-21T09:00:00.000Z",
+          "snippet": "Washington comenzó 2026 con una operación extraordinaria para sacar del escenario a un alto criminal en Venezuela y luego pasó el resto del año reescribiendo el manual estadounidense sobre cómo combatir el crimen organizado transnacional en América Latina y el Caribe, fusionándol…"
+        },
         {
           "title": "La etiqueta de terrorismo no logra silenciar al Cartel del Diablo en Honduras",
           "link": "https://insightcrime.org/es/noticias/etiqueta-terrorismo-cartel-del-diablo-honduras/",
@@ -34,12 +40,6 @@
           "link": "https://insightcrime.org/es/noticias-crimen-organizado-ecuador/wilmer-geovanny-chavarria-barre-alias-pipo/",
           "pubDate": "2026-12-03T15:17:55.000Z",
           "snippet": "Wilmer Geovanny Chavarría Barré, alias “Pipo”, es el principal líder de Los Lobos, una de las bandas más poderosas de Ecuador, designada como organización terrorista por Estados Unidos. El rápido ascenso de la banda convirtió a Pipo en uno de los criminales más buscados del país.…"
-        },
-        {
-          "title": "¿Por qué el acercamiento de Bolivia a Estados Unidos no basta para frenar el tráfico de drogas?",
-          "link": "https://insightcrime.org/es/noticias/por-que-acercamiento-bolivia-estados-unidos-basta-frenar-trafico-drogas/",
-          "pubDate": "2026-11-30T16:14:22.000Z",
-          "snippet": "Bolivia retomó la cooperación con la DEA y capturó a Sebastián Marset, pero los niveles récord de cultivo de coca y la presencia de grupos criminales brasileños limitan el alcance de la cooperación con Estados Unidos."
         }
       ]
     },
@@ -48,40 +48,40 @@
       "color": "teal",
       "items": [
         {
-          "title": "Israel’s New Government: A Sigh of Relief and Then What?",
-          "link": "https://www.crisisgroup.org/stm/middle-east-north-africa/israelpalestine/israels-new-government-sigh-relief-and-then-what",
-          "pubDate": "2026-12-11T19:44:21.000Z",
-          "snippet": "Israel’s New Government: A Sigh of Relief and Then What? pfranz Fri, 12/11/2026 - 20:44 Latest Updates Africa Asia-Pacific Europe Latin America & Caribbean Middle East & North Africa United States Global Issues & Institutions My Reading List Newly appointed Israeli Prime Minister…"
+          "title": "Will Israel's New Government Change Course on Palestine?",
+          "link": "https://www.crisisgroup.org/pod/middle-east-north-africa/israelpalestine/will-israels-new-government-change-course-palestine",
+          "pubDate": "2026-12-18T16:40:52.000Z",
+          "snippet": "Will Israel's New Government Change Course on Palestine? hschaub Fri, 12/18/2026 - 17:40 Latest Updates Africa Asia-Pacific Europe Latin America & Caribbean Middle East & North Africa United States Global Issues & Institutions My Reading List Podcast / Middle East & North Africa…"
         },
         {
-          "title": "What Future for the Rohingya After the ICJ Genocide Ruling?",
-          "link": "https://www.crisisgroup.org/pod/asia-pacific/myanmar/what-future-rohingya-after-icj-genocide-ruling",
-          "pubDate": "2026-12-11T15:41:35.000Z",
-          "snippet": "What Future for the Rohingya After the ICJ Genocide Ruling? hschaub Fri, 12/11/2026 - 16:41 Latest Updates Africa Asia-Pacific Europe Latin America & Caribbean Middle East & North Africa United States Global Issues & Institutions My Reading List Podcast / Asia-Pacific 11 December…"
+          "title": "Yemen at War: The Houthis Tighten Their Siege on Taiz",
+          "link": "https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz",
+          "pubDate": "2026-12-18T16:08:18.000Z",
+          "snippet": "Yemen at War: The Houthis Tighten Their Siege on Taiz eschelhaas Fri, 12/18/2026 - 17:08 Latest Updates Africa Asia-Pacific Europe Latin America & Caribbean Middle East & North Africa United States Global Issues & Institutions My Reading List A man rides a donkey as he inspects d…"
         },
         {
-          "title": "Israel’s New Foreign Policy Should Start in Syria",
-          "link": "https://www.crisisgroup.org/opd/middle-east-north-africa/israelpalestine-syria/israels-new-foreign-policy-should-start-syria",
-          "pubDate": "2026-12-11T14:17:06.000Z",
-          "snippet": "Israel’s New Foreign Policy Should Start in Syria mloukili Fri, 12/11/2026 - 15:17 Latest Updates Africa Asia-Pacific Europe Latin America & Caribbean Middle East & North Africa United States Global Issues & Institutions My Reading List Op-Ed / Middle East & North Africa 11 Decem…"
+          "title": "After the Quad: What’s Next for Peace Efforts in Sudan?",
+          "link": "https://www.crisisgroup.org/qna/africa/sudan-united-arab-emirates/after-quad-whats-next-peace-efforts-sudan",
+          "pubDate": "2026-12-18T16:06:48.000Z",
+          "snippet": "After the Quad: What’s Next for Peace Efforts in Sudan? pfranz Fri, 12/18/2026 - 17:06 Latest Updates Africa Asia-Pacific Europe Latin America & Caribbean Middle East & North Africa United States Global Issues & Institutions My Reading List Secretary Marco Rubio meets with Egypti…"
         },
         {
-          "title": "Steering Bangladesh Off a Collision Course as Sheikh Hasina Seeks a Comeback",
-          "link": "https://www.crisisgroup.org/cmt/asia-pacific/bangladesh/steering-bangladesh-collision-course-sheikh-hasina-seeks-comeback",
-          "pubDate": "2026-12-10T23:00:00.000Z",
-          "snippet": "Steering Bangladesh Off a Collision Course as Sheikh Hasina Seeks a Comeback eschelhaas Fri, 12/11/2026 - 00:00 Latest Updates Africa Asia-Pacific Europe Latin America & Caribbean Middle East & North Africa United States Global Issues & Institutions My Reading List Supporters of…"
+          "title": "What’s at Stake as Uganda Expands Its Mission in DR Congo?",
+          "link": "https://www.crisisgroup.org/vid/africa/uganda/whats-stake-uganda-expands-its-mission-dr-congo",
+          "pubDate": "2026-12-18T13:01:22.000Z",
+          "snippet": "What’s at Stake as Uganda Expands Its Mission in DR Congo? eschelhaas Fri, 12/18/2026 - 14:01 Latest Updates Africa Asia-Pacific Europe Latin America & Caribbean Middle East & North Africa United States Global Issues & Institutions My Reading List Video / Africa 18 December 2026…"
         },
         {
-          "title": "Decoding the Political Logic of Mass Starvation in South Sudan",
-          "link": "https://www.crisisgroup.org/cmt/africa/south-sudan/decoding-political-logic-mass-starvation-south-sudan",
-          "pubDate": "2026-12-07T12:59:24.000Z",
-          "snippet": "Decoding the Political Logic of Mass Starvation in South Sudan mloukili Mon, 12/07/2026 - 13:59 Latest Updates Africa Asia-Pacific Europe Latin America & Caribbean Middle East & North Africa United States Global Issues & Institutions My Reading List A worker sits atop sacks of fo…"
+          "title": "Curbing the Risk of  Ugandan Mission Creep in DR Congo",
+          "link": "https://www.crisisgroup.org/rpt/africa/uganda-democratic-republic-congo/324-curbing-risk-ugandan-mission-creep-dr-congo",
+          "pubDate": "2026-12-18T10:08:16.000Z",
+          "snippet": "Curbing the Risk of Ugandan Mission Creep in DR Congo mloukili Fri, 12/18/2026 - 11:08 Latest Updates Africa Asia-Pacific Europe Latin America & Caribbean Middle East & North Africa United States Global Issues & Institutions My Reading List Ugandan army soldiers, part of the troo…"
         },
         {
-          "title": "Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran",
-          "link": "https://www.crisisgroup.org/opd/middle-east-north-africa/iran/tehran-games-khamenei-rezaei-and-remaking-power-iran",
-          "pubDate": "2026-12-05T13:49:16.000Z",
-          "snippet": "Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran mloukili Sat, 12/05/2026 - 14:49 Latest Updates Africa Asia-Pacific Europe Latin America & Caribbean Middle East & North Africa United States Global Issues & Institutions My Reading List Op-Ed / Middle East & North…"
+          "title": "Army Killings of Militia Members Deepen Tensions in Northern Mozambique",
+          "link": "https://www.crisisgroup.org/anb/africa/mozambique/army-killings-militia-members-deepen-tensions-northern-mozambique",
+          "pubDate": "2026-12-17T16:48:12.000Z",
+          "snippet": "Army Killings of Militia Members Deepen Tensions in Northern Mozambique mloukili Thu, 12/17/2026 - 17:48 Latest Updates Africa Asia-Pacific Europe Latin America & Caribbean Middle East & North Africa United States Global Issues & Institutions My Reading List Analyst's Notebook /…"
         }
       ]
     },
@@ -90,39 +90,39 @@
       "color": "yellow",
       "items": [
         {
-          "title": "España impulsa la descarbonización de Europa | World Economic Forum",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00WUstTWxkdkxXZFdvRWNnUUZnN1ZicGtJeFhFQzQzSUpFSHlpVlZnUUoyaVd1ZllsSWIyYUh2MnBHdFgydnpOMk5WbDZabzdrM0RlQm10WVNScjRGbWN5OWxpelF4S1pK?oc=5",
-          "pubDate": "2026-12-20T14:47:23.000Z",
+          "title": "Cómo la IA con capacidad de gestión de activos puede escalar la gestión patrimonial. | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR3p6VjkyQnVUWmFmSURQNml5SWhkM1o0cjdYTV9hODhSck94R2lyMzdlQVhEYmdkR0ItZjNvdXJNY1N6aVQ2MGM1akFqZ2tybjZUMi1tZEJWNnBjRmYxZDAxcmwtcmp1NWhyUS1LUEYzOTVEZVFzZDBrWVplbnpBYlhRaDRTMGJobkhKM05paUs4RzZIWUlMcHFXM240dWJ3Z0xDc2l5QmdQemFZ?oc=5",
+          "pubDate": "2026-12-21T14:39:16.000Z",
           "snippet": null
         },
         {
-          "title": "Crecer cerca de espacios verdes mejora el desarrollo cerebral de los niños | World Economic Forum",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQTVUMV9UN1JDZGFqWU1oM2R5UGk4RHk3ZzVVa1otaGJBWWhDM3RWNVNCOWxPTnpacVRncm5keEx2Ti1rLTdhMnhwdEd6Sjc4YllfY19kZ2dObjdBR3dyOE5NYW5rMDExMHhNOUtaX3o0eWtkenBxTi0zZmhicEdOUHh1TVZ5dUpMR2R6aEVZU096NVZmY2RJVWxJTmlRcy1UcnJ0OUxIOHV1d3dQRnVWTGRxTjI1MFRwYXJBOE5lNE8yX0h3T3pWSXZ6ejkxUQ?oc=5",
-          "pubDate": "2026-12-20T08:26:53.000Z",
+          "title": "El plan de Finlandia para impulsar la alfabetización financiera digital para 2030. | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMmVWd0UwMC00VkpTVEMtbzFielg3U3hkMllEeWRoWTEwSkZZcEVOYjFDcktCTW9FcUhOTTNjWGM0cHZicHpLeUIwekxaelpnZXh4eHJwT0VCV3FLT182bE9hc2ZNZk1jbzVpS0xsd25OV1dqTnplNkhfbGRxR3M3THF4M1FPMTBYVFVTSXktUEN6RWVsR05ZLTNmU3NfdEEzLVM4d0hQQnVXT1hmOVhv?oc=5",
+          "pubDate": "2026-12-21T13:18:38.000Z",
           "snippet": null
         },
         {
-          "title": "Institut Français des Relations Internationales (IFRI)",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkM1RlI5bTVuYzdzbHQzRUNkZkNybnU2ZjctbHAyY0pRajVISVdXZ2ZCSElENFFuNi1pb2d0X2FMaDlVRWJwUDNRdEJudTFMS05rX0pIMENYX3FsY21XSER4TWoyNF90WGxVN1ZLRDltcXFkQVhDbnRFblZPOGZPenVPdExqOW84YjVzSFo1ZTlxbjQ?oc=5",
-          "pubDate": "2026-12-20T02:24:51.000Z",
+          "title": "El plan quinquenal de Hong Kong: el futuro de los centros de intermediación | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY1g3S3pIeEZQSTB2a1lQdkVPRFZaNGQybTVRQVVWQTFES1NETEtuaURHUUlOUWFhendLaUpjcEJkMUR6MUlWUnFYamM0Wl9TSTNXa2VxQnNJZEs4REdvU0l6UWFFbV9xN3pfTE9fckJaQ0IxdHRfVDdwZVVOVU1SbkRPSlBFSkhYWUVuSHNXYUhRX1VYdl9RUVhNYjluTTNuZWNoTzI0Rm9iaXM?oc=5",
+          "pubDate": "2026-12-21T12:18:51.000Z",
           "snippet": null
         },
         {
-          "title": "Chile lidera el gasto navideño en América Latina | World Economic Forum",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWkwzeDFYSFplb3dsRmhKcDNEN2RmZlphR0RFNEpISHJrZ1cxaW5ERG5aSEF4UEpJTXFFbUxHWC0wVXdBb3RPcnVQeUxEZXRwdkJtRGR1dnRiaHA5R2xwekJUYUxHck9OVm51RGRYX3RkWXhqNlRiZzI1djdxdlVSbFBzT1FrZFVzR3ZRNUdtX1NsSGprWF9DUkRrOTN0N1dUYUlHUGRTTXZXS2NaaF9xOQ?oc=5",
-          "pubDate": "2026-12-20T01:08:58.000Z",
+          "title": "¿Cómo puede funcionar el rediseño mediante IA en los servicios financieros? | World Economic Forum",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONTR5MDVFR1MtcFEwNE80S1FhT2ZuV0s5ODNFY1Vwc1l3aHdIY1JyNDRabHllMDVUdE80YzFGdUpXRWF0clR0V0pEd29sMXFNaGtjTjAwZ2tpX0JwTFBvQVNZRWdvclVPQ2wyVXBHR1ZMWDNpNmF0SDBXUXY2ajFHTkVoY3FubTNOR21xVnJNS1RDZTFrTVRqbGlwd2pRV3Z0cHZaWDNTR1ZEUEszY0xXal9DVDdWQQ?oc=5",
+          "pubDate": "2026-12-21T12:16:21.000Z",
           "snippet": null
         },
         {
-          "title": "Microsoft Virtual Academy: cursos online gratuitos para aprender informática",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdlg0bDZSdGRIQUR5MHRLb19lMzU3UGFQa1l2SlZmaGhZR3VJckhjZldDUW9PcmRXd3BRYUt0VFF1enQ5enIzVVM4Q2RWaUNhazVLeU1rYzlvNFd6N0M2T3g0bGVFQUQzbkNZa21HTDBWRHNQVmNXT1VIcVVQN2ZtOUxMSDAyVWZiem1qTzZsWkdPZFpqSkxfdnUtVFlnNkF4bXloZ3BWcTBXMjR3SE9KOFR5M2JCS3FVM3dBV2JNTld1SlZKQXc?oc=5",
-          "pubDate": "2026-12-20T01:08:09.000Z",
+          "title": "Las 10 ciudades del mundo donde los profesionales extranjeros cobran los mejores sueldos (y qué lugar ocupan las mayores de América Latina)",
+          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQY1EzaU1zMTVLRlEwMDZJNk9GX0ZlRVJCMnpCOGJSOHFfbUhIa0R6THhwbWptR1pxbTdMbkdwYzdIYU1GQnhfby15M0dpLTJKZWxlRXA2amhEWG9fSzdudmdxbkhTSjJSUFN3bFBVT08zVmdTRktoSmZNOVFSRmxidzNPRXA3b1JxOEFfRDRzTGNPQmVYNE1NYzNwbVVWVDBNTWozVEVqS1ZjMm9remhRMlloelNjNnVRWXhJOXlGYVR6MFFqZnE3YzU2Ul9CY1RCUE9jNl9oc2RKZ3ZqdmJRaExEMHhpQlRPb1BIdXgxb2tSYzh4Z0l2dm03SWNlOW5pd0Y3a3FhV2RnU2hEUkhndDVxWEJmMUNobE03cDhFOGdlQQ?oc=5",
+          "pubDate": "2026-12-21T08:18:48.000Z",
           "snippet": null
         },
         {
-          "title": "Un gran día para los emprendedores sociales | World Economic Forum",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtRko1MUdjWHgxcjlZV2p3aFBoUTZ6UGpEaXVNMVEzM2ZPZUZMWUpUQ20xLUNmT1ZtVFlndjdCc2VpTE14c3ExLXBZVHBYWXhaYkgzOVB0RXRiSTBjMDRHM2xYQzV1MnVIdXJqRkdQNFFyT3pFN1NTUA?oc=5",
-          "pubDate": "2026-12-20T01:01:28.000Z",
+          "title": "10 razones por las que México debe atraer a los turistas chinos",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUGxQOVpYSGdkLXJlamtLMEozOWo2LUtSZEY4T25xYWxCTGJ2bHRSekd6TWZGcklYQnh4YTVTcVRaTE1yNlpianBLZDJITlp1OUo4Z3RpT3hBV0N0Z1JramE5Umg1Y2FuNlVIQVlZUVk1TVZhTUFNLXE1aEpaamIyQkNsWWwtZW53SnQwUmQwcmlsdFFrQ0dabi1JLTYxYTQ4cHVIZnAwSE1jMDF6R3ljek52TV9UcnduX1NDTXBsNFJBZDB5VFh1aFlZdGlrMnByeHFvVGFxN1E4czgwSGNnUTNvd2d3UQ?oc=5",
+          "pubDate": "2026-12-21T01:19:11.000Z",
           "snippet": null
         }
       ]
