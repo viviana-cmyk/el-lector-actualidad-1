@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:03:23.546Z",
+  "generatedAt": "2026-12-25T10:00:40.582Z",
   "outlets": [
     {
       "name": "InSight Crime",
@@ -90,6 +90,12 @@
       "color": "yellow",
       "items": [
         {
+          "title": "Politecnico di Milano",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sTDE2LUE1bUFhcnMyYTZTbDQwbXFKbGtyVkFHOTlFaHJfLTNDQVdfYjNjbFhjWXpvSjk0OWtzQ0pORUtob2NaLW0wZFpYdGhzZEoyOExxQnRyZkZZNGdfOVVvNFhkTzZsUmc?oc=5",
+          "pubDate": "2026-12-24T04:27:44.000Z",
+          "snippet": null
+        },
+        {
           "title": "Tharman Shanmugaratnam: 'Necesitamos constructores de puentes'",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WdHlkWXpoa0J4ZjF1a01oZ2FDb3VHX1RwaDIxTGduZ1NoeDRDVk9rWHhRYUxBclprSFNxU0RGcVBBejlUY3hUUzRoY2h5QTdzb0x1b3BibkxHUE5ralBqMUxVa2xsMEU?oc=5",
           "pubDate": "2026-12-23T22:30:15.000Z",
@@ -116,12 +122,6 @@
         {
           "title": "Seis líderes recomiendan sus mejores libros de 2026.",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtdHRLYkNVaEpNOUxFX25rSVM2a19VN3cyaDQwQjF4WFg4LTlOMWdyVVFjNXpYWXRBd3kzeVl3NVNOd192dWw3Sy1GbWkzTnh1UENiWFJzSy1XS1d1?oc=5",
-          "pubDate": "2026-12-23T22:30:14.000Z",
-          "snippet": null
-        },
-        {
-          "title": "Camino a Davos | Martina Cheung: \"Centrándonos en el '¿y qué?' de la IA\"",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlYzN1b0RXT3NfYURmMzRabkZ1Zl8xakx2Q29GYkMydmprTnYwMFdaaVVFQ2VTbU5NUVYwRGxlZzlxRE1fMlFDdXJ0cE5fYUNqcWJaTTBqamdCLVpO?oc=5",
           "pubDate": "2026-12-23T22:30:14.000Z",
           "snippet": null
         }
