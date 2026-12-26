@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:00:42.807Z",
+  "generatedAt": "2026-12-26T16:02:44.541Z",
   "outlets": [
     {
       "name": "InSight Crime",
@@ -90,18 +90,6 @@
       "color": "yellow",
       "items": [
         {
-          "title": "University of Innsbruck",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xcXZtOEtaTjlOenNjeW5RcGZKbnA4UFVndEZfSG5XM2VOYTF4R3VGeXpFeGh2aVRfNlQzS1J2aHJBVGphc1o0SjdCSTMxQ0hodF83STVTNlhaUlNlZHZUUVNKU1JXOVBuVzRoLQ?oc=5",
-          "pubDate": "2026-12-25T12:35:56.000Z",
-          "snippet": null
-        },
-        {
-          "title": "Roland G.A. Jonkhoff",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vY1JobW5SRXJxbEVwN2Vtb3FLWGFlbTNOZXZnblVMOXlPUVZZcmhVX2cxMlN1dUY2d2ZjQTlXMTRoYktwNlQ0V1Q1NFdST1JaMGZjMWVDUjI?oc=5",
-          "pubDate": "2026-12-25T09:46:56.000Z",
-          "snippet": null
-        },
-        {
           "title": "Tharman Shanmugaratnam: 'Necesitamos constructores de puentes'",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WdHlkWXpoa0J4ZjF1a01oZ2FDb3VHX1RwaDIxTGduZ1NoeDRDVk9rWHhRYUxBclprSFNxU0RGcVBBejlUY3hUUzRoY2h5QTdzb0x1b3BibkxHUE5ralBqMUxVa2xsMEU?oc=5",
           "pubDate": "2026-12-23T22:30:15.000Z",
@@ -123,6 +111,18 @@
           "title": "Reunión Anual del Foro Económico Mundial 2027 | Tráiler 2",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9qVnJZY3k1eFVQNC1CM0Z3UUJ1d1hSdmc4WEJOZmE0TzVxbG1ubmNJTnpKbDJuXzQ3SzNLeHBBbmFkUzNYX2RWcUJzX0hPV2F6WEVzSzF1Zw?oc=5",
           "pubDate": "2026-12-23T22:30:15.000Z",
+          "snippet": null
+        },
+        {
+          "title": "Seis líderes recomiendan sus mejores libros de 2026.",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtdHRLYkNVaEpNOUxFX25rSVM2a19VN3cyaDQwQjF4WFg4LTlOMWdyVVFjNXpYWXRBd3kzeVl3NVNOd192dWw3Sy1GbWkzTnh1UENiWFJzSy1XS1d1?oc=5",
+          "pubDate": "2026-12-23T22:30:14.000Z",
+          "snippet": null
+        },
+        {
+          "title": "Camino a Davos | Martina Cheung: \"Centrándonos en el '¿y qué?' de la IA\"",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlYzN1b0RXT3NfYURmMzRabkZ1Zl8xakx2Q29GYkMydmprTnYwMFdaaVVFQ2VTbU5NUVYwRGxlZzlxRE1fMlFDdXJ0cE5fYUNqcWJaTTBqamdCLVpO?oc=5",
+          "pubDate": "2026-12-23T22:30:14.000Z",
           "snippet": null
         }
       ]
