@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:02:44.541Z",
+  "generatedAt": "2026-12-27T10:00:41.035Z",
   "outlets": [
     {
       "name": "InSight Crime",
@@ -90,6 +90,12 @@
       "color": "yellow",
       "items": [
         {
+          "title": "Industria del gas natural",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYXJIT3B5YkY3TkdZNFpSclRmc185TFRZSXRQTUFDaWxIc0V2Rk5QVi1ITkV4OHZiZFpiZl9PYU9uWUFsZGc1dmlHbXUtNWlkeVA0UjVrczFfb3ZmU0YtTDNCMlZkYWxrUUYyQUxSTGFVbGpKaXVtUjZhMW5VZmxuV3ItVEttRFpfMDY5QVRMMnJpdmM?oc=5",
+          "pubDate": "2026-12-27T05:06:09.000Z",
+          "snippet": null
+        },
+        {
           "title": "Tharman Shanmugaratnam: 'Necesitamos constructores de puentes'",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WdHlkWXpoa0J4ZjF1a01oZ2FDb3VHX1RwaDIxTGduZ1NoeDRDVk9rWHhRYUxBclprSFNxU0RGcVBBejlUY3hUUzRoY2h5QTdzb0x1b3BibkxHUE5ralBqMUxVa2xsMEU?oc=5",
           "pubDate": "2026-12-23T22:30:15.000Z",
@@ -114,14 +120,8 @@
           "snippet": null
         },
         {
-          "title": "Seis líderes recomiendan sus mejores libros de 2026.",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtdHRLYkNVaEpNOUxFX25rSVM2a19VN3cyaDQwQjF4WFg4LTlOMWdyVVFjNXpYWXRBd3kzeVl3NVNOd192dWw3Sy1GbWkzTnh1UENiWFJzSy1XS1d1?oc=5",
-          "pubDate": "2026-12-23T22:30:14.000Z",
-          "snippet": null
-        },
-        {
-          "title": "Camino a Davos | Martina Cheung: \"Centrándonos en el '¿y qué?' de la IA\"",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlYzN1b0RXT3NfYURmMzRabkZ1Zl8xakx2Q29GYkMydmprTnYwMFdaaVVFQ2VTbU5NUVYwRGxlZzlxRE1fMlFDdXJ0cE5fYUNqcWJaTTBqamdCLVpO?oc=5",
+          "title": "David Miliband: \"Esta nueva normalidad no solo es inhumana, sino también peligrosa\".",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yUEtPN0FONnFSSkx4X2pYU1o1a3AxZkpkZDJTS2tUb2lUeElZNkxCNGNnSDI1T1Rwai0xR1VnYVItQ3R1TXRrOUpkS3JVVWRwN3ItUEwtR2dMeUp2d0E?oc=5",
           "pubDate": "2026-12-23T22:30:14.000Z",
           "snippet": null
         }
