@@ -1,10 +1,16 @@
 {
-  "generatedAt": "2026-12-28T10:00:37.231Z",
+  "generatedAt": "2026-12-28T20:38:23.930Z",
   "outlets": [
     {
       "name": "InSight Crime",
       "color": "grey",
       "items": [
+        {
+          "title": "GameChangers 2026: 3 caídas, 3 resultados diferentes en México, Venezuela y Ecuador",
+          "link": "https://insightcrime.org/es/noticias/gamechangers-2026-muerte-extradicion-siguiente-generacion-criminal/",
+          "pubDate": "2026-12-28T09:00:00.000Z",
+          "snippet": "Durante 2026, algunas figuras históricas del crimen organizado fueron asesinadas, mientras que otras fueron capturadas. Pero la sucesión no fue uniforme ni necesariamente sangrienta, aun cuando algunas de las principales organizaciones criminales de la región intentaron reiniciar…"
+        },
         {
           "title": "GameChangers 2026: Venezuela: nuevos administradores, mismo orden criminal",
           "link": "https://insightcrime.org/es/noticias/gamechangers-2026-venezuela-nuevos-administradores-orden-criminal/",
@@ -34,12 +40,6 @@
           "link": "https://insightcrime.org/es/noticias/insight-take-gamechangers-el-crimen-organizado-en-2026/",
           "pubDate": "2026-12-10T19:55:11.000Z",
           "snippet": "La agenda de seguridad de Washington marcó la lucha contra el crimen organizado en 2026, con la captura de Maduro y los ataques a embarcaciones sospechosas de narcotráfico."
-        },
-        {
-          "title": "Así fluye la cocaína colombiana hacia Europa a través de Centroamérica",
-          "link": "https://insightcrime.org/es/noticias/fluye-cocaina-colombiana-hacia-europa-traves-centroamerica/",
-          "pubDate": "2026-12-08T16:27:04.000Z",
-          "snippet": "Panamá y Costa Rica han pasado de ser corredores tradicionales del tráfico terrestre de drogas hacia Estados Unidos a desempeñar un papel cada vez más importante en el envío de cocaína a Europa."
         }
       ]
     },
@@ -96,9 +96,21 @@
           "snippet": null
         },
         {
-          "title": "Cómo evitar una recesión global, de acuerdo con la líder del FMI",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaF9UQ1ZyamdUclBRQVFKWTNqQXVHUU1SSGI3UWZUNXNNeVdUc09BREhxdjBBajUxVHVmQXJCZkRPcHllV3VOVmczZXd2dFpQZXcta0dkRllaRWtOLWdZYjdXODBuU3RPNk5faXp5bUY3QXk1UkpQUUtDekg3UkhTdlVydHdXcTN4bjB3?oc=5",
-          "pubDate": "2026-12-27T05:46:06.000Z",
+          "title": "Even before you can read, your brain is ready to learn",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOW1iN3RIck80YThXSjFPdE54aENrb0hRN0ZmRUZXZ0ZjQUhXNGN3aHUxNF9PY1VLM3VuWk84ODk1ZFJyQkk4R0NqZnlIRmxjVmpIMjRWMEhKbVVodXJqbkZEbmFubUpRNzQ5bEZrNW0wTy1OWXhIdG5jcTJjaDJCcm9RTWlGNl9aekVxUlFQcDZDUFVhVDNCR282dEtsaHQyaGQ0VG5kY3d0b1MxTm0yV2d6RlZYMi1YcU1nbVI5UWhCeEFFX0dsVG1B?oc=5",
+          "pubDate": "2026-12-27T11:42:26.000Z",
+          "snippet": null
+        },
+        {
+          "title": "Estos son los mejores países de Europa para ser autónomo, según Doing Business",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOElUazhDUlFrcWtrOENRTGs1eXI0R1V4cFh3Y0xNOG8tR3BMVnpwR0VDRTlhSlg0QXVoQndoTzduVzBmZW92YXdpUUc5akFtdXpWdFRFUEp0c18zdnEtNnZoOXNBdzdjNlA0MFJRX0xmd1ZfNE1FMlZXZmNHa1lDYVBDdUhwaHhvcGZsMnpHYmotMG9ucE1rWjQ5U0E3SXJxelpNNmpvV3VYVF95X1NHbWg0eGNKMERIeTZIS1pxSzd3RDE2WTlRdlVOSy1BODAxR0E?oc=5",
+          "pubDate": "2026-12-27T07:16:26.000Z",
+          "snippet": null
+        },
+        {
+          "title": "Cinco formas de autoempleo para millennials",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOclNseFRCWlZnYUU3TEZMRWlvMFUwOXdnbWJPNWNTaWhpdE5COVBJMWlSMWRQa1JYY0JxblowUHdyMVBQZHhHNG41V19YQ0pVSThrMXotUXFzOEtsUWN6ZndLOVNEQVNUUEttVzBfMjUxRGdzeU4xWThjTUl2VjRYX00yMEw1TmV1cXMzZFczSUZGdFBJRUtSdk9VOTM0N25tM0xxUQ?oc=5",
+          "pubDate": "2026-12-27T05:31:56.000Z",
           "snippet": null
         },
         {
@@ -111,18 +123,6 @@
           "title": "Industria del gas natural",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYXJIT3B5YkY3TkdZNFpSclRmc185TFRZSXRQTUFDaWxIc0V2Rk5QVi1ITkV4OHZiZFpiZl9PYU9uWUFsZGc1dmlHbXUtNWlkeVA0UjVrczFfb3ZmU0YtTDNCMlZkYWxrUUYyQUxSTGFVbGpKaXVtUjZhMW5VZmxuV3ItVEttRFpfMDY5QVRMMnJpdmM?oc=5",
           "pubDate": "2026-12-27T05:06:09.000Z",
-          "snippet": null
-        },
-        {
-          "title": "Tharman Shanmugaratnam: 'Necesitamos constructores de puentes'",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WdHlkWXpoa0J4ZjF1a01oZ2FDb3VHX1RwaDIxTGduZ1NoeDRDVk9rWHhRYUxBclprSFNxU0RGcVBBejlUY3hUUzRoY2h5QTdzb0x1b3BibkxHUE5ralBqMUxVa2xsMEU?oc=5",
-          "pubDate": "2026-12-23T22:30:15.000Z",
-          "snippet": null
-        },
-        {
-          "title": "Reunión Anual del Foro Económico Mundial 2027 | Tráiler 1",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PRnUxUEl1eldmOTk1eEM3X1ZHbzl4alhJQ2cwdExBeEliREpiSTRIY1FEU3VsZlN6b2xQMUlnY1VPaGZhZmNLZ2IwTk9EbEIyWVJNSk9Bbw?oc=5",
-          "pubDate": "2026-12-23T22:30:15.000Z",
           "snippet": null
         }
       ]

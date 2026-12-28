@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T10:00:37.231Z",
+  "generatedAt": "2026-12-28T20:38:23.930Z",
   "colombia": [
     {
       "title": "LA DOSIS DIARIA ROKA",
@@ -12,31 +12,36 @@
       "url": "https://podcasts.apple.com/co/podcast/dianauribe-fm/id1440323217"
     },
     {
-      "title": "Durmiendo",
-      "host": "Dudas Media",
-      "url": "https://podcasts.apple.com/co/podcast/durmiendo/id1565189361"
-    },
-    {
       "title": "365 con Dios",
       "host": "Wenddy Neciosup | Genuina Media",
       "url": "https://podcasts.apple.com/co/podcast/365-con-dios/id1546917854"
     },
     {
-      "title": "Estoicismo Filosofia",
-      "host": "Estoicismo Filosofia",
-      "url": "https://podcasts.apple.com/co/podcast/estoicismo-filosofia/id1740616448"
+      "title": "Durmiendo",
+      "host": "Dudas Media",
+      "url": "https://podcasts.apple.com/co/podcast/durmiendo/id1565189361"
+    },
+    {
+      "title": "Dante Gebel Live",
+      "host": "Dante Gebel",
+      "url": "https://podcasts.apple.com/co/podcast/dante-gebel-live/id1161558295"
     }
   ],
   "mundo": [
+    {
+      "title": "Crime Junkie",
+      "host": "Audiochuck",
+      "url": "https://podcasts.apple.com/us/podcast/crime-junkie/id1322200189"
+    },
     {
       "title": "The Daily",
       "host": "The New York Times",
       "url": "https://podcasts.apple.com/us/podcast/the-daily/id1200361736"
     },
     {
-      "title": "Crime Junkie",
-      "host": "Audiochuck",
-      "url": "https://podcasts.apple.com/us/podcast/crime-junkie/id1322200189"
+      "title": "Up First from NPR",
+      "host": "NPR",
+      "url": "https://podcasts.apple.com/us/podcast/up-first-from-npr/id1222114325"
     },
     {
       "title": "The Joe Rogan Experience",
@@ -44,14 +49,9 @@
       "url": "https://podcasts.apple.com/us/podcast/the-joe-rogan-experience/id360084272"
     },
     {
-      "title": "Dateline NBC",
-      "host": "NBC News",
-      "url": "https://podcasts.apple.com/us/podcast/dateline-nbc/id1464919521"
-    },
-    {
-      "title": "Morbid",
-      "host": "Ash Kelley & Alaina Urquhart",
-      "url": "https://podcasts.apple.com/us/podcast/morbid/id1379959217"
+      "title": "Pardon My Take",
+      "host": "Barstool Sports",
+      "url": "https://podcasts.apple.com/us/podcast/pardon-my-take/id1089022756"
     }
   ]
 }
