@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-27T16:48:38.231Z",
+  "generatedAt": "2026-12-28T10:00:37.231Z",
   "colombia": [
     {
       "city": "Bogotá",
       "city_en": "Bogotá",
-      "temp": 22,
-      "description": "Llovizna ligera",
-      "description_en": "Light drizzle",
-      "icon": "🌦️"
+      "temp": 13,
+      "description": "Parcialmente nublado",
+      "description_en": "Partly cloudy",
+      "icon": "⛅"
     },
     {
       "city": "Medellín",
       "city_en": "Medellín",
-      "temp": 27,
-      "description": "Llovizna",
-      "description_en": "Drizzle",
-      "icon": "🌦️"
+      "temp": 19,
+      "description": "Parcialmente nublado",
+      "description_en": "Partly cloudy",
+      "icon": "⛅"
     },
     {
       "city": "Cali",
       "city_en": "Cali",
-      "temp": 28,
+      "temp": 22,
       "description": "Llovizna ligera",
       "description_en": "Light drizzle",
       "icon": "🌦️"
@@ -28,7 +28,7 @@
     {
       "city": "Cartagena",
       "city_en": "Cartagena",
-      "temp": 32,
+      "temp": 26,
       "description": "Despejado",
       "description_en": "Clear sky",
       "icon": "☀️"
@@ -36,7 +36,7 @@
     {
       "city": "Barranquilla",
       "city_en": "Barranquilla",
-      "temp": 32,
+      "temp": 25,
       "description": "Despejado",
       "description_en": "Clear sky",
       "icon": "☀️"
@@ -54,7 +54,7 @@
     {
       "city": "Londres",
       "city_en": "London",
-      "temp": 10,
+      "temp": 11,
       "description": "Nublado",
       "description_en": "Overcast",
       "icon": "☁️"
@@ -62,15 +62,15 @@
     {
       "city": "Madrid",
       "city_en": "Madrid",
-      "temp": 12,
-      "description": "Nublado",
-      "description_en": "Overcast",
-      "icon": "☁️"
+      "temp": 7,
+      "description": "Parcialmente nublado",
+      "description_en": "Partly cloudy",
+      "icon": "⛅"
     },
     {
       "city": "Tokio",
       "city_en": "Tokyo",
-      "temp": 1,
+      "temp": 7,
       "description": "Despejado",
       "description_en": "Clear sky",
       "icon": "☀️"
@@ -78,7 +78,7 @@
     {
       "city": "Ciudad de México",
       "city_en": "Mexico City",
-      "temp": 13,
+      "temp": 8,
       "description": "Despejado",
       "description_en": "Clear sky",
       "icon": "☀️"
