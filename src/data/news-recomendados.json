@@ -1,10 +1,16 @@
 {
-  "generatedAt": "2026-12-29T10:00:42.671Z",
+  "generatedAt": "2026-12-29T17:44:45.140Z",
   "outlets": [
     {
       "name": "InSight Crime",
       "color": "grey",
       "items": [
+        {
+          "title": "The InSight Take | Los drones cambiaron las reglas de juego",
+          "link": "https://insightcrime.org/es/noticias/insight-take-los-drones-cambiaron-las-reglas-de-juego/",
+          "pubDate": "2026-12-29T14:00:00.000Z",
+          "snippet": "Grupos criminales de Colombia, México y Brasil utilizan cada vez más drones para vigilancia y narcotráfico, desafiando la seguridad regional y la capacidad de respuesta estatal."
+        },
         {
           "title": "GameChangers 2026: 3 caídas, 3 resultados diferentes en México, Venezuela y Ecuador",
           "link": "https://insightcrime.org/es/noticias/gamechangers-2026-muerte-extradicion-siguiente-generacion-criminal/",
@@ -34,12 +40,6 @@
           "link": "https://insightcrime.org/es/noticias/pipo-ecuador-asesinato-villavicencio/",
           "pubDate": "2026-12-14T16:15:31.000Z",
           "snippet": "Wilmer Geovanny Chavarría Barré, alias “Pipo”, ha sido acusado de uno de los asesinatos más notorios en la historia de Ecuador, pero su comparecencia ante un tribunal depende ahora de una decisión de los tribunales españoles. Pipo está acusado de haber utilizado su posición como…"
-        },
-        {
-          "title": "The InSight Take | GameChangers: las historias que redefinieron el crimen organizado en 2026",
-          "link": "https://insightcrime.org/es/noticias/insight-take-gamechangers-el-crimen-organizado-en-2026/",
-          "pubDate": "2026-12-10T19:55:11.000Z",
-          "snippet": "La agenda de seguridad de Washington marcó la lucha contra el crimen organizado en 2026, con la captura de Maduro y los ataques a embarcaciones sospechosas de narcotráfico."
         }
       ]
     },
