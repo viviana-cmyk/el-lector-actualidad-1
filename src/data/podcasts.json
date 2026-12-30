@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:44:45.140Z",
+  "generatedAt": "2026-12-30T10:00:49.656Z",
   "colombia": [
     {
       "title": "LA DOSIS DIARIA ROKA",
@@ -22,26 +22,21 @@
       "url": "https://podcasts.apple.com/co/podcast/durmiendo/id1565189361"
     },
     {
-      "title": "Dante Gebel Live",
-      "host": "Dante Gebel",
-      "url": "https://podcasts.apple.com/co/podcast/dante-gebel-live/id1161558295"
+      "title": "Estoicismo Filosofia",
+      "host": "Estoicismo Filosofia",
+      "url": "https://podcasts.apple.com/co/podcast/estoicismo-filosofia/id1740616448"
     }
   ],
   "mundo": [
-    {
-      "title": "Crime Junkie",
-      "host": "Audiochuck",
-      "url": "https://podcasts.apple.com/us/podcast/crime-junkie/id1322200189"
-    },
     {
       "title": "The Daily",
       "host": "The New York Times",
       "url": "https://podcasts.apple.com/us/podcast/the-daily/id1200361736"
     },
     {
-      "title": "Up First from NPR",
-      "host": "NPR",
-      "url": "https://podcasts.apple.com/us/podcast/up-first-from-npr/id1222114325"
+      "title": "Crime Junkie",
+      "host": "Audiochuck",
+      "url": "https://podcasts.apple.com/us/podcast/crime-junkie/id1322200189"
     },
     {
       "title": "Dateline NBC",
@@ -52,6 +47,11 @@
       "title": "The Joe Rogan Experience",
       "host": "Joe Rogan",
       "url": "https://podcasts.apple.com/us/podcast/the-joe-rogan-experience/id360084272"
+    },
+    {
+      "title": "Up First from NPR",
+      "host": "NPR",
+      "url": "https://podcasts.apple.com/us/podcast/up-first-from-npr/id1222114325"
     }
   ]
 }

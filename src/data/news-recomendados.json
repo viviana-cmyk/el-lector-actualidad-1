@@ -1,10 +1,16 @@
 {
-  "generatedAt": "2026-12-29T17:44:45.140Z",
+  "generatedAt": "2026-12-30T10:00:49.656Z",
   "outlets": [
     {
       "name": "InSight Crime",
       "color": "grey",
       "items": [
+        {
+          "title": "GameChangers 2026: Los grupos criminales van un paso adelante en la guerra de drones de América Latina",
+          "link": "https://insightcrime.org/es/noticias/gamechangers-2026-grupos-criminales-guerra-drones/",
+          "pubDate": "2026-12-30T09:00:00.000Z",
+          "snippet": "El uso de drones en las guerras criminales de América Latina alcanzó un máximo histórico en 2026 y, mientras que los grupos han encontrado nuevas formas de adoptar la tecnología, los gobiernos luchan por mantenerse al día."
+        },
         {
           "title": "The InSight Take | Los drones cambiaron las reglas de juego",
           "link": "https://insightcrime.org/es/noticias/insight-take-los-drones-cambiaron-las-reglas-de-juego/",
@@ -34,12 +40,6 @@
           "link": "https://insightcrime.org/es/noticias/etiqueta-terrorismo-cartel-del-diablo-honduras/",
           "pubDate": "2026-12-17T17:35:45.000Z",
           "snippet": "Un grupo criminal emergente en Honduras ha respondido a su designación como organización terrorista con una serie de ataques en el departamento de Yoro, en el centro del país, mientras las estrategias de seguridad de mano dura del Gobierno enfrentan una violenta reacción."
-        },
-        {
-          "title": "¿Pipo será juzgado en Ecuador por el asesinato de Villavicencio?",
-          "link": "https://insightcrime.org/es/noticias/pipo-ecuador-asesinato-villavicencio/",
-          "pubDate": "2026-12-14T16:15:31.000Z",
-          "snippet": "Wilmer Geovanny Chavarría Barré, alias “Pipo”, ha sido acusado de uno de los asesinatos más notorios en la historia de Ecuador, pero su comparecencia ante un tribunal depende ahora de una decisión de los tribunales españoles. Pipo está acusado de haber utilizado su posición como…"
         }
       ]
     },
@@ -90,12 +90,6 @@
       "color": "yellow",
       "items": [
         {
-          "title": "Communications and Information Technology Commission (CITC)",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUEJJRHJ4aVhyb2ZodjFfUHZVVTVIMkN0Q3dTSDFvaF9Dam9Bd2NZUzZwQV83bEpJUlg0YnVLZEIwTUgzbXFqSG9aUjhLdERjUnBYRUFqNXdiUXE3UElLLS1TUVRHNUhrdE4yQjZ4Q3liX05VRFF2UElqUXYtMUl1dk8tZmkxdFIwYURXQXloZ1dPNnVkWllnT3Z3?oc=5",
-          "pubDate": "2026-12-28T12:37:47.000Z",
-          "snippet": null
-        },
-        {
           "title": "Prepárese para 2027 y más allá: Consejos de un futurólogo del Colegio de Defensa de la OTAN.",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONi04S1c4czQ0SnNRMF9IY0QzZHZyLV9ad0NidmxvLUEzWUJ2d2U3bGprMHZOU3M1Q0tmSE1TejZ5SC1PTHlVMjVrSUZBUGtKSW5vRTl5MXpMYk5FT2lyaVhUZWpzZWtZVWJ2R2hXRklDYURscVMzZDNCalBiTzBxNmRDNVp1RUwzR0VaSURfUHhMSms?oc=5",
           "pubDate": "2026-12-28T09:18:05.000Z",
@@ -123,6 +117,12 @@
           "title": "Cinco formas de autoempleo para millennials",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOclNseFRCWlZnYUU3TEZMRWlvMFUwOXdnbWJPNWNTaWhpdE5COVBJMWlSMWRQa1JYY0JxblowUHdyMVBQZHhHNG41V19YQ0pVSThrMXotUXFzOEtsUWN6ZndLOVNEQVNUUEttVzBfMjUxRGdzeU4xWThjTUl2VjRYX00yMEw1TmV1cXMzZFczSUZGdFBJRUtSdk9VOTM0N25tM0xxUQ?oc=5",
           "pubDate": "2026-12-27T05:31:56.000Z",
+          "snippet": null
+        },
+        {
+          "title": "Datos sobre la percepción global del riesgo",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTGdOdUNadXJpOFE3MFN0ZlVlNk1LNkM2YjVkVlh6ZVRSa1hDcGVqcFg0dGdKcEU1MUtmRDNZWFRRajIzaWs5QW8xTEVqb05MbHJxSjI0dFZwRUMzSWlqZ1NKcnF6TlJsdVhaTmJNY1BjQWpUSXRzRUdreUlNM1dmRjdXYw?oc=5",
+          "pubDate": "2026-12-27T05:27:38.000Z",
           "snippet": null
         }
       ]
