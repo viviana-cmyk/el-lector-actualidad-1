@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:00:40.434Z",
+  "generatedAt": "2027-01-01T17:57:18.036Z",
   "colombia": [
     {
       "title": "LA DOSIS DIARIA ROKA",
@@ -34,11 +34,6 @@
       "url": "https://podcasts.apple.com/us/podcast/crime-junkie/id1322200189"
     },
     {
-      "title": "The Daily",
-      "host": "The New York Times",
-      "url": "https://podcasts.apple.com/us/podcast/the-daily/id1200361736"
-    },
-    {
       "title": "Dateline NBC",
       "host": "NBC News",
       "url": "https://podcasts.apple.com/us/podcast/dateline-nbc/id1464919521"
@@ -47,6 +42,11 @@
       "title": "The Joe Rogan Experience",
       "host": "Joe Rogan",
       "url": "https://podcasts.apple.com/us/podcast/the-joe-rogan-experience/id360084272"
+    },
+    {
+      "title": "The Daily",
+      "host": "The New York Times",
+      "url": "https://podcasts.apple.com/us/podcast/the-daily/id1200361736"
     },
     {
       "title": "Morbid",
