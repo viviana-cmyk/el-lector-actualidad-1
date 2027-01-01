@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-31T17:43:20.361Z",
+  "updatedAt": "2027-01-01T10:00:43.163Z",
   "trm": 3466.66,
   "trmTrend": "flat",
-  "dolar": 3417.346527,
-  "dolarTrend": "flat",
-  "euro": 3623.498210701437,
-  "euroTrend": "flat",
-  "brent": 89.99,
+  "dolar": 3464.576454,
+  "dolarTrend": "up",
+  "euro": 3662.7882395851507,
+  "euroTrend": "up",
+  "brent": 90.26,
   "brentTrend": "up",
-  "cafe": 2.821,
-  "cafeTrend": "up"
+  "cafe": 2.7355,
+  "cafeTrend": "down"
 }
